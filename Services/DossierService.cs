@@ -462,7 +462,7 @@ namespace linc.Services
             await transaction.CommitAsync();
         }
 
-        public async Task SaveAgreementAsync(ApplicationDossier dossier, ApplicationAuthor author, ApplicationDocumentDescriptor documentDescriptor)
+        public async Task SaveAgreementAsync(ApplicationDossier dossier, ApplicationAuthor author, ApplicationDocumentDescriptor documentDescriptor, string signedById = null)
         {
             var entry = await _documentService.SaveDossierDocumentAsync(dossier.Id, documentDescriptor);
 
@@ -480,7 +480,9 @@ namespace linc.Services
             _context.Dossiers.Attach(dossier);
             _context.Authors.Attach(author);
 
-            author.UserId = author.UserId;
+            // NOTE: link the author to the user who signed, so they can open their agreement later;
+            // agreements uploaded by an editor (no signer) leave the link as it is
+            author.UserId ??= signedById;
             author.Agreement = entry;
 
             await _context.SaveChangesAsync();

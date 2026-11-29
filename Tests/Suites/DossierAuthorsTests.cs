@@ -1,3 +1,4 @@
+using System.Text.Json;
 using linc.E2ETests.PageObjects;
 using linc.E2ETests.Utility;
 using Microsoft.Playwright;
@@ -169,6 +170,48 @@ namespace linc.E2ETests.Suites
 
             var suggestions = await new AuthorsEditor(page).SearchAsync(0, SeedData.AuthorToken1);
             Assert.That(suggestions, Has.None.Contains(SeedData.AuthorToken1));
+        }
+
+        /// <summary>
+        /// A visitor who is not logged in calls the author search directly.
+        /// The seeded author must be found, but without their email.
+        /// </summary>
+        [Test]
+        public async Task AuthorSearch_Anonymous_HidesEmail()
+        {
+            var page = await OpenAnonymousAsync();
+
+            var author = await SearchSeededAuthorAsync(page);
+            Assert.That(author.GetProperty("names").GetString(), Is.EqualTo(SeedData.Author1Names));
+            Assert.That(author.GetProperty("email").ValueKind, Is.EqualTo(JsonValueKind.Null),
+                "The author search should not return emails to anonymous visitors.");
+        }
+
+        /// <summary>
+        /// The same search by a logged in head editor must return the seeded author's email.
+        /// </summary>
+        [Test]
+        public async Task AuthorSearch_LoggedIn_ReturnsEmail()
+        {
+            var page = await OpenAsAsync(TestRole.HeadEditor);
+
+            var author = await SearchSeededAuthorAsync(page);
+            Assert.That(author.GetProperty("email").GetString(), Is.EqualTo(SeedData.Author1Email));
+        }
+
+        /// <summary>
+        /// Calls /author/search with the page's cookies and returns the first seeded author in the result.
+        /// </summary>
+        private async Task<JsonElement> SearchSeededAuthorAsync(IPage page)
+        {
+            var response = await page.APIRequest.GetAsync(
+                Url($"/author/search?languageId={SeedData.LanguageIdBg}&q={SeedData.AuthorToken1}"));
+            Assert.That(response.Status, Is.EqualTo(200));
+
+            var authors = (await response.JsonAsync())!.Value.EnumerateArray().ToList();
+            Assert.That(authors, Is.Not.Empty, "The seeded author was not found.");
+
+            return authors[0];
         }
     }
 }

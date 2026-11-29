@@ -30,6 +30,12 @@ namespace linc.Controllers
 
             var authors = await _authorService.SearchAuthorsAsync(languageId.Value, q);
 
+            if (User.Identity is not { IsAuthenticated: true })
+            {
+                // anonymous visitors may search authors, but must not see their emails
+                authors.ForEach(x => x.Email = null);
+            }
+
             return Json(authors);
         }
     }
