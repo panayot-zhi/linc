@@ -1627,7 +1627,7 @@
     <value>Предложеният за публикуване текст се изпраща като прикачен файл към email до Редакцията на списанието.
 С Вас на този email ще влезе в комуникация редактор на списанието.
 Преди публикуване ще Ви изпратим декларация за съгласие статията/студията да бъде издадена.
-За да приемете декларацията, трябда да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.
+За да приемете декларацията, трябва да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.
 &lt;br/&gt;
 &lt;br/&gt;
 Файлът с ръкописа трябва да е с разширение .doc или .docx.</value>
@@ -1856,5 +1856,42 @@
   </data>
   <data name="NavItem_SourceAdmin" xml:space="preserve">
     <value>Списък съдържания</value>
+  </data>
+  <data name="Welcome_Description" xml:space="preserve">
+    <value>Научно списание на Филологическия факултет на Пловдивския университет "Паисий Хилендарски" ПОКАНА ЗА ПУБЛИКУВАНЕ В БРОЙ 1, ГОДИНА 4. Темата е (БЕЗ)ГРАНИЦА/И. СРОК ЗА ИЗПРАЩАНЕ НА РЪКОПИСИ 30.10.2026 г.</value>
+  </data>
+  <data name="FaqSection_Faq1_Question" xml:space="preserve">
+    <value>Колко броя на списанието се издават годишно?</value>
+  </data>
+  <data name="FaqSection_Faq1_Answer" xml:space="preserve">
+    <value>Два броя (януарски и юнски), единият от които е тематичен.</value>
+  </data>
+  <data name="FaqSection_Faq2_Question" xml:space="preserve">
+    <value>Мога ли да използвам свободно текстовете от списанието?</value>
+  </data>
+  <data name="FaqSection_Faq2_Answer" xml:space="preserve">
+    <value>Достъпът до онлайн формата на изданието е свободен, безплатен и до целия текстови обем.</value>
+  </data>
+  <data name="FaqSection_Faq3_Question" xml:space="preserve">
+    <value>Нужна ли е регистрация за да публикувам ръкопис?</value>
+  </data>
+  <data name="FaqSection_Faq3_Answer" xml:space="preserve">
+    <value>За да публикувате в списанието трябва да сте регистриран потребител в системата.</value>
+  </data>
+  <data name="Reviews_Message" xml:space="preserve">
+    <value>* процент на постъпилите ръкописи в редакцията спрямо одобрените/публикувани ръкописи в списанието</value>
+  </data>
+  <data name="Issue_CreatePage_Notes" xml:space="preserve">
+    <value>Датата на издаване в системата показва само месец. Броевете излизат януари и юни.
+&lt;br/&gt;
+&lt;br/&gt;
+За допълнителна информация обикновено се копира втората страница от pdf-а без ISSN.
+&lt;br/&gt;
+&lt;br/&gt;
+Страниците на pdf-а могат да се конвертират до изображения с някой безплатен online инструмент като например:
+&lt;br/&gt;
+https://pdftoimage.com/
+&lt;br/&gt;
+https://www.ilovepdf.com/</value>
   </data>
 </root>

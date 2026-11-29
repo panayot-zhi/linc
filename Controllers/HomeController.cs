@@ -42,20 +42,23 @@ namespace linc.Controllers
             return View(viewModel);
         }
 
-        [SiteAuthorize(SiteRole.Editor)]
-        public IActionResult Edit()
-        {
-            if (TempData.ContainsKey(SiteConstant.TempDataEditableKey))
-            {
-                TempData.Remove(SiteConstant.TempDataEditableKey);
-            }
-            else
-            {
-                TempData.Add(SiteConstant.TempDataEditableKey, SiteConstant.True);
-            }
-
-            return RedirectToAction(nameof(Index));
-        }
+        // NOTE: Edit mode is disabled, site texts live in the .resx files.
+        // The StringResources lookup stays as a fallback for keys missing there.
+        // To enable editing again, restore this action and the toggle link in _Layout.cshtml.
+        // [SiteAuthorize(SiteRole.Editor)]
+        // public IActionResult Edit()
+        // {
+        //     if (TempData.ContainsKey(SiteConstant.TempDataEditableKey))
+        //     {
+        //         TempData.Remove(SiteConstant.TempDataEditableKey);
+        //     }
+        //     else
+        //     {
+        //         TempData.Add(SiteConstant.TempDataEditableKey, SiteConstant.True);
+        //     }
+        //
+        //     return RedirectToAction(nameof(Index));
+        // }
 
         [ResponseCache(CacheProfileName = SiteCacheProfile.Yearly)]
         public IActionResult Procedure()

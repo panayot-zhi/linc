@@ -1856,4 +1856,25 @@ The manuscript file must have a .doc or .docx extension.</value>
   <data name="NavItem_SourceAdmin" xml:space="preserve">
     <value>List of indexes</value>
   </data>
+  <data name="Welcome_Description" xml:space="preserve">
+    <value>Academic Journal of the Faculty of Philology at Paisii Hilendarski University of Plovdiv. CALL FOR PAPERS FOR ISSUE 1, YEAR 4: (WITHOUT) BORDER/S. SUBMISSION DEADLINE OCTOBER 30, 2026.</value>
+  </data>
+  <data name="FaqSection_Faq1_Question" xml:space="preserve">
+    <value>How many issues come out every year?</value>
+  </data>
+  <data name="FaqSection_Faq1_Answer" xml:space="preserve">
+    <value>The journal is published biannually (January and June), and one of the two issues covers a particular topic.</value>
+  </data>
+  <data name="FaqSection_Faq2_Question" xml:space="preserve">
+    <value>Is access to the publications free?</value>
+  </data>
+  <data name="FaqSection_Faq2_Answer" xml:space="preserve">
+    <value>Access to the online edition is free, as is access to the full texts.</value>
+  </data>
+  <data name="FaqSection_Faq3_Question" xml:space="preserve">
+    <value>Do I need to register if I would like to submit a paper?</value>
+  </data>
+  <data name="FaqSection_Faq3_Answer" xml:space="preserve">
+    <value>To submit a manuscript you MUST be a registered user.</value>
+  </data>
 </root>
