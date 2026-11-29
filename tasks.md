@@ -8,11 +8,11 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 
 ### License (CC BY-NC-ND 4.0 -> CC BY-NC 4.0)
 - [ ] Add the license icon (PNG from the editors) as wwwroot/img/licenses/by-nc.png.
-- [ ] New partial Views/Shared/_License.cshtml: icon, link to https://creativecommons.org/licenses/by-nc/4.0/, one line of text. Render it in the footer of _Layout, in _About, in Issue/Details and on the article page.
+- [ ] New partial Views/Shared/_License.cshtml: icon, link to https://creativecommons.org/licenses/by-nc/4.0/, one line of text. Render it in the footer of _Layout, in _About and in Issue/Details (and on the article page once it exists).
 - [ ] AboutSection_Footer_RowThree: BY-NC-ND -> BY-NC.
 - [ ] Views/Shared/Pdfs/Agreement.cshtml: license name and both URLs by-nc-nd -> by-nc.
 - [ ] Replace wwwroot/docs/publication_agreement.doc with a version that names BY-NC.
-- [ ] Per-issue license: add a License field to ApplicationIssue (migration), default BY-NC for new issues. Published articles stay BY-NC-ND unless their authors agree to the change.
+- [ ] Per-issue license: add a License field to ApplicationIssue (migration), default BY-NC for new issues. Issues published before the change keep BY-NC-ND.
 
 ### Open Access
 - [ ] New partial _OpenAccess.cshtml after the hero in Home/Index, keys OpenAccess_Title, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182, bg translation needed).
@@ -47,13 +47,15 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [ ] Rename "Issues" to "Archive": NavItem_Portfolio, PortfolioSection_Title.
 - [ ] Re-enable IssueController.Index as a list of all issues (the home page shows only 6) and point "Archive" to it.
 - [ ] Current Issue: IIssueService.GetCurrentIssueAsync() (latest available by ReleaseDate), used by the home page and the footer suggestions (now LastUpdated and Max(Id)); IssueController.Current and a menu item.
-- [ ] Article page: add Abstract, Keywords, References to ApplicationSource (migration), the source view models and the Source Create/Edit forms.
+
+### Article page (future change, not part of the DOAJ changes)
+- [ ] When a source PDF is uploaded, extract the abstract, keywords and references from it automatically and store them on ApplicationSource (migration).
 - [ ] Public SourceController.Details at source/{id}: metadata, DOI, license, "Download PDF" button.
 - [ ] Article titles in Issue/Details, Source/Index and the footer suggestions link to the article page instead of the PDF.
 - [ ] Outside the code: update the DOIs at Crossref to point to the article pages.
 
 ### Scope
-- [ ] AboutSection_Content_Description: Linguistics, Literature, Education, Culture, Academic book reviews. Check Welcome_Description in the database and the meta keywords.
+- [ ] AboutSection_Content_Description: Linguistics, Literature, Education, Culture, Academic book reviews. Check Welcome_Description and the meta keywords.
 
 ### Other
 - [ ] FeaturedSection_Submit_Description (bg and en) links to the technical requirements on test.linc.uni-plovdiv.bg; use a relative /docs/... link.
@@ -62,7 +64,6 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [ ] License icon, Open Access logo, StrikePlagiarism logo (optional).
 - [ ] Bulgarian translations: Open Access statement, no-fees text, AI policy, Publication Agreement.
 - [ ] Each team member's institution and link.
-- [ ] Decision on the license of already-published articles.
 
 ## Not covered by tests
 - [ ] Changing profile names does not update linked authors: the profile page never calls the author sync, so the feature does not exist yet.
