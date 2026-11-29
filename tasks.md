@@ -1,114 +1,70 @@
-# Dossier Author Separation & UI Refactor Tasks
+# Open Tasks
 
-## 1. Data Model & ViewModel Refactor
-- Remove usage of obsolete FirstName, LastName, Email from Dossier logic and views.
-- Ensure ApplicationDossier.Authors is used for all author data.
-- Update DossierDetailsViewModel, DossierEditViewModel, DossierCreateViewModel to use a list of AuthorViewModels (no Notes, Email required).
+## DOAJ preparation (issue #182)
 
-## 2. Author ViewModel
-- Create DossierAuthorViewModel (Id, FirstName, LastName, Email, UserId, UserName).
-- Use this in DossierCreate/Edit/Details view models.
+Text changes go into both Resources/SharedResource.resx (bg) and Resources/SharedResource.en.resx (en).
+Keys shown with contenteditable-for (Welcome_Description, FAQ, contact guidelines) are also in the .resx files.
+The .resx wins; the StringResources table is only a fallback for keys missing there, and edit mode is disabled.
 
-## 3. Service Layer
-- Update DossierService to handle create/update of authors via Authors collection, using AuthorService for search/creation.
-- On create/update, set Author.LanguageId = Dossier.LanguageId.
-- Remove all logic using obsolete fields.
+### License (CC BY-NC-ND 4.0 -> CC BY-NC 4.0)
+- [ ] Add the license icon (PNG from the editors) as wwwroot/img/licenses/by-nc.png.
+- [ ] New partial Views/Shared/_License.cshtml: icon, link to https://creativecommons.org/licenses/by-nc/4.0/, one line of text. Render it in the footer of _Layout, in _About, in Issue/Details and on the article page.
+- [ ] AboutSection_Footer_RowThree: BY-NC-ND -> BY-NC.
+- [ ] Views/Shared/Pdfs/Agreement.cshtml: license name and both URLs by-nc-nd -> by-nc.
+- [ ] Replace wwwroot/docs/publication_agreement.doc with a version that names BY-NC.
+- [ ] Per-issue license: add a License field to ApplicationIssue (migration), default BY-NC for new issues. Published articles stay BY-NC-ND unless their authors agree to the change.
 
-## 4. Views
-- Update Dossier Create/Edit views:
-  - Remove FirstName, LastName, Email fields from main form.
-  - Add partial _Authors (copy from Source, but require Email, remove Notes).
-  - Add author search (as in Source).
-- Update Dossier Details/Index views to display all authors (as Source does).
+### Open Access
+- [ ] New partial _OpenAccess.cshtml after the hero in Home/Index, keys OpenAccess_Title, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182, bg translation needed).
+- [ ] Rewrite AboutSection_Publish_Description: it says content is free "to its registered users", but downloads are anonymous.
+- [ ] Add the Open Access logo (PNG from the editors) as wwwroot/img/open-access.png, in the hero or the top bar of _Layout.
 
-## 5. Controller
-- Update DossierController to bind Authors collection in Create/Edit actions.
-- Pass Authors to/from view models.
+### Copyright
+- [ ] Delete the unused Copyright_Label resource (both .resx files and SharedResource.Designer.cs). The footer © line is already gone (630a234).
+- [ ] Terms.bg.cshtml and Terms.en.cshtml, sections 9.3 and 9.5: add an exception saying published articles stay the authors' property under CC BY-NC 4.0.
 
-## 6. Author Search
-- Ensure author search endpoint is available for Dossier (reuse Source logic if possible).
+### Publication Agreement
+- [ ] Public page, e.g. HomeController.Agreement at /publication-agreement, rendering Pdfs/Agreement.cshtml with _Layout and placeholder title and names.
+- [ ] Read-only flag on AgreementViewModel that hides the signing form (the Newsletter section).
+- [ ] Bulgarian version: split into Agreement.bg.cshtml and Agreement.en.cshtml (as Terms.* and Privacy.*). Decide which language the signed PDF uses.
+- [ ] Point the .doc links to the new page (_Contact.cshtml, CodexSection_Editors_Content) and link it from the license text and the footer's "Guidelines & Policies".
 
-## 7. Testing & Validation
-- Test Dossier create/edit with multiple authors, required email, and language sync.
-- Test Dossier details/index for correct author display.
+### Code of Ethics
+- [ ] No-fees (APC) statement: a sentence after CodexSection_Description or a new accordion item in _Codex.cshtml (text from point 6 of issue #182, bg translation needed).
+- [ ] AI policy: a new accordion item in _Codex.cshtml, keys CodexSection_AI_Title / CodexSection_AI_Content (text from point 8 of issue #182, bg translation needed).
 
-## 8. Cleanup
-- Remove any remaining usage of obsolete author fields in Dossier codebase.
+### StrikePlagiarism
+- [ ] Link the existing mentions to https://panel.strikeplagiarism.com/#/: CodexSection_Authors_Content and the plagiarism point in CodexSection_Editors_Content.
+- [ ] Also mention it in FeaturedSection_Review_Description, Procedure.bg.cshtml / Procedure.en.cshtml and the AI policy.
+- [ ] Optional: StrikePlagiarism logo in _Partners.cshtml (logo needed).
 
----
+### Editorial team
+- [ ] Team_EditorialAssistants_SubTitle (en): "Editorial Assistant" -> "Technical Assistant". The bg value already fits.
+- [ ] Team_V.Georgieva_Member (en): replace the Cyrillic "А" in "Аssistant Professor".
+- [ ] _Team.cshtml: institution line with a link on every member card (as in _Board.cshtml), new keys Team_<X>_MemberWork. Editors to confirm each member's institution.
 
-**Questions answered:**
-- Multiple authors supported, email required, no notes, language sync, all authors displayed.
+### Issues and articles
+- [ ] Rename "Issues" to "Archive": NavItem_Portfolio, PortfolioSection_Title.
+- [ ] Re-enable IssueController.Index as a list of all issues (the home page shows only 6) and point "Archive" to it.
+- [ ] Current Issue: IIssueService.GetCurrentIssueAsync() (latest available by ReleaseDate), used by the home page and the footer suggestions (now LastUpdated and Max(Id)); IssueController.Current and a menu item.
+- [ ] Article page: add Abstract, Keywords, References to ApplicationSource (migration), the source view models and the Source Create/Edit forms.
+- [ ] Public SourceController.Details at source/{id}: metadata, DOI, license, "Download PDF" button.
+- [ ] Article titles in Issue/Details, Source/Index and the footer suggestions link to the article page instead of the PDF.
+- [ ] Outside the code: update the DOIs at Crossref to point to the article pages.
 
----
+### Scope
+- [ ] AboutSection_Content_Description: Linguistics, Literature, Education, Culture, Academic book reviews. Check Welcome_Description in the database and the meta keywords.
 
-**Next Steps:**
-- Implement above tasks in order, starting with ViewModels and data flow, then UI, then service/controller logic, then cleanup.
+### Other
+- [ ] FeaturedSection_Submit_Description (bg and en) links to the technical requirements on test.linc.uni-plovdiv.bg; use a relative /docs/... link.
 
----
+### Needed from the editors
+- [ ] License icon, Open Access logo, StrikePlagiarism logo (optional).
+- [ ] Bulgarian translations: Open Access statement, no-fees text, AI policy, Publication Agreement.
+- [ ] Each team member's institution and link.
+- [ ] Decision on the license of already-published articles.
 
-# Test Coverage Plan
-
-## Context
-- Tests run against the deployed test server, https://test.linc.uni-plovdiv.bg/.
-- The test database is restored weekly from production by backup.sh, together with uploaded files. Anything the tests create is wiped at the next reset, so no cleanup steps are needed.
-- On the test server every outgoing email is rerouted to one inbox (EmailConfig.OverwriteRecipients). Real authors are never emailed, but the original recipient is lost.
-- Roles cannot be granted through the UI. Registration always assigns the default user role.
-
-## Groundwork
-- [x] 1. Email checker: stop relying on "exactly one unread flagged message".
-  - Wait for a message whose body contains a unique token and that arrived after the test started. Take the newest match.
-  - Check the subject on the client side, so Cyrillic subjects need no server-side search.
-  - Mark only the matched message as read. Leftover emails, such as unused registration confirmations, no longer break later tests.
-  - Expose the confirmation link from the email, so tests can confirm an account.
-- [x] 2. Run token: one ASCII identifier per test run, put into the names of every user and author the run creates. Email greetings print the names, which makes the token searchable.
-- [ ] 3. Test accounts and read-only fixtures:
-  - A server-only seed file, ~/backups/tests/test_seed.sql next to backup.sh, holds three privileged accounts (administrator, head editor, editor) with password hashes, plus one hidden issue, one dossier and one source with known authors. Never committed.
-  - backup.sh runs it after test.linc.service starts, once http://localhost:5001/health returns 200, since the app migrates on startup. It also copies the fixture files from ~/backups/tests/files/ into /srv/www/test.linc/test/.
-  - The publish workflow runs the same seed over SSH after each deploy.
-  - Plaintext passwords only in the TestConfig section of appsettings.Staging.json in the repository root (gitignored) and GitHub Actions secrets passed as environment values.
-  - Two plain users are registered through the UI at the start of each run. User A matches author A by names and email. User B does not.
-  - Registration signs the user in without email confirmation. Keep that browser context alive and never log it out.
-  - Tests run from the GitHub runner against the public address with basic auth.
-- [x] 4. Login helper and one browser context per role, with saved storage state (TestBase.OpenAsAsync). Tests needing a seeded account are skipped when its password is not configured.
-- [x] 5. Page objects for the author partial views: add, remove, pick a search suggestion, read the author rows (PageObjects/AuthorsEditor, DossierPages, SourcePages).
-- [x] 6. Fixture PDF and Word document for uploads (Tests/Fixtures).
-- [x] 7. Email-dependent suites run one at a time, since they share one inbox ([NonParallelizable]).
-
-## Suites
-Run against the test server on 2026-10-31: 54 tests, 51 pass, 3 fail on the known issues below. Two of those are fixed since (source edit for editors, "Create issue" link); the suite now has 55 tests and needs a run once the fix is deployed. Tests/Suites and Tests/Processes.
-- [x] Access control (AccessControlTests): issue and dossier creation by role, hidden seeded issue, dossier list and details, seeded dossier document downloads, source admin, source edit open to editors with delete only for administrators.
-- [x] Navigation (NavigationTests): "List of indexes" and "List of dossiers" in both languages, no edit mode toggle, no editor links for plain users, "Create issue" on the source admin page.
-- [x] Dossier authors (DossierAuthorsTests): create with two authors, no authors and missing email validation, edit to add and remove authors, unassigned editor refused, author search picks a seeded author, search filtered by language.
-- [x] Source authors (SourceAuthorsTests): create with two authors and notes, editor lands on the edit form after creating, library and issue listings, editor replaces an author, administrator deletes a source, create from a dossier pre-fills its authors, one source per language for the same dossier.
-- [x] Publication agreement (Processes/PublicationAgreementAcceptance): one email per author, empty submission, full and email-only match sign, names-only and no match refused, download rights, signed author locked on edit, head editor deletes and the author signs again.
-- [x] Account and author sync (AccountAuthorSyncTests): confirming the email links the user to the author with the same email, a new author with an existing user's names is linked on create.
-- [x] Documents (DossierDocumentsTests): original document downloads, replacing the anonymized document removes the previous one.
-- [x] Run the whole suite once the test server is back and the seed has run.
-- [ ] CI: add the TEST_ADMINISTRATOR_PASSWORD, TEST_HEAD_EDITOR_PASSWORD and TEST_EDITOR_PASSWORD secrets, until then those tests are skipped.
-
-Not covered on purpose:
-- Changing profile names does not update linked authors: the profile page never calls the author sync, so the feature does not exist yet.
-- Language change on dossier edit: the edit form has no language field.
-- "No DOI for sections": only the source admin list hides it, and that list pages by issue, which puts the seeded issue on its last page.
-
-Fixed after the first run:
-- Source edit (open and save) is allowed to editors; the delete button shows only to administrators, who alone may delete.
-- "Create issue" on the source admin page shows only to head editors and above.
-
-Known issues the tests expose or work around:
-- DossierService.SaveAgreementAsync sets author.UserId = author.UserId (no effect), so an author linked only by email cannot open their own signed agreement. The download test only checks the author linked by names.
-- /author/search needs no login and returns author emails to anyone.
-- ReplacingAnonymizedDocument_RemovesThePreviousOne fails: uploading a new anonymized document while the dossier is Prepared answers HTTP 500 (DossierService.UpdateDossierAsync, case Prepared). The cause is in the server log.
-
-Things the app does that the tests rely on:
-- Authors are normalised on save (ApplicationDbContext): first name capitalised, last name upper case. AuthorInput.Names gives the stored form.
-- The dossier edit form keeps the authors in a collapsed panel; AuthorsEditor.ExpandAsync opens it.
-- The layout has a logout form, so submit buttons are targeted with "main form button[type='submit']".
-
-## Email matching
-| Email | Token to search for in the body |
-|---|---|
-| Registration confirmation | Run token in the user's names |
-| Agreement request | Run token in the author's names |
-| Agreement received | Run token in the author's names |
+## Not covered by tests
+- [ ] Changing profile names does not update linked authors: the profile page never calls the author sync, so the feature does not exist yet.
+- [ ] Language change on dossier edit: the edit form has no language field.
+- [ ] "No DOI for sections": only the source admin list hides it, and that list pages by issue, which puts the seeded issue on its last page.
