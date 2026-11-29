@@ -386,7 +386,7 @@ namespace linc.Controllers
                 Content = stampedPdfFile
             };
 
-            await _dossierService.SaveAgreementAsync(dossier, author, agreementDocumentDescriptor);
+            await _dossierService.SaveAgreementAsync(dossier, author, agreementDocumentDescriptor, currentUserId);
 
             AddAlertMessage(LocalizationService["PublicationAgreement_SuccessMessage"], 
                 type: AlertMessageType.Success);

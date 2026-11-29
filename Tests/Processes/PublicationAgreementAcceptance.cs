@@ -161,9 +161,10 @@ public class PublicationAgreementAcceptance : TestBase
     /// <summary>
     /// Step 4. A user whose email matches the author (but whose names do not) signs the agreement.
     /// This must work: the email is enough to prove they are the author.
+    /// Signing links the author to them, so they must then be able to open the signed agreement.
     /// </summary>
     [Test, Order(4)]
-    public async Task EmailOnlyMatch_Signs()
+    public async Task EmailOnlyMatch_Signs_AndOpensSignedAgreement()
     {
         var page = _emailMatchUser.Page;
         await page.GotoAsync(AgreementUrl(_emailMatchAuthor));
@@ -171,6 +172,11 @@ public class PublicationAgreementAcceptance : TestBase
 
         Assert.That(CurrentPath(page), Is.EqualTo("/"));
         Assert.That(await GetSwalIconAsync(page), Is.EqualTo("success"));
+
+        var own = await page.APIRequest.GetAsync(AgreementUrl(_emailMatchAuthor));
+        Assert.That(own.Status, Is.EqualTo(200));
+        Assert.That(own.Headers["content-type"], Does.Contain("pdf"),
+            "The author linked only by email should be able to open the agreement they signed.");
     }
 
     /// <summary>
