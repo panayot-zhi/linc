@@ -58,7 +58,7 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [ ] AboutSection_Content_Description: Linguistics, Literature, Education, Culture, Academic book reviews. Check Welcome_Description and the meta keywords.
 
 ### Other
-- [ ] FeaturedSection_Submit_Description (bg and en) links to the technical requirements on test.linc.uni-plovdiv.bg; use a relative /docs/... link.
+- [x] FeaturedSection_Submit_Description (bg and en) links to the technical requirements on test.linc.uni-plovdiv.bg; use a relative /docs/... link.
 
 ### Needed from the editors
 - [ ] License icon, Open Access logo, StrikePlagiarism logo (optional).

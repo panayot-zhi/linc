@@ -871,7 +871,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;  &lt;li&gt;   може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; Ръкописите се проверяват за плагиатство посредством платформата strikeplagiarism.  &lt;/li&gt;  &lt;li&gt;   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;  &lt;/li&gt;  &lt;li&gt;   носи отговорност за достоверността на първичните данни, които функционализира в изследването си, и за оригиналн [rest of string was truncated].
+        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;  &lt;li&gt;   може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; Ръкописите се проверяват за плагиатство посредством платформата &lt;a href=&quot;https://panel.strikeplagiarism.com/#/&quot; target=&quot;_blank&quot;&gt;strikeplagiarism&lt;/a&gt;.  &lt;/li&gt;  &lt;li&gt;   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;  &lt;/li&gt;  &lt;li&gt;   носи отговорност за достоверността на първи [rest of string was truncated].
         /// </summary>
         public static string CodexSection_Authors_Content {
             get {

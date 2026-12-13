@@ -255,7 +255,7 @@
   <data name="CodexSection_Authors_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
  &lt;li&gt;
-  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the strikeplagiarism panel.
+  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;strikeplagiarism&lt;/a&gt; panel.
  &lt;/li&gt;
  &lt;li&gt;
   must have formatted their text in accordance with the LinC Guidelines for Authors;
