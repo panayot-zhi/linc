@@ -5,6 +5,7 @@
 
 @{
     ViewData["Title"] = HtmlLocalizer["HomeIndex_Title"];
+    ViewData["Keywords"] = HtmlLocalizer["HomeIndex_Keywords"].Value;
     ViewData["Area"] = SiteConstant.LandingPageArea;
 
     var requestCulture = Context.Features.Get<IRequestCultureFeature>();

@@ -79,10 +79,13 @@
                 <p>
                     @HtmlLocalizer["AboutSection_Footer_RowThree"]
                 </p>
-                <p>
-                    ISSN: @SiteConstant.PrintISSN (@HtmlLocalizer["Issue_DetailsPage_IssuePrintISSN"]) <br />
-                    ISSN: @SiteConstant.OnlineISSN (@HtmlLocalizer["Issue_DetailsPage_IssueOnlineISSN"])
-                </p>
+                <div class="d-flex align-items-center justify-content-between gap-4">
+                    <p class="mb-0">
+                        ISSN: @SiteConstant.PrintISSN (@HtmlLocalizer["Issue_DetailsPage_IssuePrintISSN"]) <br />
+                        ISSN: @SiteConstant.OnlineISSN (@HtmlLocalizer["Issue_DetailsPage_IssueOnlineISSN"])
+                    </p>
+                    <partial name="_License" />
+                </div>
             </div>
         </div>
 

@@ -17,6 +17,10 @@ public static class SiteConstant
 
     public const string OnlineISSN = "3033-0599";
 
+    public const string LicenseName = "CC BY-NC 4.0";
+
+    public const string LicenseUrl = "https://creativecommons.org/licenses/by-nc/4.0/";
+
     public const string SiteName = "linc";
 
     public const string LandingPageArea = "LandingPage";
