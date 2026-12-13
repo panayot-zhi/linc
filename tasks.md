@@ -7,17 +7,17 @@ Keys shown with contenteditable-for (Welcome_Description, FAQ, contact guideline
 The .resx wins; the StringResources table is only a fallback for keys missing there, and edit mode is disabled.
 
 ### License (CC BY-NC-ND 4.0 -> CC BY-NC 4.0)
-- [ ] Add the license icon (PNG from the editors) as wwwroot/img/licenses/by-nc.png.
-- [ ] New partial Views/Shared/_License.cshtml: icon, link to https://creativecommons.org/licenses/by-nc/4.0/, one line of text. Render it in the footer of _Layout, in _About and in Issue/Details (and on the article page once it exists).
-- [ ] AboutSection_Footer_RowThree: BY-NC-ND -> BY-NC.
+- [x] Add the license icon (PNG from the editors): wwwroot/img/partners/by-nc.eu.png.
+- [ ] Partial Views/Shared/_License.cshtml (linked badge, SiteConstant.LicenseUrl) is rendered in the footer of _Layout and in _About; still to add in Issue/Details (and on the article page once it exists).
+- [x] AboutSection_Footer_RowThree: BY-NC-ND -> BY-NC, linked to the license page.
 - [ ] Views/Shared/Pdfs/Agreement.cshtml: license name and both URLs by-nc-nd -> by-nc.
 - [ ] Replace wwwroot/docs/publication_agreement.doc with a version that names BY-NC.
 - [ ] Per-issue license: add a License field to ApplicationIssue (migration), default BY-NC for new issues. Issues published before the change keep BY-NC-ND.
 
 ### Open Access
-- [ ] New partial _OpenAccess.cshtml after the hero in Home/Index, keys OpenAccess_Title, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182, bg translation needed).
+- [x] Partial _OpenAccess.cshtml (#open-access) after the featured cards in Home/Index, keys OpenAccess_Title, OpenAccess_Lead, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182). The bg text is a draft translation: editors to confirm.
 - [ ] Rewrite AboutSection_Publish_Description: it says content is free "to its registered users", but downloads are anonymous.
-- [ ] Add the Open Access logo (PNG from the editors) as wwwroot/img/open-access.png, in the hero or the top bar of _Layout.
+- [x] Add the Open Access logo (PNG from the editors): wwwroot/img/partners/Open_Access_logo.png, shown with the partner logos in _Partners.cshtml.
 
 ### Copyright
 - [ ] Delete the unused Copyright_Label resource (both .resx files and SharedResource.Designer.cs). The footer © line is already gone (630a234).
@@ -40,7 +40,7 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 
 ### Editorial team
 - [ ] Team_EditorialAssistants_SubTitle (en): "Editorial Assistant" -> "Technical Assistant". The bg value already fits.
-- [ ] Team_V.Georgieva_Member (en): replace the Cyrillic "А" in "Аssistant Professor".
+- [x] Team_V.Georgieva_Member (en): replace the Cyrillic "А" in "Аssistant Professor".
 - [ ] _Team.cshtml: institution line with a link on every member card (as in _Board.cshtml), new keys Team_<X>_MemberWork. Editors to confirm each member's institution.
 
 ### Issues and articles
@@ -55,7 +55,7 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [ ] Outside the code: update the DOIs at Crossref to point to the article pages.
 
 ### Scope
-- [ ] AboutSection_Content_Description: Linguistics, Literature, Education, Culture, Academic book reviews. Check Welcome_Description and the meta keywords.
+- [x] Linguistics, Literature, Education, Culture, Academic book reviews: AboutSection_Goals_Description regrouped under the five areas (editors to confirm keeping media studies and dialogues between the arts); home page meta keywords from HomeIndex_Keywords. Welcome_Description has no scope text.
 
 ### Other
 - [x] FeaturedSection_Submit_Description (bg and en) links to the technical requirements on test.linc.uni-plovdiv.bg; use a relative /docs/... link.

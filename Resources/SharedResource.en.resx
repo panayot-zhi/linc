@@ -1880,4 +1880,16 @@ The manuscript file must have a .doc or .docx extension.</value>
   <data name="FaqSection_Faq3_Answer" xml:space="preserve">
     <value>To submit a manuscript you MUST be a registered user.</value>
   </data>
+  <data name="OpenAccess_Title" xml:space="preserve">
+    <value>Open Access</value>
+  </data>
+  <data name="OpenAccess_Lead" xml:space="preserve">
+    <value>LInC journal is and will remain &lt;span&gt;Open Access&lt;/span&gt;.</value>
+  </data>
+  <data name="OpenAccess_Description" xml:space="preserve">
+    <value>LInC journal provides immediate open access to its content on the principle that making research freely available to readers supports a greater global exchange of knowledge and fosters collaboration by removing financial barriers to high-quality academic research. By eliminating subscription paywalls, research becomes accessible to academics, institutions, and universities worldwide, thus accelerating innovation, insightful thinking and creativity, as researchers can build upon each other’s work instantly without delays or administrative hurdles. We &lt;strong&gt;L&lt;/strong&gt;ink researchers, we &lt;strong&gt;IN&lt;/strong&gt;spire inquisitive minds, we &lt;strong&gt;C&lt;/strong&gt;onnect language and literature enthusiasts.</value>
+  </data>
+  <data name="OpenAccess_License" xml:space="preserve">
+    <value>LInC journal operates under a &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt; license. This allows for immediate free-of-charge access to our content and permits any user to read, download, copy, distribute, print, search, or link to the full texts of articles, crawl them for indexing, pass them as data to software, as well as remix, adapt, transform, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator.</value>
+  </data>
 </root>

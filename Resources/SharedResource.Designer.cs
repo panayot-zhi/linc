@@ -3823,6 +3823,42 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Списание ЛИнК предоставя незабавен отворен достъп до съдържанието си, водейки се от принципа, че свободно достъпните научни изследвания насърчават по-широкия глобален обмен на знания и сътрудничеството, като премахват финансовите бариери пред висококачествените академични изследвания. Без абонаментни такси изследванията стават достъпни за учени, институции и университети по целия свят, което ускорява иновациите, задълбоченото мислене и творчеството, тъй като изследователите могат веднага да надграждат работ [rest of string was truncated].
+        /// </summary>
+        public static string OpenAccess_Description {
+            get {
+                return ResourceManager.GetString("OpenAccess_Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Списание ЛИнК е и ще остане в &lt;span&gt;отворен достъп&lt;/span&gt;..
+        /// </summary>
+        public static string OpenAccess_Lead {
+            get {
+                return ResourceManager.GetString("OpenAccess_Lead", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Списание ЛИнК се разпространява под лиценз &lt;a href=&quot;https://creativecommons.org/licenses/by-nc/4.0/&quot; target=&quot;_blank&quot; rel=&quot;license noopener&quot;&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt;. Той осигурява незабавен и безплатен достъп до съдържанието ни и позволява на всеки потребител да чете, сваля, копира, разпространява, отпечатва, търси или създава връзки към пълните текстове на статиите, да ги обхожда за индексиране, да ги използва като данни в софтуер, както и да ги преработва, адаптира, трансформира и надгражда във в [rest of string was truncated].
+        /// </summary>
+        public static string OpenAccess_License {
+            get {
+                return ResourceManager.GetString("OpenAccess_License", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Отворен достъп.
+        /// </summary>
+        public static string OpenAccess_Title {
+            get {
+                return ResourceManager.GetString("OpenAccess_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Прегледайте броевете на списанието..
         /// </summary>
         public static string PortfolioSection_Description {

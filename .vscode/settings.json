@@ -6,4 +6,7 @@
     "files.trimTrailingWhitespace": true,
     "files.trimTrailingWhitespaceInRegexAndStrings": true,
     "dotnet.defaultSolution": "linc.slnx",
+    "cSpell.words": [
+        "Browsable"
+    ],
 }
