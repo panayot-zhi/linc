@@ -1239,7 +1239,7 @@
     <value>All</value>
   </data>
   <data name="FeaturedSection_Submit_Description" xml:space="preserve">
-    <value>Send your manuscript to the editorial staff at &lt;a class="nav-link" href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" class="nav-link" href="https://test.linc.uni-plovdiv.bg/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="nav-link scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;.</value>
+    <value>Send your manuscript to the editorial staff at &lt;a class="nav-link" href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" class="nav-link" href="/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="nav-link scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;.</value>
   </data>
   <data name="NextPage_Label" xml:space="preserve">
     <value>Next</value>
