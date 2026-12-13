@@ -228,6 +228,25 @@ th.sortable::before {
 }
 
 /*
+    Creative Commons license badge (Views/Shared/_License.cshtml):
+    next to the ISSN lines in About and at the standard 88x31 button size in the footer
+*/
+.license-badge {
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.license-badge img {
+    display: block;
+    width: auto;
+    height: 48px;
+}
+
+#footer .license-badge img {
+    height: 31px;
+}
+
+/*
     board member picture links to the member's ORCID or other profile;
     only the border color changes on hover, so nothing moves
 */
