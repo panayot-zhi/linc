@@ -2392,6 +2392,33 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Покана за публикуване&lt;/strong&gt; в брой 1, година 4 на тема „(БЕЗ)ГРАНИЦА/И“. Срок за изпращане на ръкописи: 30.10.2026 г..
+        /// </summary>
+        public static string Hero_CallForPapers {
+            get {
+                return ResourceManager.GetString("Hero_CallForPapers", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Текущ брой.
+        /// </summary>
+        public static string Hero_CurrentIssue_Title {
+            get {
+                return ResourceManager.GetString("Hero_CurrentIssue_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Научно списание на Филологическия факултет на Пловдивския университет „Паисий Хилендарски“.
+        /// </summary>
+        public static string Hero_Eyebrow {
+            get {
+                return ResourceManager.GetString("Hero_Eyebrow", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Използване на бисквитки.
         /// </summary>
         public static string HomeCookies_Title {
@@ -3625,7 +3652,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Начало.
+        ///   Looks up a localized string similar to Текущ брой.
         /// </summary>
         public static string NavItem_Home {
             get {
@@ -4957,7 +4984,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Научно списание на Филологическия факултет на Пловдивския университет &quot;Паисий Хилендарски&quot; ПОКАНА ЗА ПУБЛИКУВАНЕ В БРОЙ 1, ГОДИНА 4. Темата е (БЕЗ)ГРАНИЦА/И. СРОК ЗА ИЗПРАЩАНЕ НА РЪКОПИСИ 30.10.2026 г..
+        ///   Looks up a localized string similar to Научно списание в отворен достъп с двойно анонимно рецензиране в областта на лингвистиката, литературата, образованието и културата. Излиза два пъти годишно – през януари и юни, на български и английски език..
         /// </summary>
         public static string Welcome_Description {
             get {
@@ -4966,7 +4993,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Добре дошли на &lt;span&gt;ЛИнК.uni-plovdiv.bg&lt;/span&gt;.
+        ///   Looks up a localized string similar to Лингвистика, интерпретация, концепции.
         /// </summary>
         public static string Welcome_Message {
             get {

@@ -773,7 +773,7 @@
     <value>Start editing</value>
   </data>
   <data name="NavItem_Home" xml:space="preserve">
-    <value>Home</value>
+    <value>Current issue</value>
   </data>
   <data name="NavItem_Library" xml:space="preserve">
     <value>Library</value>
@@ -1044,7 +1044,7 @@
     <value>version</value>
   </data>
   <data name="Welcome_Message" xml:space="preserve">
-    <value>Welcome to &lt;span&gt;LInC.uni-plovdiv.bg&lt;/span&gt;</value>
+    <value>Linguistics, Interpretations, Concepts</value>
   </data>
   <data name="ChangePasswordModel_ConfirmPassword" xml:space="preserve">
     <value>Confirm new password</value>
@@ -1860,7 +1860,7 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>List of indexes</value>
   </data>
   <data name="Welcome_Description" xml:space="preserve">
-    <value>Academic Journal of the Faculty of Philology at Paisii Hilendarski University of Plovdiv. CALL FOR PAPERS FOR ISSUE 1, YEAR 4: (WITHOUT) BORDER/S. SUBMISSION DEADLINE OCTOBER 30, 2026.</value>
+    <value>An open access journal with double-blind peer review in linguistics, literature, education and culture. Published twice a year, in January and June, in Bulgarian and English.</value>
   </data>
   <data name="FaqSection_Faq1_Question" xml:space="preserve">
     <value>How many issues come out every year?</value>
@@ -1891,5 +1891,14 @@ The manuscript file must have a .doc or .docx extension.</value>
   </data>
   <data name="OpenAccess_License" xml:space="preserve">
     <value>LInC journal operates under a &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt; license. This allows for immediate free-of-charge access to our content and permits any user to read, download, copy, distribute, print, search, or link to the full texts of articles, crawl them for indexing, pass them as data to software, as well as remix, adapt, transform, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator.</value>
+  </data>
+  <data name="Hero_CurrentIssue_Title" xml:space="preserve">
+    <value>Current issue</value>
+  </data>
+  <data name="Hero_Eyebrow" xml:space="preserve">
+    <value>Academic journal of the Faculty of Philology at Paisii Hilendarski University of Plovdiv</value>
+  </data>
+  <data name="Hero_CallForPapers" xml:space="preserve">
+    <value>&lt;strong&gt;Call for papers&lt;/strong&gt; for issue 1, year 4: “(WITHOUT) BORDER/S”. Submission deadline: 30 October 2026.</value>
   </data>
 </root>

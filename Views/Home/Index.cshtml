@@ -10,20 +10,68 @@
 
     var requestCulture = Context.Features.Get<IRequestCultureFeature>();
     var currentCulture = requestCulture?.RequestCulture.UICulture.Name ?? "bg";
+    var currentIssue = Model?.CurrentIssue;
 }
 
 @section Hero {
     <!-- ======= Hero Section ======= -->
     <section id="hero" class="d-flex align-items-center hero-@currentCulture">
+
+        @* top strip of the hero: call for papers on the left (hidden when Hero_CallForPapers is empty), Open Access and license badges on the right *@
+        <div class="hero-badges">
+            <div class="container">
+                @if (!string.IsNullOrWhiteSpace(HtmlLocalizer["Hero_CallForPapers"].Value))
+                {
+                    <p class="hero-call-for-papers">
+                        <i class="bx bxs-megaphone"></i>
+                        <span>@HtmlLocalizer["Hero_CallForPapers"]</span>
+                    </p>
+                }
+                <partial name="_AccessBadges" />
+            </div>
+        </div>
+
         <div class="container" data-aos="zoom-out" data-aos-delay="100">
-            
+
             @* TODO: можем ли да регистрираме линк.uni-plovdiv.bg *@
 
-            <h1>@HtmlLocalizer["Welcome_Message"]</h1>  @* TODO: да се попълни с кратко обобщение на мисията *@
-            <h2 contenteditable-for="Welcome_Description"></h2>
-            <div class="d-flex">
-                <a href="#about" class="btn-get-started scrollto">@HtmlLocalizer["GetStarted_Message"]</a>
-                @* <a href="https://www.youtube.com/watch?v=ouH107WFcQk" class="glightbox btn-watch-video"><i class="bi bi-play-circle"></i><span>@HtmlLocalizer["WatchVideo_Message"]</span></a> *@
+            <div class="row align-items-center">
+
+                @if (currentIssue != null)
+                {
+                    var issueLabel = IIssueService.DisplayIssueLabelInformation(currentIssue.IssueNumber, currentIssue.ReleaseYear);
+
+                    @* the latest published issue; the cover is hidden on small screens, where the button leads to it *@
+                    <div class="col-lg-5 d-none d-lg-flex hero-current-issue">
+                        <span class="hero-current-issue-label">@HtmlLocalizer["Hero_CurrentIssue_Title"]</span>
+                        <a asp-controller="Issue" asp-action="Details" asp-route-id="@currentIssue.Id">
+                            <img src="@Url.Action("LoadIssueDocument", "Document", new { issueId = currentIssue.Id, documentId = currentIssue.CoverPageId })"
+                                 class="img-fluid" alt="@HtmlLocalizer["Issue_Zoom_Label", issueLabel]">
+                        </a>
+                        <span class="hero-current-issue-caption">
+                            @HtmlLocalizer["Issue_Number_Label"] @currentIssue.IssueNumber · @currentIssue.ReleaseDate.ToString("MMMM yyyy")
+                        </span>
+                    </div>
+                }
+
+                <div class="@(currentIssue != null ? "col-lg-7 ps-lg-5" : "col-12") hero-welcome">
+                    <p class="hero-eyebrow">@HtmlLocalizer["Hero_Eyebrow"]</p>
+                    <h1>@HtmlLocalizer["Welcome_Message"]</h1>
+                    <h2 contenteditable-for="Welcome_Description"></h2>
+
+                    <div class="d-flex align-items-center">
+                        @if (currentIssue != null)
+                        {
+                            <a asp-controller="Issue" asp-action="Details" asp-route-id="@currentIssue.Id" class="btn-get-started">@HtmlLocalizer["Issue_Details_Label"]</a>
+                            <a href="#about" class="btn-watch-video scrollto"><i class="bi bi-arrow-down-circle"></i><span>@HtmlLocalizer["GetStarted_Message"]</span></a>
+                        }
+                        else
+                        {
+                            <a href="#about" class="btn-get-started scrollto">@HtmlLocalizer["GetStarted_Message"]</a>
+                        }
+                        @* <a href="https://www.youtube.com/watch?v=ouH107WFcQk" class="glightbox btn-watch-video"><i class="bi bi-play-circle"></i><span>@HtmlLocalizer["WatchVideo_Message"]</span></a> *@
+                    </div>
+                </div>
             </div>
         </div>
     </section><!-- End Hero -->

@@ -242,7 +242,20 @@ th.sortable::before {
     height: 48px;
 }
 
-#footer .license-badge img {
+/* Open Access and license badges side by side (Views/Shared/_AccessBadges.cshtml): hero, issue details, footer */
+.access-badges {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.access-badges img {
+    display: block;
+    width: auto;
+    height: 40px;
+}
+
+#footer .access-badges img {
     height: 31px;
 }
 
@@ -419,13 +432,140 @@ section#testimonials {
 # Hero Section
 --------------------------------------------------------------*/
 #hero.hero-bg {
-    background-position-y: -20%;
-    background-repeat: no-repeat;
+    background-position-y: 338%;
+    background-repeat: repeat-y;
 }
 
 #hero.hero-en {
     background-position-y: 140%;
-    background-repeat: no-repeat;
+    background-repeat: repeat-y;
+}
+
+/* top strip of the hero: call for papers on the left, Open Access and license badges on the right */
+#hero .hero-badges {
+    position: absolute;
+    top: 24px;
+    left: 0;
+    right: 0;
+    z-index: 2;
+}
+
+#hero .hero-badges .container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 24px;
+}
+
+#hero .access-badges {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+#hero .hero-badges img {
+    height: 40px;
+    width: auto;
+}
+
+/* small screens: the strip joins the normal flow above the welcome text, call for papers on top, badges right below it */
+@media (max-width: 991.98px) {
+    #hero {
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+        min-height: 100vh;
+        padding: 24px 0 40px 0;
+    }
+
+    #hero .hero-badges {
+        position: relative;
+        top: auto;
+        width: 100%;
+        margin-bottom: 32px;
+    }
+
+    #hero .hero-badges .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    #hero .hero-call-for-papers {
+        margin: 0;
+        width: 100%;
+    }
+
+    #hero .access-badges {
+        align-self: flex-end;
+    }
+
+    #hero .hero-badges img {
+        height: 32px;
+    }
+}
+
+/* welcome text: eyebrow line, journal name, short description, call for papers */
+#hero .hero-eyebrow {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #106eea;
+    margin-bottom: 12px;
+}
+
+#hero .hero-welcome h2 {
+    color: #333333;
+}
+
+#hero .hero-call-for-papers {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 auto 0 0;
+    padding: 8px 16px;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.75);
+    border-left: 4px solid #106eea;
+    color: #222222;
+}
+
+#hero .hero-call-for-papers i {
+    color: #106eea;
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+/* cover of the latest published issue, left of the welcome text; display comes from d-none d-lg-flex */
+#hero .hero-current-issue {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+#hero .hero-current-issue-label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    background: #e7f1fd;
+    color: #106eea;
+}
+
+#hero .hero-current-issue img {
+    max-height: 50vh;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s;
+}
+
+#hero .hero-current-issue a:hover img {
+    transform: scale(1.03);
+}
+
+#hero .hero-current-issue-caption {
+    font-weight: 600;
+    color: #444444;
 }
 
 /*--------------------------------------------------------------

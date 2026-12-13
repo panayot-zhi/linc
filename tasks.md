@@ -8,7 +8,7 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 
 ### License (CC BY-NC-ND 4.0 -> CC BY-NC 4.0)
 - [x] Add the license icon (PNG from the editors): wwwroot/img/partners/by-nc.eu.png.
-- [ ] Partial Views/Shared/_License.cshtml (linked badge, SiteConstant.LicenseUrl) is rendered in the footer of _Layout and in _About; still to add in Issue/Details (and on the article page once it exists).
+- [x] Partial Views/Shared/_License.cshtml (linked badge, SiteConstant.LicenseUrl) is rendered in the footer of _Layout and in _About; Views/Shared/_AccessBadges.cshtml (Open Access + license) in the hero and under the details box in Issue/Details. Still to add on the article page once it exists.
 - [x] AboutSection_Footer_RowThree: BY-NC-ND -> BY-NC, linked to the license page.
 - [ ] Views/Shared/Pdfs/Agreement.cshtml: license name and both URLs by-nc-nd -> by-nc.
 - [ ] Replace wwwroot/docs/publication_agreement.doc with a version that names BY-NC.
@@ -46,7 +46,8 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 ### Issues and articles
 - [ ] Rename "Issues" to "Archive": NavItem_Portfolio, PortfolioSection_Title.
 - [ ] Re-enable IssueController.Index as a list of all issues (the home page shows only 6) and point "Archive" to it.
-- [ ] Current Issue: IIssueService.GetCurrentIssueAsync() (latest available by ReleaseDate), used by the home page and the footer suggestions (now LastUpdated and Max(Id)); IssueController.Current and a menu item.
+- [x] Current issue in the hero: IndexViewModel.CurrentIssue (latest available by ReleaseDate) with its cover; NavItem_Home reads "Current issue" / "Текущ брой".
+- [ ] Footer suggestions still pick the issue by Max(Id) (ContentService.GetSourceSuggestions): use the same latest-by-ReleaseDate rule.
 
 ### Article page (future change, not part of the DOAJ changes)
 - [ ] When a source PDF is uploaded, extract the abstract, keywords and references from it automatically and store them on ApplicationSource (migration).

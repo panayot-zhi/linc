@@ -773,7 +773,7 @@
     <value>Режим редакция</value>
   </data>
   <data name="NavItem_Home" xml:space="preserve">
-    <value>Начало</value>
+    <value>Текущ брой</value>
   </data>
   <data name="NavItem_Library" xml:space="preserve">
     <value>Библиотека</value>
@@ -1044,7 +1044,7 @@
     <value>версия</value>
   </data>
   <data name="Welcome_Message" xml:space="preserve">
-    <value>Добре дошли на &lt;span&gt;ЛИнК.uni-plovdiv.bg&lt;/span&gt;</value>
+    <value>Лингвистика, интерпретация, концепции</value>
   </data>
   <data name="ChangePasswordModel_ConfirmPassword" xml:space="preserve">
     <value>Потвърди нова парола</value>
@@ -1861,7 +1861,7 @@
     <value>Списък съдържания</value>
   </data>
   <data name="Welcome_Description" xml:space="preserve">
-    <value>Научно списание на Филологическия факултет на Пловдивския университет "Паисий Хилендарски" ПОКАНА ЗА ПУБЛИКУВАНЕ В БРОЙ 1, ГОДИНА 4. Темата е (БЕЗ)ГРАНИЦА/И. СРОК ЗА ИЗПРАЩАНЕ НА РЪКОПИСИ 30.10.2026 г.</value>
+    <value>Научно списание в отворен достъп с двойно анонимно рецензиране в областта на лингвистиката, литературата, образованието и културата. Излиза два пъти годишно – през януари и юни, на български и английски език.</value>
   </data>
   <data name="FaqSection_Faq1_Question" xml:space="preserve">
     <value>Колко броя на списанието се издават годишно?</value>
@@ -1908,5 +1908,14 @@ https://www.ilovepdf.com/</value>
   </data>
   <data name="OpenAccess_License" xml:space="preserve">
     <value>Списание ЛИнК се разпространява под лиценз &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt;. Той осигурява незабавен и безплатен достъп до съдържанието ни и позволява на всеки потребител да чете, сваля, копира, разпространява, отпечатва, търси или създава връзки към пълните текстове на статиите, да ги обхожда за индексиране, да ги използва като данни в софтуер, както и да ги преработва, адаптира, трансформира и надгражда във всякакъв носител или формат, само за некомерсиални цели и само при посочване на автора.</value>
+  </data>
+  <data name="Hero_CurrentIssue_Title" xml:space="preserve">
+    <value>Текущ брой</value>
+  </data>
+  <data name="Hero_Eyebrow" xml:space="preserve">
+    <value>Научно списание на Филологическия факултет на Пловдивския университет „Паисий Хилендарски“</value>
+  </data>
+  <data name="Hero_CallForPapers" xml:space="preserve">
+    <value>&lt;strong&gt;Покана за публикуване&lt;/strong&gt; в брой 1, година 4 на тема „(БЕЗ)ГРАНИЦА/И“. Срок за изпращане на ръкописи: 30.10.2026 г.</value>
   </data>
 </root>

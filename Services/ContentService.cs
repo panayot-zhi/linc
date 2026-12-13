@@ -97,6 +97,9 @@ public class ContentService : IContentService
 
         viewModel.PortfolioViewModel = issuesViewModel;
 
+        // the list holds published issues, latest release first
+        viewModel.CurrentIssue = issuesList.FirstOrDefault();
+
         return viewModel;
     }
 
