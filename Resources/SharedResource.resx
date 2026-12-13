@@ -1239,8 +1239,8 @@
     <value>Всички</value>
   </data>
   <data name="FeaturedSection_Submit_Description" xml:space="preserve">
-    <value>Изпратете ръкописа си на редакционния email адрес &lt;a class="nav-link" href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;.
-Преди това се запознайте с &lt;a target="_blank" class="nav-link" href="/docs/bg/technical_requirements.doc"&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class="nav-link scrollto" href="#codex"&gt;Етичния кодекс на списанието&lt;/a&gt;.</value>
+    <value>Изпратете ръкописа си на редакционния email адрес &lt;a href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;.
+Преди това се запознайте с &lt;a target="_blank" href="/docs/bg/technical_requirements.doc"&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class="scrollto" href="#codex"&gt;Етичния кодекс на списанието&lt;/a&gt;.</value>
   </data>
   <data name="NextPage_Label" xml:space="preserve">
     <value>Напред</value>
@@ -1606,7 +1606,7 @@
     <value>Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката.</value>
   </data>
   <data name="FeaturedSection_Review_Description" xml:space="preserve">
-    <value>След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област.</value>
+    <value>Всеки ръкопис първо се проверява за плагиатство чрез платформата &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt;. След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област.</value>
   </data>
   <data name="FeaturedSection_Team_Description" xml:space="preserve">
     <value>В редакторския екип на изданието участват хабилитирани преподаватели от Филологическия факултет на Пловдивския университет „Паисий Хилендарски“. Членове на Редакционния борд са изявени изследователи от различни страни и научни организации.</value>

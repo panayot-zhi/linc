@@ -2095,7 +2095,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област..
+        ///   Looks up a localized string similar to Всеки ръкопис първо се проверява за плагиатство чрез платформата &lt;a href=&quot;https://panel.strikeplagiarism.com/#/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;. След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област..
         /// </summary>
         public static string FeaturedSection_Review_Description {
             get {
@@ -2113,7 +2113,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Изпратете ръкописа си на редакционния email адрес &lt;a class=&quot;nav-link&quot; href=&quot;mailto:review-linc@uni-plovdiv.bg&quot;&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. Преди това се запознайте с &lt;a target=&quot;_blank&quot; class=&quot;nav-link&quot; href=&quot;/docs/bg/technical_requirements.doc&quot;&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class=&quot;nav-link scrollto&quot; href=&quot;#codex&quot;&gt;Етичния кодекс на списанието&lt;/a&gt;..
+        ///   Looks up a localized string similar to Изпратете ръкописа си на редакционния email адрес &lt;a href=&quot;mailto:review-linc@uni-plovdiv.bg&quot;&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. Преди това се запознайте с &lt;a target=&quot;_blank&quot; href=&quot;/docs/bg/technical_requirements.doc&quot;&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class=&quot;scrollto&quot; href=&quot;#codex&quot;&gt;Етичния кодекс на списанието&lt;/a&gt;..
         /// </summary>
         public static string FeaturedSection_Submit_Description {
             get {

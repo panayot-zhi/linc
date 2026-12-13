@@ -1239,7 +1239,7 @@
     <value>All</value>
   </data>
   <data name="FeaturedSection_Submit_Description" xml:space="preserve">
-    <value>Send your manuscript to the editorial staff at &lt;a class="nav-link" href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" class="nav-link" href="/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="nav-link scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;.</value>
+    <value>Send your manuscript to the editorial staff at &lt;a href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" href="/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;.</value>
   </data>
   <data name="NextPage_Label" xml:space="preserve">
     <value>Next</value>
@@ -1605,7 +1605,7 @@
     <value>The journal accepts publications in Bulgarian and English. They can be of interest to specialists in various branches of the humanities.</value>
   </data>
   <data name="FeaturedSection_Review_Description" xml:space="preserve">
-    <value>In the event of initial approval editors will delete any personal information and send the manuscript to two anonymous reviewers who are experts in the area of the research.</value>
+    <value>Every manuscript is first checked for plagiarism through the &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform. In the event of initial approval editors will delete any personal information and send the manuscript to two anonymous reviewers who are experts in the area of the research.</value>
   </data>
   <data name="FeaturedSection_Team_Description" xml:space="preserve">
     <value>The members of the editorial team are  full professors and associate professors from the Faculty of Philology at Paisii Hilendarski University of Plovdiv. The members of the Editorial Board are renowned researchers from  various countries and scientific organisations.</value>

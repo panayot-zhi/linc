@@ -218,8 +218,13 @@ th.sortable::before {
     margin: 5px 0;
 }
 
-.featured-services .description a.nav-link {
-    display: inline;
+/*
+    links in the featured boxes use the site link color; when the box turns
+    blue on hover they become white and underlined, so they stay visible
+*/
+.featured-services .icon-box:hover .description a {
+    color: #fff;
+    text-decoration: underline;
 }
 
 /*
