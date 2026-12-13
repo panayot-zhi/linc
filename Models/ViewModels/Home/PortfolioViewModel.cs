@@ -2,6 +2,11 @@
 {
     public class PortfolioViewModel
     {
+        /// <summary>
+        /// Issues shown on one page of the archive section.
+        /// </summary>
+        public const int PageSize = 6;
+
         public List<int> IssueYears { get; set; }
 
         public List<IssueViewModel> Issues { get; set; }

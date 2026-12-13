@@ -15,27 +15,32 @@
         <div class="row" data-aos="fade-up" data-aos-delay="100">
             <div class="col-lg-12 d-flex justify-content-center">
                 <ul id="portfolio-flters">
-                    <li data-filter="*" class="filter-active">@HtmlLocalizer["PortfolioSection_Filter_All"]</li>
+                    <li data-year="*" class="filter-active">@HtmlLocalizer["PortfolioSection_Filter_All"]</li>
                     @if (Model != null)
                     {
                         @foreach (var year in Model.IssueYears)
                         {
-                            <li data-filter=".filter-@year">@year</li>
+                            <li data-year="@year">@year</li>
                         }
                     }
                 </ul>
             </div>
         </div>
 
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="200">
-            
+        @* every published issue is rendered; bizland.js shows one page of PageSize issues at a time *@
+        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="200" data-page-size="@PortfolioViewModel.PageSize">
+
             @if (Model != null)
             {
-                foreach (var issue in Model.Issues)
+                for (var i = 0; i < Model.Issues.Count; i++)
                 {
-                    <div class="col-lg-4 col-md-6 portfolio-item filter-@issue.ReleaseYear">
+                    var issue = Model.Issues[i];
+                    var issueLabel = $"{HtmlLocalizer["Issue_Number_Label"].Value} {IIssueService.DisplayIssueLabelInformation(issue.IssueNumber, issue.ReleaseYear)}";
+
+                    <div class="col-lg-4 col-md-6 portfolio-item" data-year="@issue.ReleaseYear" data-label="@issueLabel">
                         <a asp-controller="Issue" asp-action="Details" asp-route-id="@issue.Id">
-                            <img src="@Url.Action("LoadIssueDocument", "Document", new { issueId = issue.Id, documentId = issue.CoverPageId })" class="img-fluid" alt="">
+                            <img src="@Url.Action("LoadIssueDocument", "Document", new { issueId = issue.Id, documentId = issue.CoverPageId })" class="img-fluid" alt=""
+                                 loading="@(i < PortfolioViewModel.PageSize ? "eager" : "lazy")">
                         </a>
                         <div class="portfolio-info">
                             <h4>@HtmlLocalizer["Issue_Number_Label"] @issue.IssueNumber</h4>
@@ -56,6 +61,9 @@
             }
 
         </div>
+
+        @* dots for the pages of issues, filled in by bizland.js: the latest page first, then older ones *@
+        <div id="portfolio-pager" class="portfolio-pager d-none"></div>
 
     </div>
 </section>

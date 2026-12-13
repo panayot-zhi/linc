@@ -216,33 +216,88 @@
     });
 
     /**
-     * Porfolio isotope and filter
+     * Archive of issues: year filter and pages
+     *
+     * All published issues are rendered newest first. Only one page of them is
+     * visible at a time: page 0 holds the latest issues of the selected year (or
+     * of all years). The first dot is the latest page, the next dots go back to
+     * older issues.
      */
     window.addEventListener('load', () => {
         let portfolioContainer = select('.portfolio-container');
-        if (portfolioContainer) {
-            let portfolioIsotope = new Isotope(portfolioContainer, {
-                itemSelector: '.portfolio-item'
-            });
-
-            let portfolioFilters = select('#portfolio-flters li', true);
-
-            on('click', '#portfolio-flters li', function (e) {
-                e.preventDefault();
-                portfolioFilters.forEach(function (el) {
-                    el.classList.remove('filter-active');
-                });
-                this.classList.add('filter-active');
-
-                portfolioIsotope.arrange({
-                    filter: this.getAttribute('data-filter')
-                });
-                portfolioIsotope.on('arrangeComplete', function () {
-                    AOS.refresh()
-                });
-            }, true);
+        if (!portfolioContainer) {
+            return;
         }
 
+        const pageSize = parseInt(portfolioContainer.dataset.pageSize, 10) || 6;
+        const portfolioItems = select('.portfolio-container .portfolio-item', true);
+        const portfolioFilters = select('#portfolio-flters li', true);
+        const portfolioPager = select('#portfolio-pager');
+
+        let currentYear = '*';
+
+        // marks the issues of the given page as visible and redraws the dots
+        const selectPage = (page) => {
+            const matching = portfolioItems.filter(item => currentYear === '*' || item.dataset.year === currentYear);
+            const pageCount = Math.ceil(matching.length / pageSize);
+
+            portfolioItems.forEach(item => item.classList.remove('archive-visible'));
+            matching.slice(page * pageSize, (page + 1) * pageSize)
+                .forEach(item => item.classList.add('archive-visible'));
+
+            portfolioPager.innerHTML = '';
+            portfolioPager.classList.toggle('d-none', pageCount < 2);
+
+            for (let p = 0; p < pageCount; p++) {
+                // a page is newest first, so its label reads from its last issue to its first
+                const pageItems = matching.slice(p * pageSize, (p + 1) * pageSize);
+                const label = pageItems.length > 1
+                    ? `${pageItems[pageItems.length - 1].dataset.label} – ${pageItems[0].dataset.label}`
+                    : pageItems[0].dataset.label;
+
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.className = 'portfolio-pager-dot';
+                dot.title = label;
+                dot.setAttribute('aria-label', label);
+                if (p === page) {
+                    dot.classList.add('active');
+                    dot.setAttribute('aria-current', 'true');
+                }
+                dot.addEventListener('click', () => showPage(p));
+                portfolioPager.appendChild(dot);
+            }
+        };
+
+        selectPage(0);
+
+        let portfolioIsotope = new Isotope(portfolioContainer, {
+            itemSelector: '.portfolio-item',
+            filter: '.archive-visible'
+        });
+
+        portfolioIsotope.on('arrangeComplete', function () {
+            AOS.refresh()
+        });
+
+        // covers past the first page load lazily, when their page is shown
+        select('.portfolio-container img', true).forEach(img => {
+            img.addEventListener('load', () => portfolioIsotope.layout());
+        });
+
+        const showPage = (page) => {
+            selectPage(page);
+            portfolioIsotope.arrange();
+        };
+
+        portfolioFilters.forEach(filter => filter.addEventListener('click', function (e) {
+            e.preventDefault();
+            portfolioFilters.forEach(el => el.classList.remove('filter-active'));
+            this.classList.add('filter-active');
+
+            currentYear = this.dataset.year;
+            showPage(0);
+        }));
     });
 
     /**

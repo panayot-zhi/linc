@@ -65,8 +65,9 @@ public class ContentService : IContentService
 
         var issuesList = await _dbContext.Issues
             .Include(x => x.Documents)
-            .OrderByDescending(x => x.LastUpdated)
             .Where(x => x.IsAvailable)
+            .OrderByDescending(x => x.ReleaseDate)
+            .ThenByDescending(x => x.IssueNumber)
             .Select(x => new IssueViewModel()
             {
                 Id = x.Id,
@@ -81,15 +82,16 @@ public class ContentService : IContentService
                 //     .ToList()
 
             })
-            .Take(6)
             .ToListAsync();
 
+        // all published issues are rendered, the archive section pages through them on the client
         var issuesViewModel = new PortfolioViewModel()
         {
             Issues = issuesList,
             IssueYears = issuesList
-                .GroupBy(x => x.ReleaseYear)
-                .Select(g => g.Key)
+                .Select(x => x.ReleaseYear)
+                .Distinct()
+                .OrderByDescending(x => x)
                 .ToList()
         };
 

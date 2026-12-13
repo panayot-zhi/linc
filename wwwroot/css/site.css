@@ -223,45 +223,21 @@ th.sortable::before {
 }
 
 /*
-    social icons on board members
+    board member picture links to the member's ORCID or other profile;
+    only the border color changes on hover, so nothing moves
 */
-.testimonials .social {
-    opacity: 0;
-    visibility: hidden;
-    transition: ease-in-out 0.3s;
-    text-align: center;
-}
-
-.testimonials .social a {
-    transition: color 0.3s;
-    color: #222222;
-    margin: 0 3px;
-    padding-top: 7px;
-    border-radius: 4px;
-    width: 36px;
-    height: 36px;
-    background: #106eea;
-    background: rgba(16, 110, 234, 0.8);
-    transition: ease-in-out 0.3s;
-    display: none;
-    color: #fff;
-}
-
-.testimonials .social a:hover {
-    background: #3b8af2;
-}
-
-.testimonials .social i {
-    font-size: 18px;
-}
-
-.testimonials:hover .social a {
+.testimonials .testimonial-link {
     display: inline-block;
+    border-radius: 50%;
 }
 
-.testimonials:hover .social {
-    visibility: visible;
-    opacity: 1;
+.testimonials .testimonial-link .testimonial-img {
+    transition: border-color 0.3s;
+}
+
+.testimonials .testimonial-link:hover .testimonial-img,
+.testimonials .testimonial-link:focus-visible .testimonial-img {
+    border-color: rgba(16, 110, 234, 0.8);
 }
 
 /*--------------------------------------------------------------
@@ -832,4 +808,31 @@ section#testimonials {
 input[readonly],
 input[readonly]:focus {
     background-color: var(--bs-secondary-bg);
+}
+
+/* dots for the pages of the archive section */
+.portfolio .portfolio-pager {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.portfolio .portfolio-pager-dot {
+    width: 12px;
+    height: 12px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background-color: #c5ceda;
+    transition: background-color 0.3s;
+}
+
+.portfolio .portfolio-pager-dot:hover {
+    background-color: #8fa2bb;
+}
+
+.portfolio .portfolio-pager-dot.active {
+    background-color: #106eea;
 }
