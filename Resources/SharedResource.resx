@@ -545,6 +545,9 @@
   <data name="HomeIndex_Title" xml:space="preserve">
     <value>Начало</value>
   </data>
+  <data name="HomeIndex_Keywords" xml:space="preserve">
+    <value>лингвистика, литература, образование, култура, рецензии за академични книги</value>
+  </data>
   <data name="HomePrivacy_Title" xml:space="preserve">
     <value>Политика за поверителност</value>
   </data>
@@ -1576,13 +1579,13 @@
     <value>Изданието се стреми да формира пространство на толерантния и стойностен интелектуален дебат върху проблемите, занимаващи съвременните изследователи хуманитаристи, да популяризира постиженията на български и чужди учени, да се съобразява с потребностите на читателска аудитория със специфични интереси и подготвеност.</value>
   </data>
   <data name="AboutSection_Footer_RowThree" xml:space="preserve">
-    <value>Лиценз: CC BY-NC-ND 4.0 / Attribution-NonCommercial-NoDerivatives 4.0 International</value>
+    <value>Лиценз: &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons Attribution-NonCommercial 4.0 International&lt;/a&gt;</value>
   </data>
   <data name="AboutSection_Footer_RowTwo" xml:space="preserve">
     <value>Списанието се финансира от Пловдивския университет и се издава от Пловдивско университетско издателство.</value>
   </data>
   <data name="AboutSection_Goals_Description" xml:space="preserve">
-    <value>„Лингвистика, интерпретация, концепции“ публикува статии по проблеми на теорията, историята и социологията на езика и литературата, културологични, медийни и компаративистки изследвания, проучвания относно диалозите между изкуствата, трудове върху стратегиите и практиките в хуманитарното образование, рецензии за академични книги.</value>
+    <value>„Лингвистика, интерпретация, концепции“ публикува научни статии в областта на &lt;strong&gt;лингвистиката&lt;/strong&gt; (теория, история и социология на езика), &lt;strong&gt;литературата&lt;/strong&gt; (теория и история на литературата, компаративистика, диалози между изкуствата), &lt;strong&gt;образованието&lt;/strong&gt; (стратегии и практики в обучението по език, литература и хуманитарни дисциплини) и &lt;strong&gt;културата&lt;/strong&gt; (културологични и медийни изследвания), както и &lt;strong&gt;рецензии за академични книги&lt;/strong&gt; в тези области.</value>
   </data>
   <data name="AboutSection_Mission_Description" xml:space="preserve">
     <value>Списанието предоставя трибуна на изследователи с различни методологически нагласи, от различни поколения и идентифициращи се с различни културни традиции и контексти.</value>

@@ -1,17 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
+  <!--
+    Microsoft ResX Schema
+
     Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
     associated with the data types.
-    
+
     Example:
-    
+
     ... ado.net/XML headers & schema ...
     <resheader name="resmimetype">text/microsoft-resx</resheader>
     <resheader name="version">2.0</resheader>
@@ -26,36 +26,36 @@
         <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
         <comment>This is a comment</comment>
     </data>
-                
-    There are any number of "resheader" rows that contain simple 
+
+    There are any number of "resheader" rows that contain simple
     name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
     mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
     extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
     read any of the formats listed below.
-    
+
     mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
             : and then encoded with base64 encoding.
-    
+
     mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
             : and then encoded with base64 encoding.
 
     mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
+    value   : The object must be serialized into a byte array
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
@@ -544,6 +544,9 @@
   </data>
   <data name="HomeIndex_Title" xml:space="preserve">
     <value>Home</value>
+  </data>
+  <data name="HomeIndex_Keywords" xml:space="preserve">
+    <value>Linguistics, Literature, Education, Culture, Academic book reviews</value>
   </data>
   <data name="HomePrivacy_Title" xml:space="preserve">
     <value>Privacy policy</value>
@@ -1239,7 +1242,7 @@
     <value>All</value>
   </data>
   <data name="FeaturedSection_Submit_Description" xml:space="preserve">
-    <value>Send your manuscript to the editorial staff at &lt;a href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" href="/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;. In line with COPE guidelines, AI tools cannot be credited as authors, and authors remain fully accountable for any content generated or assisted by AI.</value>
+    <value>Send your manuscript to the editorial staff at &lt;a href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" href="/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;. AI tools cannot be credited as authors, and authors remain fully accountable for any content generated or assisted by AI.</value>
   </data>
   <data name="NextPage_Label" xml:space="preserve">
     <value>Next</value>
@@ -1575,13 +1578,13 @@
     <value>The journal seeks to create a forum for tolerant and valuable intellectual debate on issues engaging contemporary researchers in the humanities, to popularise the achievements of Bulgarian and foreign scholars, and to accommodate the needs of a readership with specific interests and backgrounds.</value>
   </data>
   <data name="AboutSection_Footer_RowThree" xml:space="preserve">
-    <value>Licence: CC BY-NC-ND 4.0 / Attribution-NonCommercial-NoDerivatives 4.0 International</value>
+    <value>License: &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons Attribution-NonCommercial 4.0 International&lt;/a&gt;</value>
   </data>
   <data name="AboutSection_Footer_RowTwo" xml:space="preserve">
     <value>The journal is funded by Paisii Hilendarski University of Plovdiv, and is published by Plovdiv University Press.</value>
   </data>
   <data name="AboutSection_Goals_Description" xml:space="preserve">
-    <value>LInC publishes articles on topics in the theory, history and sociology of language and literature, culture studies, media studies, comparative studies, studies on dialogues between the arts, studies on educational strategies and practices in the humanities, and academic book reviews.</value>
+    <value>LInC publishes research articles in &lt;strong&gt;Linguistics&lt;/strong&gt; (theory, history and sociology of language), &lt;strong&gt;Literature&lt;/strong&gt; (literary theory and history, comparative studies, dialogues between the arts), &lt;strong&gt;Education&lt;/strong&gt; (strategies and practices in teaching language, literature and the humanities) and &lt;strong&gt;Culture&lt;/strong&gt; (cultural and media studies), as well as &lt;strong&gt;Academic book reviews&lt;/strong&gt; in these fields.</value>
   </data>
   <data name="AboutSection_Mission_Description" xml:space="preserve">
     <value>The journal provides a platform for researchers with different methods and approaches, belonging to different generations and identifying with different cultural traditions and contexts.</value>

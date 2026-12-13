@@ -106,7 +106,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Лиценз: CC BY-NC-ND 4.0 / Attribution-NonCommercial-NoDerivatives 4.0 International.
+        ///   Looks up a localized string similar to Лиценз: &lt;a href=&quot;https://creativecommons.org/licenses/by-nc/4.0/&quot; target=&quot;_blank&quot; rel=&quot;license noopener&quot;&gt;Creative Commons Attribution-NonCommercial 4.0 International&lt;/a&gt;.
         /// </summary>
         public static string AboutSection_Footer_RowThree {
             get {
@@ -124,7 +124,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to „Лингвистика, интерпретация, концепции“ публикува статии по проблеми на теорията, историята и социологията на езика и литературата, културологични, медийни и компаративистки изследвания, проучвания относно диалозите между изкуствата, трудове върху стратегиите и практиките в хуманитарното образование, рецензии за академични книги..
+        ///   Looks up a localized string similar to „Лингвистика, интерпретация, концепции“ публикува научни статии в областта на &lt;strong&gt;лингвистиката&lt;/strong&gt; (теория, история и социология на езика), &lt;strong&gt;литературата&lt;/strong&gt; (теория и история на литературата, компаративистика, диалози между изкуствата), &lt;strong&gt;образованието&lt;/strong&gt; (стратегии и практики в обучението по език, литература и хуманитарни дисциплини) и &lt;strong&gt;културата&lt;/strong&gt; (културологични и медийни изследвания), както и &lt;strong&gt;рецензии за академични книги&lt;/strong&gt; в тези области..
         /// </summary>
         public static string AboutSection_Goals_Description {
             get {
@@ -2397,6 +2397,15 @@ namespace linc.Resources {
         public static string HomeCookies_Title {
             get {
                 return ResourceManager.GetString("HomeCookies_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to лингвистика, литература, образование, култура, рецензии за академични книги.
+        /// </summary>
+        public static string HomeIndex_Keywords {
+            get {
+                return ResourceManager.GetString("HomeIndex_Keywords", resourceCulture);
             }
         }
         
