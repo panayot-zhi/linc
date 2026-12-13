@@ -255,7 +255,7 @@
   <data name="CodexSection_Authors_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
  &lt;li&gt;
-  може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; Ръкописите се проверяват за плагиатство посредством платформата &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;strikeplagiarism&lt;/a&gt;.
+  може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; Ръкописите се проверяват за плагиатство посредством платформата &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt;.
  &lt;/li&gt;
  &lt;li&gt;
   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;
@@ -1240,7 +1240,7 @@
   </data>
   <data name="FeaturedSection_Submit_Description" xml:space="preserve">
     <value>Изпратете ръкописа си на редакционния email адрес &lt;a href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;.
-Преди това се запознайте с &lt;a target="_blank" href="/docs/bg/technical_requirements.doc"&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class="scrollto" href="#codex"&gt;Етичния кодекс на списанието&lt;/a&gt;.</value>
+Преди това се запознайте с &lt;a target="_blank" href="/docs/bg/technical_requirements.doc"&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class="scrollto" href="#codex"&gt;Етичния кодекс на списанието&lt;/a&gt;. В съответствие с насоките на COPE инструментите с изкуствен интелект не могат да бъдат посочвани като автори, а авторите носят пълна отговорност за всяко съдържание, създадено или подпомогнато с изкуствен интелект.</value>
   </data>
   <data name="NextPage_Label" xml:space="preserve">
     <value>Напред</value>
@@ -1603,13 +1603,13 @@
     <value>Моля, въведете фамилия на рецензент.</value>
   </data>
   <data name="FeaturedSection_International_Description" xml:space="preserve">
-    <value>Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката.</value>
+    <value>Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката. Списанието е и ще остане в &lt;a href="https://www.openaccess.nl/en" target="_blank"&gt;отворен достъп&lt;/a&gt;: цялото му съдържание е свободно достъпно за всички веднага след публикуването.</value>
   </data>
   <data name="FeaturedSection_Review_Description" xml:space="preserve">
     <value>Всеки ръкопис първо се проверява за плагиатство чрез платформата &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt;. След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област.</value>
   </data>
   <data name="FeaturedSection_Team_Description" xml:space="preserve">
-    <value>В редакторския екип на изданието участват хабилитирани преподаватели от Филологическия факултет на Пловдивския университет „Паисий Хилендарски“. Членове на Редакционния борд са изявени изследователи от различни страни и научни организации.</value>
+    <value>В редакторския екип на изданието участват хабилитирани преподаватели от &lt;a href="https://uni-plovdiv.bg/pages/index/41" target="_blank"&gt;Филологическия факултет на Пловдивския университет „Паисий Хилендарски“&lt;/a&gt;. Членове на Редакционния борд са изявени изследователи от различни страни и научни организации.</value>
   </data>
   <data name="JournalDossier_ClearedAssignment" xml:space="preserve">
     <value>Редактор {0} е премахнат от досието.</value>

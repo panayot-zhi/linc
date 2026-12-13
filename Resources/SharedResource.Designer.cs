@@ -871,7 +871,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;  &lt;li&gt;   може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; Ръкописите се проверяват за плагиатство посредством платформата &lt;a href=&quot;https://panel.strikeplagiarism.com/#/&quot; target=&quot;_blank&quot;&gt;strikeplagiarism&lt;/a&gt;.  &lt;/li&gt;  &lt;li&gt;   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;  &lt;/li&gt;  &lt;li&gt;   носи отговорност за достоверността на първи [rest of string was truncated].
+        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;  &lt;li&gt;   може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; Ръкописите се проверяват за плагиатство посредством платформата &lt;a href=&quot;https://panel.strikeplagiarism.com/#/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;.  &lt;/li&gt;  &lt;li&gt;   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;  &lt;/li&gt;  &lt;li&gt;   носи отговорност за достоверността на първи [rest of string was truncated].
         /// </summary>
         public static string CodexSection_Authors_Content {
             get {
@@ -2077,7 +2077,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката..
+        ///   Looks up a localized string similar to Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката. Списанието е и ще остане в &lt;a href=&quot;https://www.openaccess.nl/en&quot; target=&quot;_blank&quot;&gt;отворен достъп&lt;/a&gt;: цялото му съдържание е свободно достъпно за всички веднага след публикуването..
         /// </summary>
         public static string FeaturedSection_International_Description {
             get {
@@ -2113,7 +2113,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Изпратете ръкописа си на редакционния email адрес &lt;a href=&quot;mailto:review-linc@uni-plovdiv.bg&quot;&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. Преди това се запознайте с &lt;a target=&quot;_blank&quot; href=&quot;/docs/bg/technical_requirements.doc&quot;&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class=&quot;scrollto&quot; href=&quot;#codex&quot;&gt;Етичния кодекс на списанието&lt;/a&gt;..
+        ///   Looks up a localized string similar to Изпратете ръкописа си на редакционния email адрес &lt;a href=&quot;mailto:review-linc@uni-plovdiv.bg&quot;&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. Преди това се запознайте с &lt;a target=&quot;_blank&quot; href=&quot;/docs/bg/technical_requirements.doc&quot;&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class=&quot;scrollto&quot; href=&quot;#codex&quot;&gt;Етичния кодекс на списанието&lt;/a&gt;. В съответствие с насоките на COPE инструментите с изкуствен интелект не могат да бъдат посочвани като автори, а авторите носят пълна отговорност за всяко съ [rest of string was truncated].
         /// </summary>
         public static string FeaturedSection_Submit_Description {
             get {
@@ -2131,7 +2131,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to В редакторския екип на изданието участват хабилитирани преподаватели от Филологическия факултет на Пловдивския университет „Паисий Хилендарски“. Членове на Редакционния борд са изявени изследователи от различни страни и научни организации..
+        ///   Looks up a localized string similar to В редакторския екип на изданието участват хабилитирани преподаватели от &lt;a href=&quot;https://uni-plovdiv.bg/pages/index/41&quot; target=&quot;_blank&quot;&gt;Филологическия факултет на Пловдивския университет „Паисий Хилендарски“&lt;/a&gt;. Членове на Редакционния борд са изявени изследователи от различни страни и научни организации..
         /// </summary>
         public static string FeaturedSection_Team_Description {
             get {

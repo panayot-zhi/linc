@@ -255,7 +255,7 @@
   <data name="CodexSection_Authors_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
  &lt;li&gt;
-  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;strikeplagiarism&lt;/a&gt; panel.
+  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; panel.
  &lt;/li&gt;
  &lt;li&gt;
   must have formatted their text in accordance with the LinC Guidelines for Authors;
@@ -455,7 +455,7 @@
     <value>Submit a publication</value>
   </data>
   <data name="FeaturedSection_Team_Title" xml:space="preserve">
-    <value>Еditorial board</value>
+    <value>Editorial board</value>
   </data>
   <data name="Footer_Admin_Label" xml:space="preserve">
     <value>Administrator</value>
@@ -1239,7 +1239,7 @@
     <value>All</value>
   </data>
   <data name="FeaturedSection_Submit_Description" xml:space="preserve">
-    <value>Send your manuscript to the editorial staff at &lt;a href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" href="/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;.</value>
+    <value>Send your manuscript to the editorial staff at &lt;a href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" href="/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;. In line with COPE guidelines, AI tools cannot be credited as authors, and authors remain fully accountable for any content generated or assisted by AI.</value>
   </data>
   <data name="NextPage_Label" xml:space="preserve">
     <value>Next</value>
@@ -1296,7 +1296,7 @@
     <value>&lt;span&gt;Literature&lt;/span&gt; and Culture</value>
   </data>
   <data name="Team_V.Georgieva_Member" xml:space="preserve">
-    <value>Аssistant Professor Vanya Georgieva, PhD</value>
+    <value>Assistant Professor Vanya Georgieva, PhD</value>
   </data>
   <data name="BaseEmailModel_FooterProfileLink" xml:space="preserve">
     <value>Your profile</value>
@@ -1602,13 +1602,13 @@
     <value>Please, fill reviewer's last name.</value>
   </data>
   <data name="FeaturedSection_International_Description" xml:space="preserve">
-    <value>The journal accepts publications in Bulgarian and English. They can be of interest to specialists in various branches of the humanities.</value>
+    <value>The journal accepts publications in Bulgarian and English. They can be of interest to specialists in various branches of the humanities. The journal is and will remain &lt;a href="https://www.openaccess.nl/en" target="_blank"&gt;Open Access&lt;/a&gt;: all of its content is freely available to everyone immediately upon publication.</value>
   </data>
   <data name="FeaturedSection_Review_Description" xml:space="preserve">
     <value>Every manuscript is first checked for plagiarism through the &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform. In the event of initial approval editors will delete any personal information and send the manuscript to two anonymous reviewers who are experts in the area of the research.</value>
   </data>
   <data name="FeaturedSection_Team_Description" xml:space="preserve">
-    <value>The members of the editorial team are  full professors and associate professors from the Faculty of Philology at Paisii Hilendarski University of Plovdiv. The members of the Editorial Board are renowned researchers from  various countries and scientific organisations.</value>
+    <value>The members of the editorial team are full professors and associate professors from the &lt;a href="https://uni-plovdiv.bg/en/pages/index/41" target="_blank"&gt;Faculty of Philology at Paisii Hilendarski University of Plovdiv&lt;/a&gt;. The members of the Editorial Board are renowned researchers from various countries and scientific organisations.</value>
   </data>
   <data name="JournalDossier_ClearedAssignment" xml:space="preserve">
     <value>Editor {0} was removed from dossier.</value>
