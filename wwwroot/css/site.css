@@ -235,6 +235,13 @@ th.sortable::before {
     transition: border-color 0.3s;
 }
 
+/* photos are not all square: crop them to a circle instead of squeezing them into an oval */
+.testimonials .testimonial-item .testimonial-img {
+    aspect-ratio: 1;
+    object-fit: cover;
+    object-position: center 30%;
+}
+
 .testimonials .testimonial-link:hover .testimonial-img,
 .testimonials .testimonial-link:focus-visible .testimonial-img {
     border-color: rgba(16, 110, 234, 0.8);
