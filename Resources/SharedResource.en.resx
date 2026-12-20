@@ -1655,6 +1655,12 @@ The manuscript file must have a .doc or .docx extension.</value>
   <data name="Agreement_DifferentUser_Warning" xml:space="preserve">
     <value>The publication agreement was requested by a user with different names and email than those recorded in the dossier.</value>
   </data>
+  <data name="Agreement_EmailConfirmationRequired_Warning" xml:space="preserve">
+    <value>You must confirm your email address before signing the agreement. &lt;a href=&quot;/identity/account/resendemailconfirmation&quot;&gt;Resend the confirmation email&lt;/a&gt;.</value>
+  </data>
+  <data name="Agreement_AlreadySigned_Warning" xml:space="preserve">
+    <value>The publication agreement has already been signed and cannot be replaced.</value>
+  </data>
   <data name="Email_AgreementReceived_Subject" xml:space="preserve">
     <value>Received publication agreement</value>
   </data>

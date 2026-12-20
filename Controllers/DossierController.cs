@@ -249,53 +249,9 @@ namespace linc.Controllers
                 return Forbid();
             }
 
-            var profileNamesMatch = currentUser.Profiles.FirstOrDefault(x =>
-                x.Names.ToUpper().Equals(author.Names.ToUpper()));
-            if (profileNamesMatch == null && author.Email != currentUser.Email)
+            if (!CanSignAgreement(author, currentUser))
             {
-                // if we have NOT found names for the current user that match the dossier
-                // if we have NOT found the email of the current user match the dossier
-                // -> deny agreement, log warning
-
-                _logger.LogWarning("[NO_MATCH] Publication agreement was requested by a user with different names and email than those in the dossier: {DossierNames} != {CurrentUserNames}, {Email}",
-                    author.Names, currentUser.Names, author.Email);
-
-                AddAlertMessage(LocalizationService["Agreement_DifferentUser_Warning"],
-                    type: AlertMessageType.Warning);
-
                 return Redirect("/");
-            } 
-            else if (profileNamesMatch == null && author.Email == currentUser.Email)
-            {
-                // if we have NOT found names for the current user match the dossier
-                // BUT if we HAVE found the email of the current user match the dossier
-                // -> allow agreement, log information
-
-                _logger.LogInformation("[PARTIAL_MATCH] Publication agreement was requested by a user with different names than those in the dossier, but the email was the same: {DossierNames} != {CurrentUserNames}, {Email}",
-                    author.Names, currentUser.Names, author.Email);
-            }
-            else if (profileNamesMatch != null && author.Email != currentUser.Email)
-            {
-                // if we HAVE found names for the current user match the dossier
-                // BUT if we have NOT found the email of the current user match the dossier
-                // -> deny agreement, log warning
-
-                _logger.LogWarning("[PARTIAL_MATCH] Publication agreement was requested by a user with matching names but different email: {DossierNames} == {CurrentUserNames}, {Email}",
-                    author.Names, currentUser.Names, author.Email);
-
-                AddAlertMessage(LocalizationService["Agreement_DifferentUser_Warning"],
-                    type: AlertMessageType.Warning);
-
-                return Redirect("/");
-            }
-            else if (profileNamesMatch != null && author.Email == currentUser.Email)
-            {
-                // if we HAVE found any of the names for the current user match the agreement
-                // if we HAVE found the email of the current user match the one in the dossier
-                // -> deny agreement
-
-                _logger.LogInformation("[FULL_MATCH] Publication agreement requested by a user with matching names and email: {DossierNames} == {CurrentUserNames}, {Email}",
-                    author.Names, currentUser.Names, author.Email);
             }
 
             var viewModel = new AgreementViewModel
@@ -357,6 +313,23 @@ namespace linc.Controllers
 
             ArgumentNullException.ThrowIfNull(currentUser);
 
+            if (author.AgreementId.HasValue)
+            {
+                _logger.LogWarning(
+                    "An attempt was made to replace an existing publication agreement: (dossierId: {DossierId}, authorId: {AuthorId})",
+                    id, aid);
+
+                AddAlertMessage(LocalizationService["Agreement_AlreadySigned_Warning"],
+                    type: AlertMessageType.Warning);
+
+                return Redirect("/");
+            }
+
+            if (!CanSignAgreement(author, currentUser))
+            {
+                return Redirect("/");
+            }
+
             var viewModel = new AgreementViewModel
             {
                 AuthorId = author.Id,
@@ -386,17 +359,65 @@ namespace linc.Controllers
                 Content = stampedPdfFile
             };
 
-            if (string.IsNullOrEmpty(author.Email) || author.Email != currentUser.Email)
+            if (!await _dossierService.SaveAgreementAsync(dossier, author, agreementDocumentDescriptor,
+                    signedById: currentUserId, onlyIfUnsigned: true))
             {
-                return Forbid();
-            }
+                _logger.LogWarning(
+                    "An attempt was made to replace an existing publication agreement: (dossierId: {DossierId}, authorId: {AuthorId})",
+                    id, aid);
 
-            await _dossierService.SaveAgreementAsync(dossier, author, agreementDocumentDescriptor, currentUserId);
+                AddAlertMessage(LocalizationService["Agreement_AlreadySigned_Warning"],
+                    type: AlertMessageType.Warning);
+
+                return Redirect("/");
+            }
 
             AddAlertMessage(LocalizationService["PublicationAgreement_SuccessMessage"], 
                 type: AlertMessageType.Success);
 
             return Redirect("/");
+        }
+
+        private bool CanSignAgreement(ApplicationAuthor author, ApplicationUser currentUser)
+        {
+            // The profile email must be confirmed before the author can sign.
+            if (!currentUser.EmailConfirmed)
+            {
+                _logger.LogWarning(
+                    "A publication agreement was requested by a user with an unconfirmed email: {UserId}",
+                    currentUser.Id);
+
+                AddAlertMessage(LocalizationService["Agreement_EmailConfirmationRequired_Warning"],
+                    type: AlertMessageType.Warning);
+
+                return false;
+            }
+
+            // If the email does not match, deny the agreement and log a warning,
+            // whether the user's names match the dossier or not.
+            if (!string.Equals(author.Email, currentUser.Email, StringComparison.OrdinalIgnoreCase))
+            {
+                _logger.LogWarning(
+                    "A publication agreement was requested by a user with an email different from the one recorded in the dossier: {DossierEmail} != {UserEmail}",
+                    author.Email, currentUser.Email);
+
+                AddAlertMessage(LocalizationService["Agreement_DifferentUser_Warning"],
+                    type: AlertMessageType.Warning);
+
+                return false;
+            }
+
+            // If the email matches but the names do not, allow the agreement and log information.
+            if (!currentUser.Profiles.Any(x =>
+                    string.Equals(x.Names, author.Names, StringComparison.OrdinalIgnoreCase)))
+            {
+                _logger.LogInformation(
+                    "A publication agreement was requested by a user with a matching email but different names: {DossierNames} != {CurrentUserNames}, {Email}",
+                    author.Names, currentUser.Names, author.Email);
+            }
+
+            // Matching names and email also allow the agreement.
+            return true;
         }
 
         [HttpPost("dossier/{id:int}/delete-agreement")]
