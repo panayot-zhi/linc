@@ -369,7 +369,7 @@ public class PublicationAgreementAcceptance : TestBase
     /// and the author must be able to open the form and sign again.
     /// </summary>
     [Test, Order(11)]
-    public async Task HeadEditor_DeletesAgreement_AuthorSignsAgain()
+    public async Task HeadEditor_DeletesAgreement_OverlappingSubmissionsSignOnce()
     {
         var headEditor = await OpenAsAsync(TestRole.HeadEditor);
         await headEditor.GotoAsync(_dossiers.EditUrl(_dossierId));
@@ -389,8 +389,25 @@ public class PublicationAgreementAcceptance : TestBase
         var page = _fullMatchUser.Page;
         await page.GotoAsync(AgreementUrl(_fullMatchAuthor));
         await Assertions.Expect(page.Locator("#agreement-form")).ToHaveCountAsync(1);
+        var token = await GetAntiforgeryTokenAsync(page);
 
-        await SubmitAgreementAsync(page);
-        Assert.That(await GetSwalIconAsync(page), Is.EqualTo("success"));
+        var storageState = await page.Context.StorageStateAsync();
+        var first = await (await NewContextAsync(storageState)).NewPageAsync();
+        var second = await (await NewContextAsync(storageState)).NewPageAsync();
+
+        await Task.WhenAll(
+            PostAgreementAsync(first, _authorIds[_fullMatchAuthor.Names], token),
+            PostAgreementAsync(second, _authorIds[_fullMatchAuthor.Names], token));
+
+        var alerts = await Task.WhenAll(GetSwalIconAsync(first), GetSwalIconAsync(second));
+        Assert.That(alerts, Is.EquivalentTo(new[] { "success", "warning" }));
+
+        await headEditor.GotoAsync(_dossiers.DetailsUrl(_dossierId));
+        var agreement = DossierPages.SignedAgreementLink(headEditor, _authorIds[_fullMatchAuthor.Names]);
+        await Assertions.Expect(agreement).ToHaveCountAsync(1);
+        var href = await agreement.GetAttributeAsync("href");
+        var download = await headEditor.APIRequest.GetAsync(new Uri(BaseUri, href!).ToString());
+        Assert.That(download.Status, Is.EqualTo(200));
+        Assert.That(download.Headers["content-type"], Does.Contain("pdf"));
     }
 }
