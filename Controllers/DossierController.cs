@@ -386,6 +386,11 @@ namespace linc.Controllers
                 Content = stampedPdfFile
             };
 
+            if (string.IsNullOrEmpty(author.Email) || author.Email != currentUser.Email)
+            {
+                return Forbid();
+            }
+
             await _dossierService.SaveAgreementAsync(dossier, author, agreementDocumentDescriptor, currentUserId);
 
             AddAlertMessage(LocalizationService["PublicationAgreement_SuccessMessage"], 
