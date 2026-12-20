@@ -82,6 +82,10 @@ public class PublicationAgreementAcceptance : TestBase
             _agreementLinks[author.Names] = AgreementLink(message, linkPath, authorId)!;
             _invitationSubjects[author.Names] = message.Subject ?? string.Empty;
         }
+
+        await ConfirmEmailAsync(_fullMatchUser, "bg");
+        await ConfirmEmailAsync(_namesMatchUser);
+        await ConfirmEmailAsync(_noMatchUser);
     }
 
     private static string LastWord(string value) => value.Split(' ').Last();
@@ -103,6 +107,43 @@ public class PublicationAgreementAcceptance : TestBase
         await page.CheckAsync("#agreement-form input#agreement");
         await page.ClickAsync("#agreement-form input[type='submit']");
         await page.WaitForLoadStateAsync(LoadState.NetworkIdle);
+    }
+
+    private static async Task<string> GetAntiforgeryTokenAsync(IPage page)
+    {
+        var token = await page.Locator("input[name='__RequestVerificationToken']").First.GetAttributeAsync("value");
+        Assert.That(token, Is.Not.Null.And.Not.Empty);
+        return token!;
+    }
+
+    private async Task PostAgreementAsync(IPage page, int authorId, string antiforgeryToken, string? language = null)
+    {
+        var form = page.APIRequest.CreateFormData();
+        form.Set("agreement", "on");
+        form.Set("aid", authorId);
+        form.Set("__RequestVerificationToken", antiforgeryToken);
+
+        if (language != null)
+        {
+            form.Set("language", language);
+        }
+
+        var response = await page.APIRequest.PostAsync(Url($"/dossier/{_dossierId}/agreement"),
+            new APIRequestContextOptions
+            {
+                Form = form,
+                MaxRedirects = 0
+            });
+
+        Assert.That(response.Status, Is.EqualTo(302), "The POST should pass antiforgery validation and redirect.");
+        await page.GotoAsync(Url("/"));
+    }
+
+    private async Task ConfirmEmailAsync(RegisteredUser user, string culture = "en")
+    {
+        using var emailVerifier = new EmailVerifier(Config);
+        var confirmationLink = await emailVerifier.AssertRegisterConfirmationSent(culture, user.Token, user.RegisteredAt);
+        await user.Page.GotoAsync(new Uri(BaseUri, confirmationLink.PathAndQuery).ToString());
     }
 
     /// <summary>
@@ -217,46 +258,77 @@ public class PublicationAgreementAcceptance : TestBase
     }
 
     /// <summary>
-    /// Step 3. A user with the same names and email as the author signs the agreement in Bulgarian.
-    /// They must be sent home with a success message, the dossier page must show the signed agreement,
-    /// the stored PDF must be the Bulgarian text they read, and the author must get a confirmation in Bulgarian.
+    /// Step 3. A user with no matching author must not sign another author's agreement by POST,
+    /// even when the request includes a valid antiforgery token.
     /// </summary>
     [Test, Order(3)]
-    public async Task FullMatch_SignsInBulgarian_AndReceivesConfirmation()
+    public async Task NoMatchPost_IsRejected()
     {
-        var page = _fullMatchUser.Page;
-        await page.GotoAsync(AgreementUrl(_fullMatchAuthor));
-        var clauses = await ReadClausesAsync(page, "bg");
-
-        var signedAt = DateTimeOffset.UtcNow;
-        await SubmitAgreementAsync(page);
+        var page = _noMatchUser.Page;
+        await page.GotoAsync(Url("/identity/account/manage/email"));
+        var token = await GetAntiforgeryTokenAsync(page);
+        await PostAgreementAsync(page, _authorIds[_fullMatchAuthor.Names], token);
 
         Assert.That(CurrentPath(page), Is.EqualTo("/"));
-        Assert.That(await GetSwalIconAsync(page), Is.EqualTo("success"));
+        Assert.That(await GetSwalIconAsync(page), Is.EqualTo("warning"));
 
         var headEditor = await OpenAsAsync(TestRole.HeadEditor);
         await headEditor.GotoAsync(_dossiers.DetailsUrl(_dossierId));
         await Assertions.Expect(DossierPages.SignedAgreementLink(headEditor, _authorIds[_fullMatchAuthor.Names]))
-            .ToHaveCountAsync(1);
-
-        await AssertSignedPdfAsync(_fullMatchUser, _fullMatchAuthor, "bg", clauses);
-
-        // signing sends the link to the signed agreement back to the author
-        using var emailVerifier = new EmailVerifier(Config);
-        var confirmation = await emailVerifier.WaitForMessageAsync(LastWord(_fullMatchAuthor.LastName), signedAt);
-        Assert.That(confirmation.Subject, Is.EqualTo(SiteText.EmailSubject("Email_AgreementReceived_Subject", "bg")));
+            .ToHaveCountAsync(0);
     }
 
     /// <summary>
-    /// Step 4. A user whose email matches the author (but whose names do not) signs the agreement in English.
-    /// This must work: the email is enough to prove they are the author.
-    /// Signing links the author to them, so they must then be able to open the signed agreement,
-    /// which must be the English text they read.
+    /// Step 4. A user with the same names as an author but a different email must not sign by POST.
     /// </summary>
     [Test, Order(4)]
-    public async Task EmailOnlyMatch_SignsInEnglish_AndOpensSignedAgreement()
+    public async Task NamesOnlyPost_IsRejected()
+    {
+        var page = _namesMatchUser.Page;
+        await page.GotoAsync(Url("/identity/account/manage/email"));
+        var token = await GetAntiforgeryTokenAsync(page);
+        await PostAgreementAsync(page, _authorIds[_namesMatchAuthor.Names], token);
+
+        Assert.That(CurrentPath(page), Is.EqualTo("/"));
+        Assert.That(await GetSwalIconAsync(page), Is.EqualTo("warning"));
+
+        var headEditor = await OpenAsAsync(TestRole.HeadEditor);
+        await headEditor.GotoAsync(_dossiers.DetailsUrl(_dossierId));
+        await Assertions.Expect(DossierPages.SignedAgreementLink(headEditor, _authorIds[_namesMatchAuthor.Names]))
+            .ToHaveCountAsync(0);
+    }
+
+    /// <summary>
+    /// Step 5. A user with the author's email but an unconfirmed account must be refused on both
+    /// GET and POST. After confirming the address, the user can sign, here in English: the email is enough
+    /// to prove they are the author, even though their names differ. Signing links the author to them, so they
+    /// must then be able to open the signed agreement, which must be the English text they read.
+    /// </summary>
+    [Test, Order(5)]
+    public async Task UnconfirmedEmail_CannotSignUntilConfirmed()
     {
         var page = _emailMatchUser.Page;
+        await page.GotoAsync(AgreementUrl(_emailMatchAuthor));
+
+        Assert.That(CurrentPath(page), Is.EqualTo("/"));
+        Assert.That(await GetSwalIconAsync(page), Is.EqualTo("warning"));
+        await Assertions.Expect(page.Locator(".swal2-html-container a[href*='resend-email-confirmation']"))
+            .ToHaveCountAsync(1);
+
+        await page.GotoAsync(Url("/identity/account/manage/email"));
+        var token = await GetAntiforgeryTokenAsync(page);
+        await PostAgreementAsync(page, _authorIds[_emailMatchAuthor.Names], token);
+
+        Assert.That(await GetSwalIconAsync(page), Is.EqualTo("warning"));
+        await Assertions.Expect(page.Locator(".swal2-html-container a[href*='resend-email-confirmation']"))
+            .ToHaveCountAsync(1);
+
+        var headEditor = await OpenAsAsync(TestRole.HeadEditor);
+        await headEditor.GotoAsync(_dossiers.DetailsUrl(_dossierId));
+        await Assertions.Expect(DossierPages.SignedAgreementLink(headEditor, _authorIds[_emailMatchAuthor.Names]))
+            .ToHaveCountAsync(0);
+
+        await ConfirmEmailAsync(_emailMatchUser);
         await page.GotoAsync(AgreementUrl(_emailMatchAuthor));
         var clauses = await ReadClausesAsync(page, "en");
         await SubmitAgreementAsync(page);
@@ -268,10 +340,55 @@ public class PublicationAgreementAcceptance : TestBase
     }
 
     /// <summary>
-    /// Step 5. A user with the same names as the author but a different email opens the agreement link.
+    /// Step 6. A user with the same names and email as the author signs the agreement in Bulgarian.
+    /// They must be sent home with a success message, the dossier page must show the signed agreement,
+    /// the stored PDF must be the Bulgarian text they read, and the author must get a confirmation in Bulgarian.
+    /// A replay must not replace the first PDF.
+    /// </summary>
+    [Test, Order(6)]
+    public async Task FullMatch_Signs_AndReceivesConfirmation_WithoutReplacement()
+    {
+        var page = _fullMatchUser.Page;
+        await page.GotoAsync(AgreementUrl(_fullMatchAuthor));
+        var clauses = await ReadClausesAsync(page, "bg");
+        var token = await GetAntiforgeryTokenAsync(page);
+
+        var signedAt = DateTimeOffset.UtcNow;
+        await SubmitAgreementAsync(page);
+
+        Assert.That(CurrentPath(page), Is.EqualTo("/"));
+        Assert.That(await GetSwalIconAsync(page), Is.EqualTo("success"));
+
+        var headEditor = await OpenAsAsync(TestRole.HeadEditor);
+        await headEditor.GotoAsync(_dossiers.DetailsUrl(_dossierId));
+        var agreementLink = DossierPages.SignedAgreementLink(headEditor, _authorIds[_fullMatchAuthor.Names]);
+        await Assertions.Expect(agreementLink)
+            .ToHaveCountAsync(1);
+        var originalHref = await agreementLink.GetAttributeAsync("href");
+        var agreementUrl = new Uri(BaseUri, originalHref!).ToString();
+        var originalDownload = await headEditor.APIRequest.GetAsync(agreementUrl);
+        Assert.That(originalDownload.Status, Is.EqualTo(200));
+        var originalPdf = await originalDownload.BodyAsync();
+        await AssertSignedPdfAsync(_fullMatchUser, _fullMatchAuthor, "bg", clauses);
+
+        await PostAgreementAsync(page, _authorIds[_fullMatchAuthor.Names], token);
+        Assert.That(await GetSwalIconAsync(page), Is.EqualTo("warning"));
+
+        var currentDownload = await headEditor.APIRequest.GetAsync(agreementUrl);
+        Assert.That(currentDownload.Status, Is.EqualTo(200));
+        Assert.That(await currentDownload.BodyAsync(), Is.EqualTo(originalPdf));
+
+        // signing sends the link to the signed agreement back to the author
+        using var emailVerifier = new EmailVerifier(Config);
+        var confirmation = await emailVerifier.WaitForMessageAsync(LastWord(_fullMatchAuthor.LastName), signedAt);
+        Assert.That(confirmation.Subject, Is.EqualTo(SiteText.EmailSubject("Email_AgreementReceived_Subject", "bg")));
+    }
+
+    /// <summary>
+    /// Step 7. A user with the same names as the author but a different email opens the agreement link.
     /// They must be sent home with a warning and never see the form: names alone are not enough proof.
     /// </summary>
-    [Test, Order(5)]
+    [Test, Order(7)]
     public async Task NamesOnlyMatch_IsRedirectedWithWarning()
     {
         var page = _namesMatchUser.Page;
@@ -283,10 +400,10 @@ public class PublicationAgreementAcceptance : TestBase
     }
 
     /// <summary>
-    /// Step 6. A user who matches no author at all opens someone else's agreement link.
+    /// Step 8. A user who matches no author at all opens someone else's agreement link.
     /// They must be sent home with a warning.
     /// </summary>
-    [Test, Order(6)]
+    [Test, Order(8)]
     public async Task NoMatch_IsRedirectedWithWarning()
     {
         var page = _noMatchUser.Page;
@@ -297,11 +414,11 @@ public class PublicationAgreementAcceptance : TestBase
     }
 
     /// <summary>
-    /// Step 7. Who may download the signed agreement: the author who signed it may (and gets a PDF),
+    /// Step 9. Who may download the signed agreement: the author who signed it may (and gets a PDF),
     /// another ordinary user and an editor not assigned to the dossier get the 403 page,
     /// and a head editor may download it from the dossier page.
     /// </summary>
-    [Test, Order(7)]
+    [Test, Order(9)]
     public async Task SignedAgreement_DownloadRights()
     {
         var url = AgreementUrl(_fullMatchAuthor);
@@ -329,10 +446,10 @@ public class PublicationAgreementAcceptance : TestBase
     }
 
     /// <summary>
-    /// Step 8. On the dossier edit page, the author who signed must be locked: their names cannot be changed
+    /// Step 10. On the dossier edit page, the author who signed must be locked: their names cannot be changed
     /// and their Remove button is disabled, so a signed agreement cannot end up on a different person.
     /// </summary>
-    [Test, Order(8)]
+    [Test, Order(10)]
     public async Task SignedAuthor_IsLockedOnEditForm()
     {
         var headEditor = await OpenAsAsync(TestRole.HeadEditor);
@@ -347,13 +464,13 @@ public class PublicationAgreementAcceptance : TestBase
     }
 
     /// <summary>
-    /// Step 9. A head editor deletes the signed agreement. It must disappear from the dossier page,
-    /// and the author must be able to open the form and sign again, this time in English.
-    /// Meanwhile they switch the site to Bulgarian in another tab: the PDF must still be the English text
-    /// of the page they signed.
+    /// Step 11. A head editor deletes the signed agreement. It must disappear from the dossier page,
+    /// and the author must be able to open the form and sign again, this time in English. Meanwhile they switch
+    /// the site to Bulgarian in another tab: the PDF must still be the English text of the page they signed.
+    /// Two overlapping submissions of that page must sign the agreement only once.
     /// </summary>
-    [Test, Order(9)]
-    public async Task HeadEditor_DeletesAgreement_AuthorSignsAgain()
+    [Test, Order(11)]
+    public async Task HeadEditor_DeletesAgreement_OverlappingSubmissionsSignOnce()
     {
         var headEditor = await OpenAsAsync(TestRole.HeadEditor);
         await headEditor.GotoAsync(_dossiers.EditUrl(_dossierId));
@@ -375,12 +492,26 @@ public class PublicationAgreementAcceptance : TestBase
         await page.GotoAsync(AgreementUrl(_fullMatchAuthor));
         await Assertions.Expect(page.Locator("#agreement-form")).ToHaveCountAsync(1);
         var clauses = await ReadClausesAsync(page, "en");
+        var token = await GetAntiforgeryTokenAsync(page);
 
         var otherTab = await page.Context.NewPageAsync();
         await SetPageCulture(otherTab, "bg");
 
-        await SubmitAgreementAsync(page);
-        Assert.That(await GetSwalIconAsync(page), Is.EqualTo("success"));
+        var storageState = await page.Context.StorageStateAsync();
+        var first = await (await NewContextAsync(storageState)).NewPageAsync();
+        var second = await (await NewContextAsync(storageState)).NewPageAsync();
+
+        await Task.WhenAll(
+            PostAgreementAsync(first, _authorIds[_fullMatchAuthor.Names], token, "en"),
+            PostAgreementAsync(second, _authorIds[_fullMatchAuthor.Names], token, "en"));
+
+        var alerts = await Task.WhenAll(GetSwalIconAsync(first), GetSwalIconAsync(second));
+        Assert.That(alerts, Is.EquivalentTo(new[] { "success", "warning" }));
+
+        await headEditor.GotoAsync(_dossiers.DetailsUrl(_dossierId));
+        var agreement = DossierPages.SignedAgreementLink(headEditor, _authorIds[_fullMatchAuthor.Names]);
+        await Assertions.Expect(agreement).ToHaveCountAsync(1);
+
         await AssertSignedPdfAsync(_fullMatchUser, _fullMatchAuthor, "en", clauses);
     }
 }

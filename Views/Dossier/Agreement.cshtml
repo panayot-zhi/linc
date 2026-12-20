@@ -39,7 +39,7 @@
         <div class="container">
             <div class="row justify-content-center">
                 <div class="col-lg-6">
-                    <form id="agreement-form" asp-controller="Dossier" asp-action="Agreement" asp-route-id="@Model.DossierId">
+                    <form id="agreement-form" asp-controller="Dossier" asp-action="Agreement" asp-route-id="@Model.DossierId" onsubmit="this.querySelector('input[type=submit]').disabled = true;">
                         <label for="agreement">
                             <input id="aid" name="aid" type="hidden" value="@Model.AuthorId" />
                             <input id="language" name="language" type="hidden" value="@currentCulture" />

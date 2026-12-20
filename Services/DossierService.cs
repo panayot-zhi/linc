@@ -488,9 +488,25 @@ namespace linc.Services
             await transaction.CommitAsync();
         }
 
-        public async Task SaveAgreementAsync(ApplicationDossier dossier, ApplicationAuthor author, ApplicationDocumentDescriptor documentDescriptor, string signedById = null)
+        public async Task<bool> SaveAgreementAsync(ApplicationDossier dossier, ApplicationAuthor author, ApplicationDocumentDescriptor documentDescriptor, string signedById = null, bool onlyIfUnsigned = false)
         {
             var entry = await _documentService.SaveDossierDocumentAsync(dossier.Id, documentDescriptor);
+
+            if (onlyIfUnsigned)
+            {
+                var updated = await _context.Authors
+                    .Where(x => x.Id == author.Id && x.DossierId == dossier.Id && x.AgreementId == null)
+                    .ExecuteUpdateAsync(setters => setters
+                        .SetProperty(x => x.AgreementId, entry.Id)
+                        .SetProperty(x => x.LastUpdated, DateTime.UtcNow));
+                if (updated == 0)
+                {
+                    await _documentService.DeleteDocumentAsync(entry.Id);
+                    return false;
+                }
+
+                author.AgreementId = entry.Id;
+            }
 
             dossier.Journals.Add(new DossierJournal
             {
@@ -558,6 +574,7 @@ namespace linc.Services
             };
 
             await _emailSender.SendEmailAsync(emailDescriptor);
+            return true;
         }
 
         public async Task DeleteAgreementAsync(ApplicationDossier dossier, ApplicationAuthor author)

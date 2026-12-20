@@ -250,11 +250,29 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Договорът за публикуване вече е подписан и не може да бъде заменен..
+        /// </summary>
+        public static string Agreement_AlreadySigned_Warning {
+            get {
+                return ResourceManager.GetString("Agreement_AlreadySigned_Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Договорът за публикуване е поискан от потребител с имена и email, различни от записаните в досието..
         /// </summary>
         public static string Agreement_DifferentUser_Warning {
             get {
                 return ResourceManager.GetString("Agreement_DifferentUser_Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Преди да подпишете договора, трябва да потвърдите своя имейл адрес. &lt;a href=&quot;/identity/account/resend-email-confirmation&quot;&gt;Изпратете ново писмо за потвърждение&lt;/a&gt;..
+        /// </summary>
+        public static string Agreement_EmailConfirmationRequired_Warning {
+            get {
+                return ResourceManager.GetString("Agreement_EmailConfirmationRequired_Warning", resourceCulture);
             }
         }
         

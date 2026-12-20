@@ -33,7 +33,11 @@ namespace linc.Controllers
             if (User.Identity is not { IsAuthenticated: true })
             {
                 // anonymous visitors may search authors, but must not see their emails
-                authors.ForEach(x => x.Email = null);
+                authors.ForEach(x =>
+                {
+                    x.Email = null;
+                    x.UserName = null;
+                });
             }
 
             return Json(authors);
