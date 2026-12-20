@@ -380,6 +380,7 @@ namespace linc.Controllers
 
         private bool CanSignAgreement(ApplicationAuthor author, ApplicationUser currentUser)
         {
+            // The profile email must be confirmed before the author can sign.
             if (!currentUser.EmailConfirmed)
             {
                 _logger.LogWarning(
@@ -392,6 +393,8 @@ namespace linc.Controllers
                 return false;
             }
 
+            // If the email does not match, deny the agreement and log a warning,
+            // whether the user's names match the dossier or not.
             if (!string.Equals(author.Email, currentUser.Email, StringComparison.OrdinalIgnoreCase))
             {
                 _logger.LogWarning(
@@ -404,6 +407,7 @@ namespace linc.Controllers
                 return false;
             }
 
+            // If the email matches but the names do not, allow the agreement and log information.
             if (!currentUser.Profiles.Any(x =>
                     string.Equals(x.Names, author.Names, StringComparison.OrdinalIgnoreCase)))
             {
@@ -412,6 +416,7 @@ namespace linc.Controllers
                     author.Names, currentUser.Names, author.Email);
             }
 
+            // Matching names and email also allow the agreement.
             return true;
         }
 
