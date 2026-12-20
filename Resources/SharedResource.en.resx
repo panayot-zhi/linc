@@ -1901,14 +1901,20 @@ The manuscript file must have a .doc or .docx extension.</value>
   <data name="Agreement_NotAccepted_Warning" xml:space="preserve">
     <value>Please check that you agree with the terms of this agreement!</value>
   </data>
+  <data name="Agreement_Pdf_CorrespondingAuthor" xml:space="preserve">
+    <value>Corresponding Author</value>
+  </data>
+  <data name="Agreement_Pdf_Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Agreement_Pdf_Signed" xml:space="preserve">
+    <value>Signed</value>
+  </data>
   <data name="Agreement_Sign_Button" xml:space="preserve">
     <value>Sign</value>
   </data>
   <data name="Agreement_Sign_Checkbox" xml:space="preserve">
     <value>I HAVE READ AND AGREE FULLY WITH THE TERMS OF THIS AGREEMENT</value>
-  </data>
-  <data name="Agreement_Sign_Note" xml:space="preserve">
-    <value>The signed copy is stored as a PDF in English.</value>
   </data>
   <data name="PublicationAgreement_AuthorPlaceholder" xml:space="preserve">
     <value>[names of the corresponding author]</value>

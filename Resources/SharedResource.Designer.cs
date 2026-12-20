@@ -268,6 +268,33 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Автор за кореспонденция.
+        /// </summary>
+        public static string Agreement_Pdf_CorrespondingAuthor {
+            get {
+                return ResourceManager.GetString("Agreement_Pdf_CorrespondingAuthor", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Дата.
+        /// </summary>
+        public static string Agreement_Pdf_Date {
+            get {
+                return ResourceManager.GetString("Agreement_Pdf_Date", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Подпис.
+        /// </summary>
+        public static string Agreement_Pdf_Signed {
+            get {
+                return ResourceManager.GetString("Agreement_Pdf_Signed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Подпиши.
         /// </summary>
         public static string Agreement_Sign_Button {
@@ -282,15 +309,6 @@ namespace linc.Resources {
         public static string Agreement_Sign_Checkbox {
             get {
                 return ResourceManager.GetString("Agreement_Sign_Checkbox", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Подписаният екземпляр се съхранява като PDF на английски език. Можете да прочетете и &lt;a href=&quot;{0}&quot;&gt;английския текст&lt;/a&gt;..
-        /// </summary>
-        public static string Agreement_Sign_Note {
-            get {
-                return ResourceManager.GetString("Agreement_Sign_Note", resourceCulture);
             }
         }
         
@@ -3985,7 +4003,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Текстът е публикуван за запознаване. Авторът за кореспонденция подписва договора на английски език в системата, след като статията бъде приета за публикуване..
+        ///   Looks up a localized string similar to Текстът е публикуван за запознаване. Авторът за кореспонденция подписва договора в системата, след като статията бъде приета за публикуване..
         /// </summary>
         public static string PublicationAgreement_Intro {
             get {

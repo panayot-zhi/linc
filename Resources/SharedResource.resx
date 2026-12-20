@@ -1913,19 +1913,25 @@ https://www.ilovepdf.com/</value>
     <value>&lt;strong&gt;Авторски права.&lt;/strong&gt; Авторите запазват авторските права върху статиите си без ограничения. С подписването на &lt;a href="{0}"&gt;Договора за публикуване&lt;/a&gt; те предоставят статията на обществото под лиценз CC BY-NC 4.0.</value>
   </data>
   <data name="PublicationAgreement_Intro" xml:space="preserve">
-    <value>Текстът е публикуван за запознаване. Авторът за кореспонденция подписва договора на английски език в системата, след като статията бъде приета за публикуване.</value>
+    <value>Текстът е публикуван за запознаване. Авторът за кореспонденция подписва договора в системата, след като статията бъде приета за публикуване.</value>
   </data>
   <data name="Agreement_NotAccepted_Warning" xml:space="preserve">
     <value>Моля, отбележете, че сте съгласни с условията на договора!</value>
+  </data>
+  <data name="Agreement_Pdf_CorrespondingAuthor" xml:space="preserve">
+    <value>Автор за кореспонденция</value>
+  </data>
+  <data name="Agreement_Pdf_Date" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="Agreement_Pdf_Signed" xml:space="preserve">
+    <value>Подпис</value>
   </data>
   <data name="Agreement_Sign_Button" xml:space="preserve">
     <value>Подпиши</value>
   </data>
   <data name="Agreement_Sign_Checkbox" xml:space="preserve">
     <value>ПРОЧЕТОХ И СЕ СЪГЛАСЯВАМ НАПЪЛНО С УСЛОВИЯТА НА НАСТОЯЩИЯ ДОГОВОР</value>
-  </data>
-  <data name="Agreement_Sign_Note" xml:space="preserve">
-    <value>Подписаният екземпляр се съхранява като PDF на английски език. Можете да прочетете и &lt;a href="{0}"&gt;английския текст&lt;/a&gt;.</value>
   </data>
   <data name="PublicationAgreement_AuthorPlaceholder" xml:space="preserve">
     <value>[имена на автора за кореспонденция]</value>
