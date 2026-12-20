@@ -552,7 +552,7 @@
     <value>Privacy policy</value>
   </data>
   <data name="HomeSubmit_SubmitButton_Description" xml:space="preserve">
-    <value>Please, send us your publication and a signed declaration of agreement to publish.</value>
+    <value>Please, send us your publication and a signed Publication Agreement.</value>
   </data>
   <data name="HomeSubmit_SubmitButton_Label" xml:space="preserve">
     <value>Send publication</value>
@@ -1623,13 +1623,13 @@
     <value>Procedure for acceptance, review and publication of a text.</value>
   </data>
   <data name="ContactSection_PublicationAgreement_Description" xml:space="preserve">
-    <value>Prior to publishing we will send you a declaration of consent for the article to be published.</value>
+    <value>Prior to publishing we will send you a Publication Agreement for the article to be published.</value>
   </data>
   <data name="ContactSection_Submit_Guidelines" xml:space="preserve">
     <value>The text proposed for publication is sent as an email attachment to the Editorial team of the journal.
 An editor will then contact you on this email.
-Before publication we will send you a declaration of consent for the paper to be published.
-To accept the declaration you must be a &lt;strong&gt;registered user&lt;/strong&gt; in the system.
+Before publication we will send you a Publication Agreement for the paper to be published.
+To accept the agreement you must be a &lt;strong&gt;registered user&lt;/strong&gt; in the system.
 &lt;br/&gt;
 &lt;br/&gt;
 The manuscript file must have a .doc or .docx extension.</value>
@@ -1704,7 +1704,7 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>Attach a publication agreement</value>
   </data>
   <data name="DossierEdit_ConfirmDeleteAgreement" xml:space="preserve">
-    <value>Are you sure you want to delete the declaration attach to this author?</value>
+    <value>Are you sure you want to delete the Publication Agreement attached to this author?</value>
   </data>
   <data name="DossierEdit_ConfirmDeleteAgreement_Title" xml:space="preserve">
     <value>Confirm</value>
@@ -1839,7 +1839,7 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>Search for authors</value>
   </data>
   <data name="AuthorRemove_PublicationAgreement" xml:space="preserve">
-    <value>To remove the author, you must first delete the attached publication statement.</value>
+    <value>To remove the author, you must first delete the attached Publication Agreement.</value>
   </data>
   <data name="JournalDossier_DocumentUploadedFor" xml:space="preserve">
     <value>Uploaded document of type '{0}' for {1}.</value>
