@@ -15,7 +15,7 @@ namespace linc.Contracts
 
         Task UpdateDossierAsync(DossierEditViewModel input);
         
-        Task<bool> SaveAgreementAsync(ApplicationDossier dossier, ApplicationAuthor author, ApplicationDocumentDescriptor documentDescriptor, bool onlyIfUnsigned = false);
+        Task<bool> SaveAgreementAsync(ApplicationDossier dossier, ApplicationAuthor author, ApplicationDocumentDescriptor documentDescriptor, string signedById = null, bool onlyIfUnsigned = false);
 
         Task DeleteAgreementAsync(ApplicationDossier dossier, ApplicationAuthor author);
 

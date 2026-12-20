@@ -241,6 +241,11 @@ public class PublicationAgreementAcceptance : TestBase
 
         Assert.That(CurrentPath(page), Is.EqualTo("/"));
         Assert.That(await GetSwalIconAsync(page), Is.EqualTo("success"));
+
+        var own = await page.APIRequest.GetAsync(AgreementUrl(_emailMatchAuthor));
+        Assert.That(own.Status, Is.EqualTo(200));
+        Assert.That(own.Headers["content-type"], Does.Contain("pdf"),
+            "The author linked only by email should be able to open the agreement they signed.");
     }
 
     /// <summary>

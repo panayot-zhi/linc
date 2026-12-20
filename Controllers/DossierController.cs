@@ -359,7 +359,8 @@ namespace linc.Controllers
                 Content = stampedPdfFile
             };
 
-            if (!await _dossierService.SaveAgreementAsync(dossier, author, agreementDocumentDescriptor, onlyIfUnsigned: true))
+            if (!await _dossierService.SaveAgreementAsync(dossier, author, agreementDocumentDescriptor,
+                    signedById: currentUserId, onlyIfUnsigned: true))
             {
                 _logger.LogWarning(
                     "An attempt was made to replace an existing publication agreement: (dossierId: {DossierId}, authorId: {AuthorId})",
