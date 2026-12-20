@@ -28,7 +28,7 @@ namespace linc.Services
             ILogger<SiteEmailSender> logger,
             ILocalizationService localizationService,
             IRazorViewToStringRenderer razor,
-            IWebHostEnvironment env, 
+            IWebHostEnvironment env,
             LinkGenerator link)
         {
             _env = env;
@@ -56,9 +56,6 @@ namespace linc.Services
 
         private async Task<MimeMessage> BuildMimeMessage<T>(SiteEmailDescriptor<T> siteEmailDescriptor) where T : BaseEmailViewModel
         {
-            ArgumentNullException.ThrowIfNull(nameof(siteEmailDescriptor.Emails));
-            ArgumentNullException.ThrowIfNull(nameof(siteEmailDescriptor.Subject));
-
             var mimeMessage = new MimeMessage()
             {
                 From =
@@ -193,7 +190,7 @@ namespace linc.Services
                     client.ServerCertificateValidationCallback = (s, c, h, e) => true;
                 }
 
-                // The third parameter is useSSL (true if the client should make 
+                // The third parameter is useSSL (true if the client should make
                 // an SSL-wrapped connection to the server; otherwise, false).
                 await client.ConnectAsync(EmailConfig.Host, EmailConfig.Port,
                     SecureSocketOptions.StartTlsWhenAvailable);
