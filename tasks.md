@@ -53,10 +53,7 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [ ] Footer suggestions still pick the issue by Max(Id) (ContentService.GetSourceSuggestions): use the same latest-by-ReleaseDate rule.
 
 ### Article page (future change, not part of the DOAJ changes)
-- [ ] When a source PDF is uploaded, extract the abstract, keywords and references from it automatically and store them on ApplicationSource (migration).
-- [ ] Public SourceController.Details at source/{id}: metadata, DOI, license, "Download PDF" button.
-- [ ] Article titles in Issue/Details, Source/Index and the footer suggestions link to the article page instead of the PDF.
-- [ ] Outside the code: update the DOIs at Crossref to point to the article pages.
+See issue #187 (application to Web of Science, 2027).
 
 ### Scope
 - [x] Linguistics, Literature, Education, Culture, Academic book reviews: AboutSection_Goals_Description regrouped under the five areas (editors to confirm keeping media studies and dialogues between the arts); home page meta keywords from HomeIndex_Keywords. Welcome_Description has no scope text.
