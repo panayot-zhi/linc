@@ -925,7 +925,16 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;  &lt;li&gt;   може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; Ръкописите се проверяват за плагиатство посредством платформата &lt;a href=&quot;https://panel.strikeplagiarism.com/#/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;.  &lt;/li&gt;  &lt;li&gt;   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;  &lt;/li&gt;  &lt;li&gt;   носи отговорност за достоверността на първи [rest of string was truncated].
+        ///   Looks up a localized string similar to &lt;strong&gt;Изкуствен интелект.&lt;/strong&gt; Списанието ЛИнК се ангажира да поддържа най-високите стандарти за почтеност, прозрачност и научна строгост. В отговор на бързото развитие на изкуствения интелект (ИИ) и големите езикови модели (LLM), списанието въвежда всеобхватна политика, която регулира и ограничава неетичното използване на ИИ инструменти при авторството, генерирането на данни и рецензирането, както следва: &lt;ul class=&quot;mx-2 my-2&quot;&gt;     &lt;li&gt;в съответствие с насоките на COPE, ИИ инструментите не могат да б [rest of string was truncated].
+        /// </summary>
+        public static string CodexSection_AI_Content {
+            get {
+                return ResourceManager.GetString("CodexSection_AI_Content", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;  &lt;li&gt;   може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; ръкописите се проверяват за плагиатство чрез платформата &lt;a href=&quot;https://strikeplagiarism.com/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;;  &lt;/li&gt;  &lt;li&gt;   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;  &lt;/li&gt;  &lt;li&gt;   носи отговорност за достоверността на първичните данни, ко [rest of string was truncated].
         /// </summary>
         public static string CodexSection_Authors_Content {
             get {
@@ -970,7 +979,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to ЛИнК е списание с изцяло отворен достъп, без финансови бариери за авторите. Списанието не налага такси за обработка на статии, такси за подаване на статии или такси за публикуване. Всички етапи от процеса на публикуване, включително подаването, рецензирането, редактирането и онлайн хостинга, са напълно безплатни за авторите и техните институции..
+        ///   Looks up a localized string similar to &lt;strong&gt;Такси.&lt;/strong&gt; ЛИнК е списание с изцяло отворен достъп, без финансови бариери за авторите. Списанието не налага такси за обработка на статии, такси за подаване на статии или такси за публикуване. Всички етапи от процеса на публикуване, включително подаването, рецензирането, редактирането и онлайн хостинга, са напълно безплатни за авторите и техните институции..
         /// </summary>
         public static string CodexSection_Fees {
             get {
@@ -2167,7 +2176,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Всеки ръкопис първо се проверява за плагиатство чрез платформата &lt;a href=&quot;https://panel.strikeplagiarism.com/#/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;. След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област..
+        ///   Looks up a localized string similar to Всеки ръкопис първо се проверява за плагиатство чрез платформата &lt;a href=&quot;https://strikeplagiarism.com/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;. След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област..
         /// </summary>
         public static string FeaturedSection_Review_Description {
             get {
@@ -3940,7 +3949,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Списанието ЛИнК е и винаги ще бъде с &lt;span&gt;отворен достъп&lt;/span&gt;..
+        ///   Looks up a localized string similar to &lt;strong&gt;Отворен достъп.&lt;/strong&gt; Списанието ЛИнК е и винаги ще бъде с &lt;span&gt;отворен достъп&lt;/span&gt;..
         /// </summary>
         public static string OpenAccess_Lead {
             get {
@@ -3949,7 +3958,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Списанието ЛИнК се публикува съгласно лиценз „&lt;a href=&quot;https://creativecommons.org/licenses/by-nc/4.0/&quot; target=&quot;_blank&quot; rel=&quot;license noopener&quot;&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt;“. Това осигурява незабавен безплатен достъп до нашето съдържание и позволява на всеки потребител да чете, изтегля, копира, разпространява, отпечатва, търси или създава връзки към пълните текстове на статиите, да ги индексира, да ги предава като данни на софтуер, както и да ремиксира, адаптира, преобразува и използва материала като ос [rest of string was truncated].
+        ///   Looks up a localized string similar to &lt;strong&gt;Лиценз.&lt;/strong&gt; Списанието ЛИнК се публикува съгласно лиценз „&lt;a href=&quot;https://creativecommons.org/licenses/by-nc/4.0/&quot; target=&quot;_blank&quot; rel=&quot;license noopener&quot;&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt;“. Това осигурява незабавен безплатен достъп до нашето съдържание и позволява на всеки потребител да чете, изтегля, копира, разпространява, отпечатва, търси или създава връзки към пълните текстове на статиите, да ги индексира, да ги предава като данни на софтуер, както и да ремиксира, адаптира, преобразува и и [rest of string was truncated].
         /// </summary>
         public static string OpenAccess_License {
             get {

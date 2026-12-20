@@ -252,10 +252,19 @@
   <data name="Close_Label" xml:space="preserve">
     <value>Close</value>
   </data>
+  <data name="CodexSection_AI_Content" xml:space="preserve">
+    <value>&lt;strong&gt;Artificial Intelligence.&lt;/strong&gt; LInC journal is committed to maintaining the highest standards of integrity, transparency, and scientific rigor. In response to the rapid advancement of Artificial Intelligence (AI) and Large Language Models (LLMs), the journal implements a comprehensive policy regulating and restricting non-ethical uses of AI tools in authorship, data generation, and peer review, as follows:
+&lt;ul class="mx-2 my-2"&gt;
+    &lt;li&gt;in alignment with COPE guidelines, AI tools cannot be credited as authors;&lt;/li&gt;
+    &lt;li&gt;human authors are fully responsible and legally accountable for the accuracy, originality, credibility, and integrity of all content in their manuscript, including any parts generated or assisted by AI tools;&lt;/li&gt;
+    &lt;li&gt;the following practices are considered scientific misconduct, i.e. generative data falsification, automated text generation, presenting AI-generated text, literature reviews, or conclusions as the author’s original intellectual work, utilizing AI tools to rephrase or paraphrase existing literature to bypass plagiarism detection software without proper citation of the source.&lt;/li&gt;
+&lt;/ul&gt;
+All submissions undergo rigorous screening, including advanced AI-detection and plagiarism analysis. If un-disclosed or unethical AI assistance is identified, LInC reserves the right to reject the paper immediately, inform the authors’ home institutions, and ban the individuals involved from future submissions.</value>
+  </data>
   <data name="CodexSection_Authors_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
  &lt;li&gt;
-  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; panel.
+  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform;
  &lt;/li&gt;
  &lt;li&gt;
   must have formatted their text in accordance with the LinC Guidelines for Authors;
@@ -319,7 +328,7 @@
 		abides by the journal’s copyright policy which complies with the Copyright and Neighbouring Rights Act of the Republic of Bulgaria and with the best global practices in the relevant field (see &lt;a href="/publication-agreement"&gt;Publication Agreement&lt;/a&gt;);
 	&lt;/li&gt;
 	&lt;li&gt;
-		counteracts any malpractice (submissions are vetted for plagiarism; fair co-author relationships are guaranteed by requiring a co-author contribution report indicating each author’s contribution to the specific article/study; potential conflicts of interest are monitored);
+		counteracts any malpractice (submissions are vetted for plagiarism through the &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform; fair co-author relationships are guaranteed by requiring a co-author contribution report indicating each author’s contribution to the specific article/study; potential conflicts of interest are monitored);
 	&lt;/li&gt;
 	&lt;li&gt;
 		ensures the verifiability of the work done in the process of accepting, reviewing and publishing texts;
@@ -348,7 +357,7 @@
     <value>THE EDITORIAL TEAM:</value>
   </data>
   <data name="CodexSection_Fees" xml:space="preserve">
-    <value>LInC is a fully Open Access journal with no financial barriers for authors. The journal does not charge any article processing charges, submission fees, or publication fees. All steps of the publication process, including submission, peer review, editing, and online hosting, are completely free of charge for authors and their institutions.</value>
+    <value>&lt;strong&gt;Fees.&lt;/strong&gt; LInC is a fully Open Access journal with no financial barriers for authors. The journal does not charge any article processing charges, submission fees, or publication fees. All steps of the publication process, including submission, peer review, editing, and online hosting, are completely free of charge for authors and their institutions.</value>
   </data>
   <data name="CodexSection_Journal_Title" xml:space="preserve">
     <value>THE JOURNAL:</value>
@@ -1614,7 +1623,7 @@
     <value>The journal accepts publications in Bulgarian and English. They can be of interest to specialists in various branches of the humanities. The journal is and will remain &lt;a href="https://www.openaccess.nl/en" target="_blank"&gt;Open Access&lt;/a&gt;: all of its content is freely available to everyone immediately upon publication.</value>
   </data>
   <data name="FeaturedSection_Review_Description" xml:space="preserve">
-    <value>Every manuscript is first checked for plagiarism through the &lt;a href="https://panel.strikeplagiarism.com/#/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform. In the event of initial approval editors will delete any personal information and send the manuscript to two anonymous reviewers who are experts in the area of the research.</value>
+    <value>Every manuscript is first checked for plagiarism through the &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform. In the event of initial approval editors will delete any personal information and send the manuscript to two anonymous reviewers who are experts in the area of the research.</value>
   </data>
   <data name="FeaturedSection_Team_Description" xml:space="preserve">
     <value>The members of the editorial team are full professors and associate professors from the &lt;a href="https://uni-plovdiv.bg/en/pages/index/41" target="_blank"&gt;Faculty of Philology at Paisii Hilendarski University of Plovdiv&lt;/a&gt;. The members of the Editorial Board are renowned researchers from various countries and scientific organisations.</value>
@@ -1890,13 +1899,13 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>Open Access</value>
   </data>
   <data name="OpenAccess_Lead" xml:space="preserve">
-    <value>LInC journal is and will remain &lt;span&gt;Open Access&lt;/span&gt;.</value>
+    <value>&lt;strong&gt;Open Access.&lt;/strong&gt; LInC journal is and will remain &lt;span&gt;Open Access&lt;/span&gt;.</value>
   </data>
   <data name="OpenAccess_Description" xml:space="preserve">
     <value>LInC journal provides immediate open access to its content on the principle that making research freely available to readers supports a greater global exchange of knowledge and fosters collaboration by removing financial barriers to high-quality academic research. By eliminating subscription paywalls, research becomes accessible to academics, institutions, and universities worldwide, thus accelerating innovation, insightful thinking and creativity, as researchers can build upon each other’s work instantly without delays or administrative hurdles. We &lt;strong&gt;L&lt;/strong&gt;ink researchers, we &lt;strong&gt;IN&lt;/strong&gt;spire inquisitive minds, we &lt;strong&gt;C&lt;/strong&gt;onnect language and literature enthusiasts.</value>
   </data>
   <data name="OpenAccess_License" xml:space="preserve">
-    <value>LInC journal operates under a &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt; license. This allows for immediate free-of-charge access to our content and permits any user to read, download, copy, distribute, print, search, or link to the full texts of articles, crawl them for indexing, pass them as data to software, as well as remix, adapt, transform, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator.</value>
+    <value>&lt;strong&gt;License.&lt;/strong&gt; LInC journal operates under a &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt; license. This allows for immediate free-of-charge access to our content and permits any user to read, download, copy, distribute, print, search, or link to the full texts of articles, crawl them for indexing, pass them as data to software, as well as remix, adapt, transform, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator.</value>
   </data>
   <data name="OpenAccess_Copyright" xml:space="preserve">
     <value>&lt;strong&gt;Copyright.&lt;/strong&gt; Authors retain copyright in their articles without restrictions. By signing the &lt;a href="{0}"&gt;Publication Agreement&lt;/a&gt;, they license the article to the public under CC BY-NC 4.0.</value>

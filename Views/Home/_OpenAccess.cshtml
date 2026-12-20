@@ -1,13 +1,13 @@
-@* what the journal declares: Open Access, license, copyright and fees; the content of the journal panel in _Codex.cshtml. *@
+@* what the journal declares: Open Access, license, copyright, fees and AI policy; the content of the journal panel in _Codex.cshtml. *@
 <div class="clearfix">
     <div class="float-md-end d-flex justify-content-end ms-md-4 mb-3">
         <partial name="_AccessBadges" />
     </div>
     <ul class="mx-2">
-        <li>@HtmlLocalizer["OpenAccess_Lead"]</li>
-        <li>@HtmlLocalizer["OpenAccess_Description"]</li>
+        <li>@HtmlLocalizer["OpenAccess_Lead"] @HtmlLocalizer["OpenAccess_Description"]</li>
         <li>@HtmlLocalizer["OpenAccess_License"]</li>
         <li>@HtmlLocalizer["OpenAccess_Copyright", Url.Action("PublicationAgreement", "Home")]</li>
         <li>@HtmlLocalizer["CodexSection_Fees"]</li>
+        <li>@HtmlLocalizer["CodexSection_AI_Content"]</li>
     </ul>
 </div>

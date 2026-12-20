@@ -34,20 +34,21 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 
 ### Code of Ethics
 - [x] No-fees (APC) statement: CodexSection_Fees in the same panel of _Codex.cshtml, after the Open Access statement (text from point 6 of issue #182, bg text from the editors).
-- [ ] AI policy: a new accordion item in _Codex.cshtml, keys CodexSection_AI_Title / CodexSection_AI_Content (text from point 8 of issue #182, bg translation needed).
+- [x] AI policy: CodexSection_AI_Content, the last item of "The journal" panel (text from point 8 of issue #182; the bg text is from the editors with four corrections).
 
 ### StrikePlagiarism
-- [ ] Link the existing mentions to https://panel.strikeplagiarism.com/#/: CodexSection_Authors_Content and the plagiarism point in CodexSection_Editors_Content.
-- [ ] Also mention it in FeaturedSection_Review_Description, Procedure.bg.cshtml / Procedure.en.cshtml and the AI policy.
-- [ ] Optional: StrikePlagiarism logo in _Partners.cshtml (logo needed).
+- [x] CodexSection_Authors_Content and the plagiarism point in CodexSection_Editors_Content name the platform, linked to https://strikeplagiarism.com/ (the panel address from issue #182 is only a sign-in form).
+- [x] Also in FeaturedSection_Review_Description and Procedure.bg.cshtml / Procedure.en.cshtml.
+- [x] The AI policy names "plagiarism analysis" without the platform: the text of the editors is kept as it is.
+- [x] StrikePlagiarism logo in _Partners.cshtml.
 
 ### Editorial team
-- [ ] Team_EditorialAssistants_SubTitle (en): "Editorial Assistant" -> "Technical Assistant". The bg value already fits.
+- [x] Team_EditorialAssistants_SubTitle (en): "Editorial Assistant" -> "Technical Assistant". The bg value already fits.
 - [x] Team_V.Georgieva_Member (en): replace the Cyrillic "А" in "Аssistant Professor".
 - [ ] _Team.cshtml: institution line with a link on every member card (as in _Board.cshtml), new keys Team_<X>_MemberWork. Editors to confirm each member's institution.
 
 ### Issues and articles
-- [ ] Rename "Issues" to "Archive": NavItem_Portfolio, PortfolioSection_Title.
+- [x] Rename "Issues" to "Archive": NavItem_Portfolio, PortfolioSection_Title.
 - [ ] Re-enable IssueController.Index as a list of all issues (the home page shows only 6) and point "Archive" to it.
 - [x] Current issue in the hero: IndexViewModel.CurrentIssue (latest available by ReleaseDate) with its cover; NavItem_Home reads "Current issue" / "Текущ брой".
 - [ ] Footer suggestions still pick the issue by Max(Id) (ContentService.GetSourceSuggestions): use the same latest-by-ReleaseDate rule.
