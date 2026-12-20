@@ -1657,7 +1657,7 @@
     <value>Споразумението за публикуване е поискано от потребител с имена и email, различни от записаните в досието.</value>
   </data>
   <data name="Agreement_EmailConfirmationRequired_Warning" xml:space="preserve">
-    <value>Преди да подпишете споразумението, трябва да потвърдите своя имейл адрес. &lt;a href=&quot;/identity/account/resendemailconfirmation&quot;&gt;Изпратете ново писмо за потвърждение&lt;/a&gt;.</value>
+    <value>Преди да подпишете споразумението, трябва да потвърдите своя имейл адрес. &lt;a href=&quot;/identity/account/resend-email-confirmation&quot;&gt;Изпратете ново писмо за потвърждение&lt;/a&gt;.</value>
   </data>
   <data name="Agreement_AlreadySigned_Warning" xml:space="preserve">
     <value>Споразумението за публикуване вече е подписано и не може да бъде заменено.</value>
