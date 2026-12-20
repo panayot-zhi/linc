@@ -107,6 +107,16 @@ namespace linc.Controllers
             return RedirectToAction(nameof(PublicationAgreement));
         }
 
+        // NOTE: The address in the printed QR code, it must not change.
+        // It leads to the home page for now. The redirect is temporary and not cached,
+        // so phones that have already scanned the code will follow a new target.
+        [HttpGet("qr-code")]
+        [ResponseCache(CacheProfileName = SiteCacheProfile.NoCache)]
+        public IActionResult QrCode()
+        {
+            return RedirectToAction(nameof(Index));
+        }
+
         [ResponseCache(CacheProfileName = SiteCacheProfile.Monthly, VaryByQueryKeys = new []{ "id", "data" })]
         public IActionResult Email(string id, string data)
         {
