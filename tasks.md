@@ -15,8 +15,8 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [ ] Per-issue license: add a License field to ApplicationIssue (migration), default BY-NC for new issues. Issues published before the change keep BY-NC-ND.
 
 ### Open Access
-- [x] Partial _OpenAccess.cshtml (#open-access) after the featured cards in Home/Index, keys OpenAccess_Title, OpenAccess_Lead, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182). The bg text is a draft translation: editors to confirm.
-- [ ] Rewrite AboutSection_Publish_Description: it says content is free "to its registered users", but downloads are anonymous.
+- [x] Partial _OpenAccess.cshtml (#open-access) after the featured cards in Home/Index, keys OpenAccess_Title, OpenAccess_Lead, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182). The bg text is the one from the editors, with "отворен" instead of "свободен" as on the rest of the site. In OpenAccess_Description (en) the sentence about financial barriers is the earlier version from the issue: the newer one is not grammatical.
+- [x] AboutSection_Publish_Description: content is free for everyone (not only registered users) and may be used for other lawful noncommercial purposes (as the license says).
 - [x] Add the Open Access logo (PNG from the editors): wwwroot/img/partners/Open_Access_logo.png, shown with the partner logos in _Partners.cshtml.
 
 ### Copyright
