@@ -1,0 +1,47 @@
+﻿@using linc.Utility
+@using Microsoft.AspNetCore.Localization
+@model linc.Models.ViewModels.Pdfs.AgreementViewModel
+
+@{
+    ViewData["Title"] = HtmlLocalizer["ContactSection_PublicationAgreement_Title"];
+
+    var requestCulture = Context.Features.Get<IRequestCultureFeature>();
+    var currentCulture = requestCulture?.RequestCulture.UICulture.Name ?? SiteConstant.BulgarianCulture.Value;
+}
+
+@section Breadcrumbs {
+    <!-- ======= Breadcrumbs ======= -->
+    <section class="breadcrumbs">
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center">
+                <h2>@ViewData["Title"]</h2>
+                <ol>
+                    <li>
+                        <a href="/">@HtmlLocalizer["NavItem_Home"]</a>
+                    </li>
+                    <li>@ViewData["Title"]</li>
+                </ol>
+            </div>
+
+        </div>
+    </section>
+    <!-- End Breadcrumbs -->
+}
+
+<h1 class="text-center">@ViewData["Title"]</h1>
+
+<p class="text-muted text-center">@HtmlLocalizer["PublicationAgreement_Intro"]</p>
+
+<partial name="@($"Agreement/_Text.{currentCulture}")" model="Model" />
+<partial name="@($"Agreement/_Footnote.{currentCulture}")" />
+
+<p class="text-center mt-4">
+    <a class="btn btn-primary" href="@Url.Content($"~/docs/{currentCulture}/{SiteConstant.PublicationAgreementFileName}")">
+        <i class="bx bxs-download"></i> @HtmlLocalizer["Download_Button_Label"] (.doc)
+    </a>
+</p>
+
+@section Newsletter {
+    <partial name="Newsletter/_Empty" />
+}

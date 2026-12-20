@@ -10,13 +10,15 @@ namespace linc.E2ETests.Processes;
 /// The publication agreement, one per author, from the acceptance email to signing and deleting it.
 ///
 /// One dossier is shared by the whole fixture and the tests run in order:
-///   - author "full":  a registered user with the same names and email, may sign
-///   - author "email": a registered user with the same email but other names, may sign
+///   - author "full":  a registered user with the same names and email, may sign; uses the site in Bulgarian
+///   - author "email": a registered user with the same email but other names, may sign; uses the site in English
 ///   - author "names": a registered user with the same names but another email, is refused
 ///   - a registered user matching no author, is refused
 ///   
 /// All email goes to the one test inbox (EmailConfig.OverwriteRecipients), so messages are matched
 /// by the run token in the author names and by the agreement link they contain.
+///
+/// The head editor works in Bulgarian, the dossier is in English.
 /// </summary>
 [NonParallelizable]
 public class PublicationAgreementAcceptance : TestBase
@@ -32,9 +34,11 @@ public class PublicationAgreementAcceptance : TestBase
     private AuthorInput _emailMatchAuthor = null!;
     private AuthorInput _namesMatchAuthor = null!;
 
+    private string _dossierTitle = null!;
     private int _dossierId;
     private readonly Dictionary<string, int> _authorIds = new(StringComparer.OrdinalIgnoreCase);
     private readonly Dictionary<string, Uri> _agreementLinks = new(StringComparer.OrdinalIgnoreCase);
+    private readonly Dictionary<string, string> _invitationSubjects = new(StringComparer.OrdinalIgnoreCase);
 
     [OneTimeSetUp]
     public async Task CreateAcceptedDossier()
@@ -42,8 +46,8 @@ public class PublicationAgreementAcceptance : TestBase
         _dossiers = new DossierPages(BaseUri);
 
         // users first, so the dossier authors can be matched to them
-        _fullMatchUser = await RegisterUserAsync("Agree", "Full");
-        _emailMatchUser = await RegisterUserAsync("Other", "Person");
+        _fullMatchUser = await RegisterUserAsync("Agree", "Full", culture: "bg");
+        _emailMatchUser = await RegisterUserAsync("Other", "Person", culture: "en");
         _namesMatchUser = await RegisterUserAsync("Agree", "Names");
         _noMatchUser = await RegisterUserAsync("Agree", "Nobody");
 
@@ -52,8 +56,10 @@ public class PublicationAgreementAcceptance : TestBase
         _namesMatchAuthor = new AuthorInput(_namesMatchUser.FirstName, _namesMatchUser.LastName, $"{TestRun.NewToken()}@test.com");
 
         var headEditor = await OpenAsAsync(TestRole.HeadEditor);
-        _dossierId = await _dossiers.CreateAsync(headEditor, $"Dossier agreements {TestRun.NewToken()}",
-            new[] { _fullMatchAuthor, _emailMatchAuthor, _namesMatchAuthor }, FixturePath("test-document.docx"));
+        _dossierTitle = $"Dossier agreements {TestRun.NewToken()}";
+        _dossierId = await _dossiers.CreateAsync(headEditor, _dossierTitle,
+            new[] { _fullMatchAuthor, _emailMatchAuthor, _namesMatchAuthor }, FixturePath("test-document.docx"),
+            SeedData.LanguageIdEn);
 
         foreach (var author in await _dossiers.GetAuthorsAsync(headEditor, _dossierId))
         {
@@ -74,6 +80,7 @@ public class PublicationAgreementAcceptance : TestBase
                 m => AgreementLink(m, linkPath, authorId) != null);
 
             _agreementLinks[author.Names] = AgreementLink(message, linkPath, authorId)!;
+            _invitationSubjects[author.Names] = message.Subject ?? string.Empty;
         }
     }
 
@@ -99,6 +106,66 @@ public class PublicationAgreementAcceptance : TestBase
     }
 
     /// <summary>
+    /// Checks that the open signing page is in the given language and returns the clauses the author reads on it.
+    /// </summary>
+    private static async Task<IReadOnlyList<string>> ReadClausesAsync(IPage page, string culture)
+    {
+        Assert.That(await page.Locator("html").GetAttributeAsync("lang"), Is.EqualTo(culture));
+        await Assertions.Expect(page.Locator("main h1"))
+            .ToHaveTextAsync(SiteText.Get("ContactSection_PublicationAgreement_Title", culture));
+
+        // only the innermost items: the text of an item with a nested list is not continuous in the PDF
+        var clauses = await page.Locator("main h1 ~ ol li:not(:has(ol))").AllInnerTextsAsync();
+        Assert.That(clauses, Is.Not.Empty, "The signing page shows no clauses.");
+
+        return clauses;
+    }
+
+    /// <summary>
+    /// Opens the stored PDF as the author and checks that it is the agreement they signed:
+    /// the clauses they read, in the same language, with their names and the title of the dossier.
+    /// </summary>
+    private async Task AssertSignedPdfAsync(RegisteredUser signer, AuthorInput author, string culture,
+        IReadOnlyList<string> clauses)
+    {
+        var response = await signer.Page.APIRequest.GetAsync(AgreementUrl(author));
+        Assert.That(response.Status, Is.EqualTo(200));
+        Assert.That(response.Headers["content-type"], Does.Contain("pdf"),
+            "The author should be able to open the agreement they signed.");
+
+        var content = await response.BodyAsync();
+
+        // keep the file with the test results, to look at it
+        var filePath = Path.Combine(TestContext.CurrentContext.WorkDirectory,
+            $"agreement-{_dossierId}-{_authorIds[author.Names]}-{culture}.pdf");
+        await File.WriteAllBytesAsync(filePath, content);
+        TestContext.AddTestAttachment(filePath);
+
+        var text = PdfText.ReadCompact(content);
+        var otherCulture = culture == "bg" ? "en" : "bg";
+
+        Assert.Multiple(() =>
+        {
+            foreach (var expected in clauses.Concat(new[]
+                     {
+                         SiteText.Get("ContactSection_PublicationAgreement_Title", culture),
+                         SiteText.Get("Agreement_Sign_Checkbox", culture),
+                         $"{SiteText.Get("Agreement_Pdf_CorrespondingAuthor", culture)}: {author.Names}",
+                         $"{SiteText.Get("Agreement_Pdf_Signed", culture)}: {signer.Names}",
+                         _dossierTitle,
+                         "creativecommons.org/licenses/by-nc/4.0/"
+                     }))
+            {
+                Assert.That(text, Does.Contain(PdfText.Compact(expected)).IgnoreCase);
+            }
+
+            Assert.That(text, Does.Not.Contain("by-nc-nd").IgnoreCase);
+            Assert.That(text, Does.Not.Contain(PdfText.Compact(SiteText.Get("Agreement_Sign_Checkbox", otherCulture))).IgnoreCase,
+                $"The '{culture}' agreement should not have '{otherCulture}' text.");
+        });
+    }
+
+    /// <summary>
     /// Step 1. When the dossier was accepted (in the setup above), each of the three authors
     /// must have received an email with their own link to the publication agreement.
     /// </summary>
@@ -109,6 +176,25 @@ public class PublicationAgreementAcceptance : TestBase
         {
             _fullMatchAuthor.Names, _emailMatchAuthor.Names, _namesMatchAuthor.Names
         }));
+    }
+
+    /// <summary>
+    /// Step 1, the language. The invitation must be in the language of the author's account, not in the language
+    /// of the editor who accepted the dossier (Bulgarian). Nobody has an account with the email of the third
+    /// author, but both their namesake and the dossier are in English.
+    /// </summary>
+    [Test, Order(1)]
+    public void EachAuthor_IsInvitedInTheirLanguage()
+    {
+        Assert.Multiple(() =>
+        {
+            Assert.That(_invitationSubjects[_fullMatchAuthor.Names],
+                Is.EqualTo(SiteText.EmailSubject("Email_Agreement_Subject", "bg")));
+            Assert.That(_invitationSubjects[_emailMatchAuthor.Names],
+                Is.EqualTo(SiteText.EmailSubject("Email_Agreement_Subject", "en")));
+            Assert.That(_invitationSubjects[_namesMatchAuthor.Names],
+                Is.EqualTo(SiteText.EmailSubject("Email_Agreement_Subject", "en")));
+        });
     }
 
     /// <summary>
@@ -131,15 +217,16 @@ public class PublicationAgreementAcceptance : TestBase
     }
 
     /// <summary>
-    /// Step 3. A user with the same names and email as the author signs the agreement.
+    /// Step 3. A user with the same names and email as the author signs the agreement in Bulgarian.
     /// They must be sent home with a success message, the dossier page must show the signed agreement,
-    /// and the author must get an email with the signed copy.
+    /// the stored PDF must be the Bulgarian text they read, and the author must get a confirmation in Bulgarian.
     /// </summary>
     [Test, Order(3)]
-    public async Task FullMatch_Signs_AndReceivesConfirmation()
+    public async Task FullMatch_SignsInBulgarian_AndReceivesConfirmation()
     {
         var page = _fullMatchUser.Page;
         await page.GotoAsync(AgreementUrl(_fullMatchAuthor));
+        var clauses = await ReadClausesAsync(page, "bg");
 
         var signedAt = DateTimeOffset.UtcNow;
         await SubmitAgreementAsync(page);
@@ -152,31 +239,32 @@ public class PublicationAgreementAcceptance : TestBase
         await Assertions.Expect(DossierPages.SignedAgreementLink(headEditor, _authorIds[_fullMatchAuthor.Names]))
             .ToHaveCountAsync(1);
 
-        // signing sends the signed agreement back to the author
+        await AssertSignedPdfAsync(_fullMatchUser, _fullMatchAuthor, "bg", clauses);
+
+        // signing sends the link to the signed agreement back to the author
         using var emailVerifier = new EmailVerifier(Config);
         var confirmation = await emailVerifier.WaitForMessageAsync(LastWord(_fullMatchAuthor.LastName), signedAt);
-        Assert.That(confirmation, Is.Not.Null);
+        Assert.That(confirmation.Subject, Is.EqualTo(SiteText.EmailSubject("Email_AgreementReceived_Subject", "bg")));
     }
 
     /// <summary>
-    /// Step 4. A user whose email matches the author (but whose names do not) signs the agreement.
+    /// Step 4. A user whose email matches the author (but whose names do not) signs the agreement in English.
     /// This must work: the email is enough to prove they are the author.
-    /// Signing links the author to them, so they must then be able to open the signed agreement.
+    /// Signing links the author to them, so they must then be able to open the signed agreement,
+    /// which must be the English text they read.
     /// </summary>
     [Test, Order(4)]
-    public async Task EmailOnlyMatch_Signs_AndOpensSignedAgreement()
+    public async Task EmailOnlyMatch_SignsInEnglish_AndOpensSignedAgreement()
     {
         var page = _emailMatchUser.Page;
         await page.GotoAsync(AgreementUrl(_emailMatchAuthor));
+        var clauses = await ReadClausesAsync(page, "en");
         await SubmitAgreementAsync(page);
 
         Assert.That(CurrentPath(page), Is.EqualTo("/"));
         Assert.That(await GetSwalIconAsync(page), Is.EqualTo("success"));
 
-        var own = await page.APIRequest.GetAsync(AgreementUrl(_emailMatchAuthor));
-        Assert.That(own.Status, Is.EqualTo(200));
-        Assert.That(own.Headers["content-type"], Does.Contain("pdf"),
-            "The author linked only by email should be able to open the agreement they signed.");
+        await AssertSignedPdfAsync(_emailMatchUser, _emailMatchAuthor, "en", clauses);
     }
 
     /// <summary>
@@ -260,7 +348,9 @@ public class PublicationAgreementAcceptance : TestBase
 
     /// <summary>
     /// Step 9. A head editor deletes the signed agreement. It must disappear from the dossier page,
-    /// and the author must be able to open the form and sign again.
+    /// and the author must be able to open the form and sign again, this time in English.
+    /// Meanwhile they switch the site to Bulgarian in another tab: the PDF must still be the English text
+    /// of the page they signed.
     /// </summary>
     [Test, Order(9)]
     public async Task HeadEditor_DeletesAgreement_AuthorSignsAgain()
@@ -281,10 +371,16 @@ public class PublicationAgreementAcceptance : TestBase
 
         // the author gets the form again and can sign once more
         var page = _fullMatchUser.Page;
+        await SetPageCulture(page, "en");
         await page.GotoAsync(AgreementUrl(_fullMatchAuthor));
         await Assertions.Expect(page.Locator("#agreement-form")).ToHaveCountAsync(1);
+        var clauses = await ReadClausesAsync(page, "en");
+
+        var otherTab = await page.Context.NewPageAsync();
+        await SetPageCulture(otherTab, "bg");
 
         await SubmitAgreementAsync(page);
         Assert.That(await GetSwalIconAsync(page), Is.EqualTo("success"));
+        await AssertSignedPdfAsync(_fullMatchUser, _fullMatchAuthor, "en", clauses);
     }
 }

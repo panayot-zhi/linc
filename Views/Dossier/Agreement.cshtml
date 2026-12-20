@@ -1,0 +1,55 @@
+﻿@using linc.Utility
+@using Microsoft.AspNetCore.Localization
+@model linc.Models.ViewModels.Pdfs.AgreementViewModel
+
+@{
+    ViewData["Title"] = HtmlLocalizer["ContactSection_PublicationAgreement_Title"];
+
+    var requestCulture = Context.Features.Get<IRequestCultureFeature>();
+    var currentCulture = requestCulture?.RequestCulture.UICulture.Name ?? SiteConstant.BulgarianCulture.Value;
+}
+
+@section Breadcrumbs {
+    <!-- ======= Breadcrumbs ======= -->
+    <section class="breadcrumbs">
+        <div class="container">
+
+            <div class="d-flex justify-content-between align-items-center">
+                <h2>@ViewData["Title"]</h2>
+                <ol>
+                    <li>
+                        <a href="/">@HtmlLocalizer["NavItem_Home"]</a>
+                    </li>
+                    <li>@ViewData["Title"]</li>
+                </ol>
+            </div>
+
+        </div>
+    </section>
+    <!-- End Breadcrumbs -->
+}
+
+<h1 class="text-center">@ViewData["Title"]</h1>
+
+<partial name="@($"Agreement/_Text.{currentCulture}")" model="Model" />
+<partial name="@($"Agreement/_Footnote.{currentCulture}")" />
+
+@section Newsletter {
+    <div class="footer-newsletter">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <form id="agreement-form" asp-controller="Dossier" asp-action="Agreement" asp-route-id="@Model.DossierId">
+                        <label for="agreement">
+                            <input id="aid" name="aid" type="hidden" value="@Model.AuthorId" />
+                            <input id="language" name="language" type="hidden" value="@currentCulture" />
+                            <input id="agreement" name="agreement" type="checkbox" required="required" />
+                            <strong>@HtmlLocalizer["Agreement_Sign_Checkbox"]</strong>
+                        </label>
+                        <input type="submit" value="@HtmlLocalizer["Agreement_Sign_Button"].Value" />
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+}

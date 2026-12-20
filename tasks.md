@@ -10,8 +10,8 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [x] Add the license icon (PNG from the editors): wwwroot/img/partners/by-nc.eu.png.
 - [x] Partial Views/Shared/_License.cshtml (linked badge, SiteConstant.LicenseUrl) is rendered in the footer of _Layout and in _About; Views/Shared/_AccessBadges.cshtml (Open Access + license) in the hero and under the details box in Issue/Details. Still to add on the article page once it exists.
 - [x] AboutSection_Footer_RowThree: BY-NC-ND -> BY-NC, linked to the license page.
-- [ ] Views/Shared/Pdfs/Agreement.cshtml: license name and both URLs by-nc-nd -> by-nc.
-- [ ] Replace wwwroot/docs/publication_agreement.doc with a version that names BY-NC.
+- [x] Views/Shared/Pdfs/Agreement.cshtml: license name and both URLs by-nc-nd -> by-nc.
+- [x] wwwroot/docs/en/publication_agreement.doc names BY-NC; wwwroot/docs/bg/publication_agreement.doc has the same text as Views/Shared/Agreement/_Text.bg.cshtml.
 - [ ] Per-issue license: add a License field to ApplicationIssue (migration), default BY-NC for new issues. Issues published before the change keep BY-NC-ND.
 
 ### Open Access
@@ -24,10 +24,13 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [ ] Terms.bg.cshtml and Terms.en.cshtml, sections 9.3 and 9.5: add an exception saying published articles stay the authors' property under CC BY-NC 4.0.
 
 ### Publication Agreement
-- [ ] Public page, e.g. HomeController.Agreement at /publication-agreement, rendering Pdfs/Agreement.cshtml with _Layout and placeholder title and names.
-- [ ] Read-only flag on AgreementViewModel that hides the signing form (the Newsletter section).
-- [ ] Bulgarian version: split into Agreement.bg.cshtml and Agreement.en.cshtml (as Terms.* and Privacy.*). Decide which language the signed PDF uses.
-- [ ] Point the .doc links to the new page (_Contact.cshtml, CodexSection_Editors_Content) and link it from the license text and the footer's "Guidelines & Policies".
+- [x] Public page HomeController.PublicationAgreement at /publication-agreement, in the user's language. The text is in Views/Shared/Agreement/_Text.bg.cshtml and _Text.en.cshtml. The old address /docs/publication_agreement.doc redirects to it.
+- [x] The signing page sent by email (dossier/{id}/agreement, Views/Dossier/Agreement.cshtml) uses the same text in the user's language.
+- [x] The agreement invitation is sent in the author's language: the preferred language of their account, or the dossier language (DossierService.SendAgreementInvitationAsync).
+- [ ] When an editor uploads a signed agreement, the confirmation to the author is still in the editor's language (see the todo in DossierService.SaveAgreementAsync).
+- [x] The signed PDF is in the language of the page the author signs. The pages and the PDF render the same text (Views/Shared/Agreement); the .doc files must be kept the same by hand.
+- [x] Copyright statement with a link to the page in _OpenAccess.cshtml (OpenAccess_Copyright). Links from _Contact.cshtml, Newsletter/_Submit.cshtml, CodexSection_Editors_Content and the footer's "Guidelines & Policies".
+- [x] The bg name is "Договор за публикуване" everywhere (site, dossier screens, emails).
 
 ### Code of Ethics
 - [ ] No-fees (APC) statement: a sentence after CodexSection_Description or a new accordion item in _Codex.cshtml (text from point 6 of issue #182, bg translation needed).

@@ -52,11 +52,11 @@
 
             <div class="col-lg-3 col-md-6">
                 <div class="info-box  mb-4">
-                    <a href="@Url.Content($"~/docs/{SiteConstant.PublicationAgreementFileName}")">
-                        <i class="bx bxs-download"></i>
+                    <a asp-controller="Home" asp-action="PublicationAgreement">
+                        <i class="bx bxs-file"></i>
                     </a>
                     <h3 class="title">
-                        <a href="@Url.Content($"~/docs/{SiteConstant.PublicationAgreementFileName}")">
+                        <a asp-controller="Home" asp-action="PublicationAgreement">
                             @HtmlLocalizer["ContactSection_PublicationAgreement_Title"]
                         </a>
                     </h3>

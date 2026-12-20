@@ -8,8 +8,6 @@
 
         public string Layout { get; set; }
 
-        public bool Previewing { get; set; }
-
         public string Title { get; set; }
 
         public string AuthorNames { get; set; }
