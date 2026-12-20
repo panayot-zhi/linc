@@ -15,7 +15,7 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [x] Issues 1-6 keep BY-NC-ND, as printed in them; later issues are BY-NC (SiteConstant.PreviousLicenseLastIssueNumber, used by _License.cshtml in Issue/Details). No License field in the database.
 
 ### Open Access
-- [x] Partial _OpenAccess.cshtml (#open-access) after the featured cards in Home/Index, keys OpenAccess_Title, OpenAccess_Lead, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182). The bg text is the one from the editors, with "отворен" instead of "свободен" as on the rest of the site. In OpenAccess_Description (en) the sentence about financial barriers is the earlier version from the issue: the newer one is not grammatical.
+- [x] Partial _OpenAccess.cshtml in the first panel of the Code of Ethics, "The journal" (_Codex.cshtml), closed by default; /#codex-linc opens it (also #codex-team, #codex-author, #codex-reviewer), linked from the footer and the Open Access logo, keys OpenAccess_Title, OpenAccess_Lead, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182). The bg text is the one from the editors, with "отворен" instead of "свободен" as on the rest of the site. In OpenAccess_Description (en) the sentence about financial barriers is the earlier version from the issue: the newer one is not grammatical.
 - [x] AboutSection_Publish_Description: content is free for everyone (not only registered users) and may be used for other lawful noncommercial purposes (as the license says).
 - [x] Add the Open Access logo (PNG from the editors): wwwroot/img/partners/Open_Access_logo.png, shown with the partner logos in _Partners.cshtml.
 
@@ -33,7 +33,7 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [x] The bg name is "Договор за публикуване" everywhere (site, dossier screens, emails).
 
 ### Code of Ethics
-- [ ] No-fees (APC) statement: a sentence after CodexSection_Description or a new accordion item in _Codex.cshtml (text from point 6 of issue #182, bg translation needed).
+- [x] No-fees (APC) statement: CodexSection_Fees in the same panel of _Codex.cshtml, after the Open Access statement (text from point 6 of issue #182, bg text from the editors).
 - [ ] AI policy: a new accordion item in _Codex.cshtml, keys CodexSection_AI_Title / CodexSection_AI_Content (text from point 8 of issue #182, bg translation needed).
 
 ### StrikePlagiarism

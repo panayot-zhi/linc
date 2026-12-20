@@ -365,6 +365,10 @@
                             </li>
                             <li>
                                 <i class="bx bx-chevron-right"></i> 
+                                <a class="scrollto" asp-controller="Home" asp-action="Index" asp-fragment="codex-linc">@HtmlLocalizer["OpenAccess_Title"]</a>
+                            </li>
+                            <li>
+                                <i class="bx bx-chevron-right"></i> 
                                 <a class="scrollto" asp-controller="Home" asp-action="Procedure">@HtmlLocalizer["Footer_GuidelinesPolicies_SubmitGuidance"]</a>
                             </li>
                             <li>
@@ -512,7 +516,7 @@
     <script src="~/lib/waypoints/noframework.waypoints.js"></script>
 
     <!-- Template Main JS File -->
-    <script src="~/js/bizland.js"></script>
+    <script src="~/js/bizland.js" asp-append-version="true"></script>
 
     <!-- Template Overrides JS File -->
     <script src="~/js/site.js"></script>

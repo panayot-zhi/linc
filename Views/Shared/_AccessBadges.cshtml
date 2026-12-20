@@ -1,7 +1,7 @@
-@* license and Open Access badges, side by side; the caller wraps them and sets the size *@
+@* license and Open Access badges, side by side; the caller wraps them and sets the size. The Open Access logo leads to our own statement (Views/Home/_OpenAccess.cshtml) *@
 <div class="access-badges">
     <partial name="_License" />
-    <a href="https://www.openaccess.nl/en" target="_blank" rel="noopener" title="Open Access">
+    <a class="scrollto" asp-controller="Home" asp-action="Index" asp-fragment="codex-linc" title="Open Access">
         <img src="~/img/partners/Open_Access_logo.png" alt="Open Access">
     </a>
 </div>

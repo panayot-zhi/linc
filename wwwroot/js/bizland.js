@@ -72,11 +72,32 @@
             offset -= 16
         }
 
-        let elementPos = select(el).offsetTop
-        window.scrollTo({
-            top: elementPos - offset,
-            behavior: 'smooth'
-        })
+        let panel = select(el).closest('.accordion-collapse')
+        if (panel) {
+            // unlike the sections, it has no top padding to hide under the header; leave room for the panel title too
+            offset += 32 + panel.previousElementSibling.offsetHeight
+        }
+
+        const scroll = () => {
+            // add up the parents too: the target may be inside a positioned element
+            let elementPos = 0
+            for (let node = select(el); node; node = node.offsetParent) {
+                elementPos += node.offsetTop
+            }
+
+            window.scrollTo({
+                top: elementPos - offset,
+                behavior: 'smooth'
+            })
+        }
+
+        // a target inside a closed accordion panel: open the panel first
+        if (panel && !panel.classList.contains('show')) {
+            panel.addEventListener('shown.bs.collapse', scroll, { once: true })
+            bootstrap.Collapse.getOrCreateInstance(panel).show()
+        } else {
+            scroll()
+        }
     }
 
     /**
@@ -153,15 +174,19 @@
     }, true)
 
     /**
-     * Scroll with ofset on page load with hash links in the url
+     * Scroll with ofset on page load with hash links in the url,
+     * and when only the hash changes (a link pasted while the page is open)
      */
-    window.addEventListener('load', () => {
+    const scrollToHash = () => {
         if (window.location.hash) {
             if (select(window.location.hash)) {
                 scrollto(window.location.hash)
             }
         }
-    });
+    }
+
+    window.addEventListener('load', scrollToHash);
+    window.addEventListener('hashchange', scrollToHash);
 
     /**
      * Preloader

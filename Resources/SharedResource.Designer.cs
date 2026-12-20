@@ -970,6 +970,24 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to ЛИнК е списание с изцяло отворен достъп, без финансови бариери за авторите. Списанието не налага такси за обработка на статии, такси за подаване на статии или такси за публикуване. Всички етапи от процеса на публикуване, включително подаването, рецензирането, редактирането и онлайн хостинга, са напълно безплатни за авторите и техните институции..
+        /// </summary>
+        public static string CodexSection_Fees {
+            get {
+                return ResourceManager.GetString("CodexSection_Fees", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to СПИСАНИЕТО:.
+        /// </summary>
+        public static string CodexSection_Journal_Title {
+            get {
+                return ResourceManager.GetString("CodexSection_Journal_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;     &lt;li&gt;         съобразява работата си с насоките на &lt;a href=&quot;https://publicationethics.org/resources/guidelines/cope-ethical-guidelines-peer-reviewers&quot; target=&quot;_blank&quot;&gt;Ethical Guidelines for Peer Reviewers&lt;/a&gt;;     &lt;/li&gt;     &lt;li&gt;         ако предложеният за оценяване текст съдържа и тип информация, която не кореспондира с компетентностния профил на поканения за рецензент, той трябва да откаже ангажимента. Същото трябва да направи и ако прецени, че не би могъл да спази срока за предаване  [rest of string was truncated].
         /// </summary>
         public static string CodexSection_Reviewers_Content {

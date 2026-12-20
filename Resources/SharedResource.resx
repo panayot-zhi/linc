@@ -347,6 +347,12 @@
   <data name="CodexSection_Editors_Title" xml:space="preserve">
     <value>РЕДАКТОРСКИЯТ ЕКИП:</value>
   </data>
+  <data name="CodexSection_Fees" xml:space="preserve">
+    <value>ЛИнК е списание с изцяло отворен достъп, без финансови бариери за авторите. Списанието не налага такси за обработка на статии, такси за подаване на статии или такси за публикуване. Всички етапи от процеса на публикуване, включително подаването, рецензирането, редактирането и онлайн хостинга, са напълно безплатни за авторите и техните институции.</value>
+  </data>
+  <data name="CodexSection_Journal_Title" xml:space="preserve">
+    <value>СПИСАНИЕТО:</value>
+  </data>
   <data name="CodexSection_Reviewers_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
     &lt;li&gt;

@@ -347,6 +347,12 @@
   <data name="CodexSection_Editors_Title" xml:space="preserve">
     <value>THE EDITORIAL TEAM:</value>
   </data>
+  <data name="CodexSection_Fees" xml:space="preserve">
+    <value>LInC is a fully Open Access journal with no financial barriers for authors. The journal does not charge any article processing charges, submission fees, or publication fees. All steps of the publication process, including submission, peer review, editing, and online hosting, are completely free of charge for authors and their institutions.</value>
+  </data>
+  <data name="CodexSection_Journal_Title" xml:space="preserve">
+    <value>THE JOURNAL:</value>
+  </data>
   <data name="CodexSection_Reviewers_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
     &lt;li&gt;

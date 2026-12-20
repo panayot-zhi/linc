@@ -14,14 +14,27 @@
         </div>
         
         <div class="row">
+            @* every panel has its own link, e.g. /#codex-linc: it opens the panel and scrolls to it (see scrollto in bizland.js) *@
             <div class="accordion" id="code-of-ethics">
                 <div class="accordion-item">
                     <h2 class="accordion-header">
-                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-editors" aria-expanded="false" aria-controls="collapse-editors">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#codex-linc" aria-expanded="false" aria-controls="codex-linc">
+                            @HtmlLocalizer["CodexSection_Journal_Title"]
+                        </button>
+                    </h2>
+                    <div id="codex-linc" class="accordion-collapse collapse" data-bs-parent="#code-of-ethics">
+                        <div class="accordion-body">
+                            <partial name="_OpenAccess" />
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#codex-team" aria-expanded="false" aria-controls="codex-team">
                             @HtmlLocalizer["CodexSection_Editors_Title"]
                         </button>
                     </h2>
-                    <div id="collapse-editors" class="accordion-collapse collapse" data-bs-parent="#code-of-ethics">
+                    <div id="codex-team" class="accordion-collapse collapse" data-bs-parent="#code-of-ethics">
                         <div class="accordion-body">
                             @HtmlLocalizer["CodexSection_Editors_Content"]
                             @*<ul class="mx-2">
@@ -76,11 +89,11 @@
                 </div>
                 <div class="accordion-item">
                     <h2 class="accordion-header">
-                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#codex-author" aria-expanded="true" aria-controls="codex-author">
                             @HtmlLocalizer["CodexSection_Authors_Title"]
                         </button>
                     </h2>
-                    <div id="flush-collapseTwo" class="accordion-collapse collapse show" data-bs-parent="#code-of-ethics">
+                    <div id="codex-author" class="accordion-collapse collapse show" data-bs-parent="#code-of-ethics">
                         <div class="accordion-body">
                             @HtmlLocalizer["CodexSection_Authors_Content"]
                             @*<ul class="mx-2">
@@ -123,11 +136,11 @@
                 </div>
                 <div class="accordion-item">
                     <h2 class="accordion-header">
-                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#codex-reviewer" aria-expanded="false" aria-controls="codex-reviewer">
                             @HtmlLocalizer["CodexSection_Reviewers_Title"]
                         </button>
                     </h2>
-                    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#code-of-ethics">
+                    <div id="codex-reviewer" class="accordion-collapse collapse" data-bs-parent="#code-of-ethics">
                         <div class="accordion-body">
                             @HtmlLocalizer["CodexSection_Reviewers_Content"]
                             @*<ul class="mx-2">
