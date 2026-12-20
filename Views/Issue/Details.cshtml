@@ -75,7 +75,8 @@
                 </div>
 
                 <div class="mt-3">
-                    <partial name="_AccessBadges" />
+                    @* a copy, so that the license badge in the footer stays the current one *@
+                    <partial name="_AccessBadges" view-data="@(new ViewDataDictionary(ViewData) { ["IssueNumber"] = Model.IssueNumber })" />
                 </div>
             </div>
 

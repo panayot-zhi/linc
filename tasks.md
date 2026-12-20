@@ -7,12 +7,12 @@ Keys shown with contenteditable-for (Welcome_Description, FAQ, contact guideline
 The .resx wins; the StringResources table is only a fallback for keys missing there, and edit mode is disabled.
 
 ### License (CC BY-NC-ND 4.0 -> CC BY-NC 4.0)
-- [x] Add the license icon (PNG from the editors): wwwroot/img/partners/by-nc.eu.png.
+- [x] Add the license icon (PNG from the editors): wwwroot/img/CC_BY-NC.png, and CC_BY-NC-ND.png for the older issues.
 - [x] Partial Views/Shared/_License.cshtml (linked badge, SiteConstant.LicenseUrl) is rendered in the footer of _Layout and in _About; Views/Shared/_AccessBadges.cshtml (Open Access + license) in the hero and under the details box in Issue/Details. Still to add on the article page once it exists.
 - [x] AboutSection_Footer_RowThree: BY-NC-ND -> BY-NC, linked to the license page.
 - [x] Views/Shared/Pdfs/Agreement.cshtml: license name and both URLs by-nc-nd -> by-nc.
 - [x] wwwroot/docs/en/publication_agreement.doc names BY-NC; wwwroot/docs/bg/publication_agreement.doc has the same text as Views/Shared/Agreement/_Text.bg.cshtml.
-- [ ] Per-issue license: add a License field to ApplicationIssue (migration), default BY-NC for new issues. Issues published before the change keep BY-NC-ND.
+- [x] Issues 1-6 keep BY-NC-ND, as printed in them; later issues are BY-NC (SiteConstant.PreviousLicenseLastIssueNumber, used by _License.cshtml in Issue/Details). No License field in the database.
 
 ### Open Access
 - [x] Partial _OpenAccess.cshtml (#open-access) after the featured cards in Home/Index, keys OpenAccess_Title, OpenAccess_Lead, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182). The bg text is the one from the editors, with "отворен" instead of "свободен" as on the rest of the site. In OpenAccess_Description (en) the sentence about financial barriers is the earlier version from the issue: the newer one is not grammatical.
