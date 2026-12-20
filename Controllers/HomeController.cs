@@ -10,6 +10,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.AspNetCore.Identity;
 using linc.Models.ViewModels.Emails;
+using linc.Models.ViewModels.Pdfs;
 using System.Text;
 using System.Text.Json;
 
@@ -42,40 +43,68 @@ namespace linc.Controllers
             return View(viewModel);
         }
 
-        [SiteAuthorize(SiteRole.Editor)]
-        public IActionResult Edit()
-        {
-            if (TempData.ContainsKey(SiteConstant.TempDataEditableKey))
-            {
-                TempData.Remove(SiteConstant.TempDataEditableKey);
-            }
-            else
-            {
-                TempData.Add(SiteConstant.TempDataEditableKey, SiteConstant.True);
-            }
+        // NOTE: Edit mode is disabled, site texts live in the .resx files.
+        // The StringResources lookup stays as a fallback for keys missing there.
+        // To enable editing again, restore this action and the toggle link in _Layout.cshtml.
+        // [SiteAuthorize(SiteRole.Editor)]
+        // public IActionResult Edit()
+        // {
+        //     if (TempData.ContainsKey(SiteConstant.TempDataEditableKey))
+        //     {
+        //         TempData.Remove(SiteConstant.TempDataEditableKey);
+        //     }
+        //     else
+        //     {
+        //         TempData.Add(SiteConstant.TempDataEditableKey, SiteConstant.True);
+        //     }
+        //
+        //     return RedirectToAction(nameof(Index));
+        // }
 
-            return RedirectToAction(nameof(Index));
-        }
-
-        [ResponseCache(CacheProfileName = SiteCacheProfile.Yearly)]
+        // NOTE: Procedure, Terms, Privacy and PublicationAgreement are not cached: the URL is the same for both languages,
+        // so the server would send the language of the first visitor to everyone.
+        [ResponseCache(CacheProfileName = SiteCacheProfile.NoCache)]
         public IActionResult Procedure()
         {
             var language = LocalizationService.GetCurrentLanguage();
             return View($"Procedure.{language}");
         }
 
-        [ResponseCache(CacheProfileName = SiteCacheProfile.Yearly)]
+        [ResponseCache(CacheProfileName = SiteCacheProfile.NoCache)]
         public IActionResult Terms()
         {
             var language = LocalizationService.GetCurrentLanguage();
             return View($"Terms.{language}");
         }
 
-        [ResponseCache(CacheProfileName = SiteCacheProfile.Yearly)]
+        [ResponseCache(CacheProfileName = SiteCacheProfile.NoCache)]
         public IActionResult Privacy()
         {
             var language = LocalizationService.GetCurrentLanguage();
             return View($"Privacy.{language}");
+        }
+
+        [HttpGet("publication-agreement")]
+        [ResponseCache(CacheProfileName = SiteCacheProfile.NoCache)]
+        public IActionResult PublicationAgreement()
+        {
+            var viewModel = new AgreementViewModel
+            {
+                Title = LocalizationService["PublicationAgreement_TitlePlaceholder"].Value,
+                AuthorNames = LocalizationService["PublicationAgreement_AuthorPlaceholder"].Value,
+                SiteLink = "https://linc.uni-plovdiv.bg"
+            };
+
+            return View(viewModel);
+        }
+
+        // NOTE: The old address of the file, it has been sent to authors.
+        // The page it leads to is in the user's language.
+        [HttpGet("docs/" + SiteConstant.PublicationAgreementFileName)]
+        [ResponseCache(CacheProfileName = SiteCacheProfile.NoCache)]
+        public IActionResult PublicationAgreementFile()
+        {
+            return RedirectToAction(nameof(PublicationAgreement));
         }
 
         [ResponseCache(CacheProfileName = SiteCacheProfile.Monthly, VaryByQueryKeys = new []{ "id", "data" })]

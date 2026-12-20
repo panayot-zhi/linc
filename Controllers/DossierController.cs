@@ -12,6 +12,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.Extensions.Options;
+using System.Globalization;
 using System.Net.Mime;
 
 namespace linc.Controllers
@@ -263,13 +264,11 @@ namespace linc.Controllers
                 SignerNames = currentUser.Names,
                 Title = dossier.Title,
                 CurrentDate = DateTime.Now.ToString("dd.MM.yyyy"),
-                SiteLink = _config.ServerUrl,
-
-                Previewing = true,
-                Layout = "_Layout"
+                SiteLink = _config.ServerUrl
             };
 
-            return View(AgreementPdfViewName, viewModel);
+            // NOTE: The page is in the user's language, the signed PDF is in the language of the page
+            return View(viewModel);
         }
 
         [HttpPost("dossier/{id:int}/agreement")]
@@ -277,11 +276,20 @@ namespace linc.Controllers
         [SiteAuthorize]
         public async Task<IActionResult> SaveAgreement(int id,
             [Bind("agreement")] string agreement,
-            [Bind("aid")] int aid)
+            [Bind("aid")] int aid,
+            [Bind("language")] string language)
         {
+            // NOTE: The signed PDF must hold the text the author has read. The language comes from that page,
+            // because the language cookie could have been changed in another tab since it was opened.
+            if (SiteConstant.SupportedCultures.ContainsValue(language))
+            {
+                CultureInfo.CurrentCulture = new CultureInfo(language);
+                CultureInfo.CurrentUICulture = new CultureInfo(language);
+            }
+
             if (string.IsNullOrEmpty(agreement))
             {
-                AddAlertMessage("Please check that you agree with the terms of this agreement!", 
+                AddAlertMessage(LocalizationService["Agreement_NotAccepted_Warning"], 
                     type: AlertMessageType.Warning);
 
                 return RedirectToAction(nameof(Agreement), new { id, aid });
@@ -346,7 +354,7 @@ namespace linc.Controllers
 
             var htmlContent = await _viewRenderer.RenderViewToStringAsync(AgreementPdfViewName, viewModel);
 
-            var pdfFile = GeneratePdfFile(htmlContent);
+            var pdfFile = GeneratePdfFile(htmlContent, LocalizationService["ContactSection_PublicationAgreement_Title"].Value);
             var stampedPdfFile = StampPdf(pdfFile, viewModel.SignerNames);
 
             //return File(stampedPdfFile, MediaTypeNames.Application.Pdf, fileDownloadName: "test.pdf");
@@ -479,14 +487,14 @@ namespace linc.Controllers
             return result;
         }
 
-        private byte[] GeneratePdfFile(string htmlContent)
+        private byte[] GeneratePdfFile(string htmlContent, string title)
         {
             var globalSettings = new GlobalSettings
             {
                 PaperSize = PaperKind.A4,
                 ColorMode = ColorMode.Color,
                 Orientation = Orientation.Portrait,
-                DocumentTitle = "Publication Agreement"
+                DocumentTitle = title
             };
 
             var objectSettings = new ObjectSettings

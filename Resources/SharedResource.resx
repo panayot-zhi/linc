@@ -252,10 +252,19 @@
   <data name="Close_Label" xml:space="preserve">
     <value>Затвори</value>
   </data>
+  <data name="CodexSection_AI_Content" xml:space="preserve">
+    <value>&lt;strong&gt;Изкуствен интелект.&lt;/strong&gt; Списанието ЛИнК се ангажира да поддържа най-високите стандарти за почтеност, прозрачност и научна строгост. В отговор на бързото развитие на изкуствения интелект (ИИ) и големите езикови модели (LLM), списанието въвежда всеобхватна политика, която регулира и ограничава неетичното използване на ИИ инструменти при авторството, генерирането на данни и рецензирането, както следва:
+&lt;ul class="mx-2 my-2"&gt;
+    &lt;li&gt;в съответствие с насоките на COPE, ИИ инструментите не могат да бъдат посочвани като автори;&lt;/li&gt;
+    &lt;li&gt;авторите носят пълна отговорност и правна отчетност за точността, оригиналността, достоверността и интегритета на цялото съдържание в ръкописа си, включително всички части, генерирани или създадени с помощта на инструменти за ИИ;&lt;/li&gt;
+    &lt;li&gt;следните практики се считат за научна недобросъвестност, а именно: фалшифициране на данни чрез генеративен ИИ, автоматично генериране на текст, представяне на текст, литературни прегледи или заключения, генерирани от ИИ, като оригинална интелектуална работа на автора, както и използване на инструменти за ИИ за преформулиране или перифразиране на съществуваща литература с цел заобикаляне на софтуера за откриване на плагиатство без надлежно цитиране на източника.&lt;/li&gt;
+&lt;/ul&gt;
+Всички подадени статии преминават през строг преглед, включващ усъвършенствано откриване на съдържание, създадено с ИИ, и анализ за плагиатство. Ако бъде установена неразкрита или неетична помощ от ИИ, ЛИнК си запазва правото незабавно да отхвърли статията, да информира институциите, към които принадлежат авторите, и да забрани на замесените лица да подават статии в бъдеще.</value>
+  </data>
   <data name="CodexSection_Authors_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
  &lt;li&gt;
-  може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; Ръкописите се проверяват за плагиатство посредством платформата strikeplagiarism.
+  може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; ръкописите се проверяват за плагиатство чрез платформата &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt;;
  &lt;/li&gt;
  &lt;li&gt;
   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;
@@ -316,10 +325,10 @@
         води се от чисто научни критерии, цели и задачи при подбора на текстове; не допуска каквато и да форма на дискриминация по расови, етнически, религиозни, полови или възрастови белези;
     &lt;/li&gt;
     &lt;li&gt;
-        съблюдва политиката на списанието по отношение на авторските права, съобразена със Закона за авторското право и сродните му права на Република България и с добрите световни практики в съответната сфера (виж &lt;a href="/docs/publication_agreement.doc"&gt;Publication Agreement&lt;/a&gt;);
+        съблюдва политиката на списанието по отношение на авторските права, съобразена със Закона за авторското право и сродните му права на Република България и с добрите световни практики в съответната сфера (виж &lt;a href="/publication-agreement"&gt;Договор за публикуване&lt;/a&gt;);
     &lt;/li&gt;
     &lt;li&gt;
-        противодейства спрямо неприемливите практики (постъпилите за разглеждане текстове се проверяват за плагиатство; гарантира се коректността в отношенията между съавтори чрез изискване на разделителен протокол, посочващ дяловете участие на всеки от авторите при изготвянето на конкретната статия/студия; следи се за възникване на евентуален конфликт на интереси);
+        противодейства спрямо неприемливите практики (постъпилите за разглеждане текстове се проверяват за плагиатство чрез платформата &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt;; гарантира се коректността в отношенията между съавтори чрез изискване на разделителен протокол, посочващ дяловете участие на всеки от авторите при изготвянето на конкретната статия/студия; следи се за възникване на евентуален конфликт на интереси);
     &lt;/li&gt;
     &lt;li&gt;
         осигурява проверимост на работата по приемане, рецензиране и публикуване на текстове;
@@ -346,6 +355,12 @@
   </data>
   <data name="CodexSection_Editors_Title" xml:space="preserve">
     <value>РЕДАКТОРСКИЯТ ЕКИП:</value>
+  </data>
+  <data name="CodexSection_Fees" xml:space="preserve">
+    <value>&lt;strong&gt;Такси.&lt;/strong&gt; ЛИнК е списание с изцяло отворен достъп, без финансови бариери за авторите. Списанието не налага такси за обработка на статии, такси за подаване на статии или такси за публикуване. Всички етапи от процеса на публикуване, включително подаването, рецензирането, редактирането и онлайн хостинга, са напълно безплатни за авторите и техните институции.</value>
+  </data>
+  <data name="CodexSection_Journal_Title" xml:space="preserve">
+    <value>СПИСАНИЕТО:</value>
   </data>
   <data name="CodexSection_Reviewers_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
@@ -406,7 +421,7 @@
     <value>Етичен кодекс</value>
   </data>
   <data name="ContactSection_PublicationAgreement_Title" xml:space="preserve">
-    <value>Декларация за съгласие</value>
+    <value>Договор за публикуване</value>
   </data>
   <data name="ContactSection_Review_Email" xml:space="preserve">
     <value>Email за ръкописи</value>
@@ -415,7 +430,7 @@
     <value>Изпрати ръкопис</value>
   </data>
   <data name="ContactSection_SubmitDescription" xml:space="preserve">
-    <value>&lt;p&gt;Запознайте се с &lt;a href="{0}"&gt;Техническите изисквания за публикуване&lt;/a&gt;, преди да изпратите ръкописа си. В официална комуникация с Вас ще влезе редактор; като последна стъпка преди публикуване ще Ви изпратим &lt;a href="{1}"&gt;Декларация за съгласие&lt;/a&gt; статията/студията Ви да бъде издадена; за да я получите, се изисква да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.&lt;/p&gt;
+    <value>&lt;p&gt;Запознайте се с &lt;a href="{0}"&gt;Техническите изисквания за публикуване&lt;/a&gt;, преди да изпратите ръкописа си. В официална комуникация с Вас ще влезе редактор; като последна стъпка преди публикуване ще Ви изпратим &lt;a href="{1}"&gt;Договор за публикуване&lt;/a&gt; на статията/студията Ви; за да го получите, се изисква да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.&lt;/p&gt;
 &lt;p&gt;Приеманите от редакцията файлове са с разширение .doc, .docx.&lt;/p&gt;</value>
   </data>
   <data name="ContactSection_SubTitle" xml:space="preserve">
@@ -426,9 +441,6 @@
   </data>
   <data name="ContactSection_Title" xml:space="preserve">
     <value>Изпращане</value>
-  </data>
-  <data name="Copyright_Label" xml:space="preserve">
-    <value>Всички права запазени</value>
   </data>
   <data name="CurrentDisplayName_Label" xml:space="preserve">
     <value>Текущо</value>
@@ -461,7 +473,7 @@
     <value>Администратор</value>
   </data>
   <data name="Footer_EditorsAddress_RowOne" xml:space="preserve">
-    <value>Пловдивски университет „Паисий Хилендарски“</value>
+    <value>&lt;a href="https://uni-plovdiv.bg/" target="_blank"&gt;Пловдивски университет „Паисий Хилендарски“&lt;/a&gt;</value>
   </data>
   <data name="Footer_EditorsAddress_RowThree" xml:space="preserve">
     <value>e-mail:</value>
@@ -545,11 +557,14 @@
   <data name="HomeIndex_Title" xml:space="preserve">
     <value>Начало</value>
   </data>
+  <data name="HomeIndex_Keywords" xml:space="preserve">
+    <value>лингвистика, литература, образование, култура, рецензии за академични книги</value>
+  </data>
   <data name="HomePrivacy_Title" xml:space="preserve">
     <value>Политика за поверителност</value>
   </data>
   <data name="HomeSubmit_SubmitButton_Description" xml:space="preserve">
-    <value>Моля, изпратете ни прикачен ръкопис и декларация със съгласие за публикуването му.</value>
+    <value>Моля, изпратете ни прикачен ръкопис и договор за публикуването му.</value>
   </data>
   <data name="HomeSubmit_SubmitButton_Label" xml:space="preserve">
     <value>Изпрати ръкопис</value>
@@ -770,7 +785,7 @@
     <value>Режим редакция</value>
   </data>
   <data name="NavItem_Home" xml:space="preserve">
-    <value>Начало</value>
+    <value>Текущ брой</value>
   </data>
   <data name="NavItem_Library" xml:space="preserve">
     <value>Библиотека</value>
@@ -797,7 +812,7 @@
     <value>Моите ръкописи</value>
   </data>
   <data name="NavItem_Portfolio" xml:space="preserve">
-    <value>Броеве</value>
+    <value>Архив</value>
   </data>
   <data name="NavItem_Privacy" xml:space="preserve">
     <value>Поверителност</value>
@@ -833,7 +848,7 @@
     <value>Прегледайте досегашните &lt;span&gt;издания&lt;/span&gt; на списанието</value>
   </data>
   <data name="PortfolioSection_Title" xml:space="preserve">
-    <value>Броеве</value>
+    <value>Архив</value>
   </data>
   <data name="RegisterConfirmation_InfoMessage" xml:space="preserve">
     <value>Изпратихме Ви писмо за потвърждение. Моля, последвайте линка в писмото за да потвърдите акаунта си.</value>
@@ -1041,7 +1056,7 @@
     <value>версия</value>
   </data>
   <data name="Welcome_Message" xml:space="preserve">
-    <value>Добре дошли на &lt;span&gt;ЛИнК.uni-plovdiv.bg&lt;/span&gt;</value>
+    <value>Лингвистика, интерпретация, концепции</value>
   </data>
   <data name="ChangePasswordModel_ConfirmPassword" xml:space="preserve">
     <value>Потвърди нова парола</value>
@@ -1113,8 +1128,8 @@
     <value>Вашият потребителски акаунт съдържа лични данни, които сте ни предоставили. Тази страница Ви позволява да изтеглите или изтриете тези данни.</value>
   </data>
   <data name="ManagePersonalData_PageDescription" xml:space="preserve">
-    <value>&lt;p&gt;&lt;small&gt;Всички лични данни събирани в сайтът на Списание Страница могат да бъдат изтеглени и прегледани в &lt;a href="http://www.google.com/search?q=json" target="_blank"&gt;машинно четим формат (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Страница не събира лична информация, различна от тази, която ни предоставяте. Във всеки един момент информацията, която пазим за Вас може да бъде прегледана и (виж по-долу) изтрита.&lt;/small&gt;&lt;/p&gt;
+    <value>&lt;p&gt;&lt;small&gt;Всички лични данни, събирани в сайта на списание „Лингвистика, интерпретация, концепции“, могат да бъдат изтеглени и прегледани в &lt;a href="http://www.google.com/search?q=json" target="_blank"&gt;машинно четим формат (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Сайтът не събира лична информация, различна от тази, която ни предоставяте. Във всеки един момент информацията, която пазим за Вас може да бъде прегледана и (виж по-долу) изтрита.&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;Изтриването на информация, задължителна за Вашата автентикация в системата ще доведе до &lt;b&gt;изтриване на потребителят Ви от системата&lt;/b&gt;.&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;&lt;b&gt;Внимание! Ако изтриете потребителят си от системата, няма да можете да влизате в сайта и всяка асоциирана с Вас информация ще бъде изтрита!&lt;/b&gt;&lt;/small&gt;&lt;/p&gt;</value>
   </data>
@@ -1239,8 +1254,8 @@
     <value>Всички</value>
   </data>
   <data name="FeaturedSection_Submit_Description" xml:space="preserve">
-    <value>Изпратете ръкописа си на редакционния email адрес &lt;a class="nav-link" href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;.
-Преди това се запознайте с &lt;a target="_blank" class="nav-link" href="https://test.linc.uni-plovdiv.bg/docs/bg/technical_requirements.doc"&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class="nav-link scrollto" href="#codex"&gt;Етичния кодекс на списанието&lt;/a&gt;.</value>
+    <value>Изпратете ръкописа си на редакционния email адрес &lt;a href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;.
+Преди това се запознайте с &lt;a target="_blank" href="/docs/bg/technical_requirements.doc"&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class="scrollto" href="#codex"&gt;Етичния кодекс на списанието&lt;/a&gt;. В съответствие с насоките на COPE инструментите с изкуствен интелект не могат да бъдат посочвани като автори, а авторите носят пълна отговорност за всяко съдържание, създадено или подпомогнато с изкуствен интелект.</value>
   </data>
   <data name="NextPage_Label" xml:space="preserve">
     <value>Напред</value>
@@ -1381,7 +1396,7 @@
     <value>Преглед</value>
   </data>
   <data name="DocumentType_Agreement" xml:space="preserve">
-    <value>Декларация</value>
+    <value>Договор</value>
   </data>
   <data name="DocumentType_Anonymized" xml:space="preserve">
     <value>Анонимизиран</value>
@@ -1576,19 +1591,19 @@
     <value>Изданието се стреми да формира пространство на толерантния и стойностен интелектуален дебат върху проблемите, занимаващи съвременните изследователи хуманитаристи, да популяризира постиженията на български и чужди учени, да се съобразява с потребностите на читателска аудитория със специфични интереси и подготвеност.</value>
   </data>
   <data name="AboutSection_Footer_RowThree" xml:space="preserve">
-    <value>Лиценз: CC BY-NC-ND 4.0 / Attribution-NonCommercial-NoDerivatives 4.0 International</value>
+    <value>Лиценз: &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons Attribution-NonCommercial 4.0 International&lt;/a&gt;</value>
   </data>
   <data name="AboutSection_Footer_RowTwo" xml:space="preserve">
     <value>Списанието се финансира от Пловдивския университет и се издава от Пловдивско университетско издателство.</value>
   </data>
   <data name="AboutSection_Goals_Description" xml:space="preserve">
-    <value>„Лингвистика, интерпретация, концепции“ публикува статии по проблеми на теорията, историята и социологията на езика и литературата, културологични, медийни и компаративистки изследвания, проучвания относно диалозите между изкуствата, трудове върху стратегиите и практиките в хуманитарното образование, рецензии за академични книги.</value>
+    <value>„Лингвистика, интерпретация, концепции“ публикува научни статии в областта на &lt;strong&gt;лингвистиката&lt;/strong&gt; (теория, история и социология на езика), &lt;strong&gt;литературата&lt;/strong&gt; (теория и история на литературата, компаративистика, диалози между изкуствата), &lt;strong&gt;образованието&lt;/strong&gt; (стратегии и практики в обучението по език, литература и хуманитарни дисциплини) и &lt;strong&gt;културата&lt;/strong&gt; (културологични и медийни изследвания), както и &lt;strong&gt;рецензии за академични книги&lt;/strong&gt; в тези области.</value>
   </data>
   <data name="AboutSection_Mission_Description" xml:space="preserve">
     <value>Списанието предоставя трибуна на изследователи с различни методологически нагласи, от различни поколения и идентифициращи се с различни културни традиции и контексти.</value>
   </data>
   <data name="AboutSection_Publish_Description" xml:space="preserve">
-    <value>ЛИнК е научно списание със свободен достъп, което означава, че цялото му съдържание е напълно достъпно безплатно за неговите потребители. Те имат право да четат, свалят, копират, разпространяват, принтират или създават линкове към пълните текстове на статиите, както и да ги използват с други законни цели без изрично позволение на авторите или издателя.</value>
+    <value>ЛИнК е научно списание с отворен достъп, което означава, че цялото му съдържание е напълно достъпно безплатно за всички. Потребителите имат право да четат, свалят, копират, разпространяват, принтират или създават линкове към пълните текстове на статиите, както и да ги използват с други законни некомерсиални цели без изрично позволение на авторите или издателя.</value>
   </data>
   <data name="AboutSection_Review_Description" xml:space="preserve">
     <value>Текстовете, постъпили в редакцията на списанието, подлежат на двойно анонимно рецензиране от двама независими рецензенти – експерти в съответната научна област.</value>
@@ -1603,13 +1618,13 @@
     <value>Моля, въведете фамилия на рецензент.</value>
   </data>
   <data name="FeaturedSection_International_Description" xml:space="preserve">
-    <value>Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката.</value>
+    <value>Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката. Списанието е и ще остане в &lt;a href="https://www.openaccess.nl/en" target="_blank"&gt;отворен достъп&lt;/a&gt;: цялото му съдържание е свободно достъпно за всички веднага след публикуването.</value>
   </data>
   <data name="FeaturedSection_Review_Description" xml:space="preserve">
-    <value>След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област.</value>
+    <value>Всеки ръкопис първо се проверява за плагиатство чрез платформата &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt;. След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област.</value>
   </data>
   <data name="FeaturedSection_Team_Description" xml:space="preserve">
-    <value>В редакторския екип на изданието участват хабилитирани преподаватели от Филологическия факултет на Пловдивския университет „Паисий Хилендарски“. Членове на Редакционния борд са изявени изследователи от различни страни и научни организации.</value>
+    <value>В редакторския екип на изданието участват хабилитирани преподаватели от &lt;a href="https://uni-plovdiv.bg/pages/index/41" target="_blank"&gt;Филологическия факултет на Пловдивския университет „Паисий Хилендарски“&lt;/a&gt;. Членове на Редакционния борд са изявени изследователи от различни страни и научни организации.</value>
   </data>
   <data name="JournalDossier_ClearedAssignment" xml:space="preserve">
     <value>Редактор {0} е премахнат от досието.</value>
@@ -1621,13 +1636,13 @@
     <value>Процедура по приемане, рецензиране и публикуване на текст.</value>
   </data>
   <data name="ContactSection_PublicationAgreement_Description" xml:space="preserve">
-    <value>Преди публикуване ще Ви изпратим декларация за съгласие статията да бъде издадена.</value>
+    <value>Преди издаването на статията ще Ви изпратим договор за публикуване.</value>
   </data>
   <data name="ContactSection_Submit_Guidelines" xml:space="preserve">
     <value>Предложеният за публикуване текст се изпраща като прикачен файл към email до Редакцията на списанието.
 С Вас на този email ще влезе в комуникация редактор на списанието.
-Преди публикуване ще Ви изпратим декларация за съгласие статията/студията да бъде издадена.
-За да приемете декларацията, трябда да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.
+Преди издаването на статията/студията ще Ви изпратим договор за публикуване.
+За да приемете договора, трябва да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.
 &lt;br/&gt;
 &lt;br/&gt;
 Файлът с ръкописа трябва да е с разширение .doc или .docx.</value>
@@ -1651,22 +1666,22 @@
     <value>&lt;a href="{0}"&gt;брой {1}&lt;/a&gt; стр. &lt;a target="_blank" href="{2}"&gt;{3}&lt;/a&gt;</value>
   </data>
   <data name="PublicationAgreement_SuccessMessage" xml:space="preserve">
-    <value>Споразумението за публикуване беше успешно прикачено към Вашия ръкопис! Благодарим Ви за съдействието.</value>
+    <value>Договорът за публикуване беше успешно прикачен към Вашия ръкопис! Благодарим Ви за съдействието.</value>
   </data>
   <data name="Agreement_DifferentUser_Warning" xml:space="preserve">
-    <value>Споразумението за публикуване е поискано от потребител с имена и email, различни от записаните в досието.</value>
+    <value>Договорът за публикуване е поискан от потребител с имена и email, различни от записаните в досието.</value>
   </data>
   <data name="Agreement_EmailConfirmationRequired_Warning" xml:space="preserve">
-    <value>Преди да подпишете споразумението, трябва да потвърдите своя имейл адрес. &lt;a href=&quot;/identity/account/resend-email-confirmation&quot;&gt;Изпратете ново писмо за потвърждение&lt;/a&gt;.</value>
+    <value>Преди да подпишете договора, трябва да потвърдите своя имейл адрес. &lt;a href=&quot;/identity/account/resend-email-confirmation&quot;&gt;Изпратете ново писмо за потвърждение&lt;/a&gt;.</value>
   </data>
   <data name="Agreement_AlreadySigned_Warning" xml:space="preserve">
-    <value>Споразумението за публикуване вече е подписано и не може да бъде заменено.</value>
+    <value>Договорът за публикуване вече е подписан и не може да бъде заменен.</value>
   </data>
   <data name="Email_AgreementReceived_Subject" xml:space="preserve">
-    <value>Получена декларация за публикуване</value>
+    <value>Получен договор за публикуване</value>
   </data>
   <data name="Email_Agreement_Subject" xml:space="preserve">
-    <value>Декларация за публикуване</value>
+    <value>Договор за публикуване</value>
   </data>
   <data name="Issue_DetailsPage_IssueOnlineISSN" xml:space="preserve">
     <value>Online</value>
@@ -1693,7 +1708,7 @@
     <value>Редакция на източник</value>
   </data>
   <data name="Dossier_ListHeader_HasAgreement" xml:space="preserve">
-    <value>Декларация</value>
+    <value>Договор</value>
   </data>
   <data name="Source_StartingIndexPage" xml:space="preserve">
     <value>Начална страница (по съдържание)</value>
@@ -1705,10 +1720,10 @@
     <value>Посл. промяна</value>
   </data>
   <data name="DossierEdit_Agreement" xml:space="preserve">
-    <value>Прикачете декларация за публикуване</value>
+    <value>Прикачете договор за публикуване</value>
   </data>
   <data name="DossierEdit_ConfirmDeleteAgreement" xml:space="preserve">
-    <value>Сигурни ли сте, че искате да изтриете декларацията свързана към този автор?</value>
+    <value>Сигурни ли сте, че искате да изтриете договора, свързан с този автор?</value>
   </data>
   <data name="DossierEdit_ConfirmDeleteAgreement_Title" xml:space="preserve">
     <value>Потвърждение</value>
@@ -1843,7 +1858,7 @@
     <value>Търси автори</value>
   </data>
   <data name="AuthorRemove_PublicationAgreement" xml:space="preserve">
-    <value>За да премахнете автора, първо трябва да изтриете прикачената декларация за публикуване.</value>
+    <value>За да премахнете автора, първо трябва да изтриете прикачения договор за публикуване.</value>
   </data>
   <data name="JournalDossier_DocumentUploadedFor" xml:space="preserve">
     <value>Прикачен документ от тип '{0}' за {1}.</value>
@@ -1862,5 +1877,93 @@
   </data>
   <data name="NavItem_SourceAdmin" xml:space="preserve">
     <value>Списък съдържания</value>
+  </data>
+  <data name="Welcome_Description" xml:space="preserve">
+    <value>Научно списание в отворен достъп с двойно анонимно рецензиране в областта на лингвистиката, литературата, образованието и културата. Излиза два пъти годишно – през януари и юни, на български и английски език.</value>
+  </data>
+  <data name="FaqSection_Faq1_Question" xml:space="preserve">
+    <value>Колко броя на списанието се издават годишно?</value>
+  </data>
+  <data name="FaqSection_Faq1_Answer" xml:space="preserve">
+    <value>Два броя (януарски и юнски), единият от които е тематичен.</value>
+  </data>
+  <data name="FaqSection_Faq2_Question" xml:space="preserve">
+    <value>Мога ли да използвам свободно текстовете от списанието?</value>
+  </data>
+  <data name="FaqSection_Faq2_Answer" xml:space="preserve">
+    <value>Достъпът до онлайн формата на изданието е свободен, безплатен и до целия текстови обем.</value>
+  </data>
+  <data name="FaqSection_Faq3_Question" xml:space="preserve">
+    <value>Нужна ли е регистрация, за да изпратя ръкопис?</value>
+  </data>
+  <data name="FaqSection_Faq3_Answer" xml:space="preserve">
+    <value>Не. Ръкописът се изпраща по email до Редакцията на списанието. Регистрация е нужна само за да приемете договора за публикуване.</value>
+  </data>
+  <data name="Reviews_Message" xml:space="preserve">
+    <value>* процент на постъпилите ръкописи в редакцията спрямо одобрените/публикувани ръкописи в списанието</value>
+  </data>
+  <data name="Issue_CreatePage_Notes" xml:space="preserve">
+    <value>Датата на издаване в системата показва само месец. Броевете излизат януари и юни.
+&lt;br/&gt;
+&lt;br/&gt;
+За допълнителна информация обикновено се копира втората страница от pdf-а без ISSN.
+&lt;br/&gt;
+&lt;br/&gt;
+Страниците на pdf-а могат да се конвертират до изображения с някой безплатен online инструмент като например:
+&lt;br/&gt;
+https://pdftoimage.com/
+&lt;br/&gt;
+https://www.ilovepdf.com/</value>
+  </data>
+  <data name="OpenAccess_Title" xml:space="preserve">
+    <value>Отворен достъп</value>
+  </data>
+  <data name="OpenAccess_Lead" xml:space="preserve">
+    <value>&lt;strong&gt;Отворен достъп.&lt;/strong&gt; Списанието ЛИнК е и винаги ще бъде с &lt;span&gt;отворен достъп&lt;/span&gt;.</value>
+  </data>
+  <data name="OpenAccess_Description" xml:space="preserve">
+    <value>ЛИнК предоставя непосредствен отворен достъп с идеята, че отвореният достъп до научни изследвания допринася за по-широк глобален обмен на знания и чрез премахване на финансови бариери, насърчава взаимодействието за постигане на висококачествени научни изследвания. Чрез премахването на платените достъпи по абонамент научните изследвания стават достъпни за учени, институции и университети по целия свят, като по този начин се ускоряват иновациите, задълбоченото мислене и творчеството, тъй като изследователите могат незабавно да надграждат върху работата си един на друг, без забавяния или административни пречки. Ние свързваме изследователите, вдъхновяваме любознателните умове, свързваме любителите на езика и литературата.</value>
+  </data>
+  <data name="OpenAccess_License" xml:space="preserve">
+    <value>&lt;strong&gt;Лиценз.&lt;/strong&gt; Списанието ЛИнК се публикува съгласно лиценз „&lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt;“. Това осигурява незабавен безплатен достъп до нашето съдържание и позволява на всеки потребител да чете, изтегля, копира, разпространява, отпечатва, търси или създава връзки към пълните текстове на статиите, да ги индексира, да ги предава като данни на софтуер, както и да ремиксира, адаптира, преобразува и използва материала като основа във всякакви медии или формати единствено за некомерсиални цели и само при условие, че се посочи авторството.</value>
+  </data>
+  <data name="OpenAccess_Copyright" xml:space="preserve">
+    <value>&lt;strong&gt;Авторски права.&lt;/strong&gt; Авторите запазват авторските права върху статиите си без ограничения. С подписването на &lt;a href="{0}"&gt;Договора за публикуване&lt;/a&gt; те предоставят статията на обществото под лиценз CC BY-NC 4.0.</value>
+  </data>
+  <data name="PublicationAgreement_Intro" xml:space="preserve">
+    <value>Текстът е публикуван за запознаване. Авторът за кореспонденция подписва договора в системата, след като статията бъде приета за публикуване.</value>
+  </data>
+  <data name="Agreement_NotAccepted_Warning" xml:space="preserve">
+    <value>Моля, отбележете, че сте съгласни с условията на договора!</value>
+  </data>
+  <data name="Agreement_Pdf_CorrespondingAuthor" xml:space="preserve">
+    <value>Автор за кореспонденция</value>
+  </data>
+  <data name="Agreement_Pdf_Date" xml:space="preserve">
+    <value>Дата</value>
+  </data>
+  <data name="Agreement_Pdf_Signed" xml:space="preserve">
+    <value>Подпис</value>
+  </data>
+  <data name="Agreement_Sign_Button" xml:space="preserve">
+    <value>Подпиши</value>
+  </data>
+  <data name="Agreement_Sign_Checkbox" xml:space="preserve">
+    <value>ПРОЧЕТОХ И СЕ СЪГЛАСЯВАМ НАПЪЛНО С УСЛОВИЯТА НА НАСТОЯЩИЯ ДОГОВОР</value>
+  </data>
+  <data name="PublicationAgreement_AuthorPlaceholder" xml:space="preserve">
+    <value>[имена на автора за кореспонденция]</value>
+  </data>
+  <data name="PublicationAgreement_TitlePlaceholder" xml:space="preserve">
+    <value>[заглавие на ръкописа]</value>
+  </data>
+  <data name="Hero_CurrentIssue_Title" xml:space="preserve">
+    <value>Текущ брой</value>
+  </data>
+  <data name="Hero_Eyebrow" xml:space="preserve">
+    <value>Научно списание на Филологическия факултет на Пловдивския университет „Паисий Хилендарски“</value>
+  </data>
+  <data name="Hero_CallForPapers" xml:space="preserve">
+    <value>&lt;strong&gt;Покана за публикуване&lt;/strong&gt; в брой 1, година 4 на тема „(БЕЗ)ГРАНИЦА/И“. Срок за изпращане на ръкописи: 30.10.2026 г.</value>
   </data>
 </root>

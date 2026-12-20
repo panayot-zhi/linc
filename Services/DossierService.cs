@@ -1,4 +1,5 @@
-﻿using linc.Contracts;
+﻿using System.Globalization;
+using linc.Contracts;
 using linc.Data;
 using linc.Models.ConfigModels;
 using linc.Models.Enumerations;
@@ -211,34 +212,59 @@ namespace linc.Services
                         continue;
                     }
 
-                    // send publication agreement link
-                    var emailDescriptor = new SiteEmailDescriptor<Agreement>()
-                    {
-                        Emails = new List<string>() { author.Email },
-                        Subject = _localizationService["Email_Agreement_Subject"].Value,
-                        ViewModel = new Agreement()
-                        {
-                            Names = author.Names,
-                            DossierStatus = EnumHelper<ApplicationDossierStatus>.GetDisplayName(status),
-                            AgreementLink = new LinkViewModel()
-                            {
-                                Text = _localizationService["Details_Label"].Value,
-                                Url = _linkGenerator.GetUriByAction(
-                                    _httpContextAccessor.HttpContext!,
-                                    "Agreement",
-                                    "Dossier",
-                                    new
-                                    {
-                                        id = dossier.Id,
-                                        aid = author.Id
-                                    })
-                            }
-                        }
-                    };
-
-                    await _emailSender.SendEmailAsync(emailDescriptor);
+                    await SendAgreementInvitationAsync(dossier, author, status);
                 }
             }
+        }
+
+        /// <summary>
+        /// Sends the author the link to their publication agreement, in the author's language.
+        /// </summary>
+        private async Task SendAgreementInvitationAsync(ApplicationDossier dossier, ApplicationAuthor author, ApplicationDossierStatus status)
+        {
+            // NOTE: The request is in the language of the editor. All texts below and the email template
+            // follow the current culture; the change ends with this async method, the caller keeps its own.
+            var culture = new CultureInfo(await GetAuthorLanguageAsync(dossier, author));
+            CultureInfo.CurrentCulture = culture;
+            CultureInfo.CurrentUICulture = culture;
+
+            var emailDescriptor = new SiteEmailDescriptor<Agreement>()
+            {
+                Emails = new List<string>() { author.Email },
+                Subject = _localizationService["Email_Agreement_Subject"].Value,
+                ViewModel = new Agreement()
+                {
+                    Names = author.Names,
+                    DossierStatus = EnumHelper<ApplicationDossierStatus>.GetDisplayName(status),
+                    AgreementLink = new LinkViewModel()
+                    {
+                        Text = _localizationService["Details_Label"].Value,
+                        Url = _linkGenerator.GetUriByAction(
+                            _httpContextAccessor.HttpContext!,
+                            "Agreement",
+                            "Dossier",
+                            new
+                            {
+                                id = dossier.Id,
+                                aid = author.Id
+                            })
+                    }
+                }
+            };
+
+            await _emailSender.SendEmailAsync(emailDescriptor);
+        }
+
+        /// <summary>
+        /// The preferred language of the author's account, or the language of the dossier when there is no account.
+        /// </summary>
+        private async Task<string> GetAuthorLanguageAsync(ApplicationDossier dossier, ApplicationAuthor author)
+        {
+            // the email comes first: the linked account is found by names and may belong to a namesake
+            var user = await _applicationUserStore.FindUserByEmailAsync(author.Email)
+                       ?? await _context.Users.FirstOrDefaultAsync(x => x.Id == author.UserId);
+
+            return SiteConstant.SupportedCultures[user?.PreferredLanguageId ?? dossier.LanguageId];
         }
 
         public async Task UpdateDossierAsync(DossierEditViewModel input)

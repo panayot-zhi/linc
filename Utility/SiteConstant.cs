@@ -17,6 +17,17 @@ public static class SiteConstant
 
     public const string OnlineISSN = "3033-0599";
 
+    public const string LicenseName = "CC BY-NC 4.0";
+
+    public const string LicenseUrl = "https://creativecommons.org/licenses/by-nc/4.0/";
+
+    // NOTE: the issues up to this number are printed with the previous license and keep it
+    public const int PreviousLicenseLastIssueNumber = 6;
+
+    public const string PreviousLicenseName = "CC BY-NC-ND 4.0";
+
+    public const string PreviousLicenseUrl = "https://creativecommons.org/licenses/by-nc-nd/4.0/";
+
     public const string SiteName = "linc";
 
     public const string LandingPageArea = "LandingPage";

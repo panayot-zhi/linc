@@ -67,7 +67,7 @@
     ======================================================== -->
     
     <!-- Site Overrides CSS File -->
-    <link href="~/css/site.css" rel="stylesheet">
+    <link href="~/css/site.css" rel="stylesheet" asp-append-version="true">
 
     <partial name="_JsLocalizer"/>
     
@@ -341,6 +341,9 @@
                             @HtmlLocalizer["Footer_PublishersAddress_RowOne"],<br>
                             @HtmlLocalizer["Footer_PublishersAddress_RowTwo"],<br>
                         </p>
+                        <div class="mt-3">
+                            <partial name="_AccessBadges" />
+                        </div>
                     </div>
 
                     <div class="col-lg-2 col-md-6 footer-links">
@@ -362,7 +365,15 @@
                             </li>
                             <li>
                                 <i class="bx bx-chevron-right"></i> 
+                                <a class="scrollto" asp-controller="Home" asp-action="Index" asp-fragment="codex-linc">@HtmlLocalizer["OpenAccess_Title"]</a>
+                            </li>
+                            <li>
+                                <i class="bx bx-chevron-right"></i> 
                                 <a class="scrollto" asp-controller="Home" asp-action="Procedure">@HtmlLocalizer["Footer_GuidelinesPolicies_SubmitGuidance"]</a>
+                            </li>
+                            <li>
+                                <i class="bx bx-chevron-right"></i> 
+                                <a asp-controller="Home" asp-action="PublicationAgreement">@HtmlLocalizer["ContactSection_PublicationAgreement_Title"]</a>
                             </li>
                             <li>
                                 <i class="bx bx-chevron-right"></i> 
@@ -505,7 +516,7 @@
     <script src="~/lib/waypoints/noframework.waypoints.js"></script>
 
     <!-- Template Main JS File -->
-    <script src="~/js/bizland.js"></script>
+    <script src="~/js/bizland.js" asp-append-version="true"></script>
 
     <!-- Template Overrides JS File -->
     <script src="~/js/site.js"></script>

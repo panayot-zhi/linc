@@ -1,17 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
+  <!--
+    Microsoft ResX Schema
+
     Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
     associated with the data types.
-    
+
     Example:
-    
+
     ... ado.net/XML headers & schema ...
     <resheader name="resmimetype">text/microsoft-resx</resheader>
     <resheader name="version">2.0</resheader>
@@ -26,36 +26,36 @@
         <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
         <comment>This is a comment</comment>
     </data>
-                
-    There are any number of "resheader" rows that contain simple 
+
+    There are any number of "resheader" rows that contain simple
     name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
     mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
     extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
     read any of the formats listed below.
-    
+
     mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
             : and then encoded with base64 encoding.
-    
+
     mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
             : and then encoded with base64 encoding.
 
     mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
+    value   : The object must be serialized into a byte array
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
@@ -252,10 +252,19 @@
   <data name="Close_Label" xml:space="preserve">
     <value>Close</value>
   </data>
+  <data name="CodexSection_AI_Content" xml:space="preserve">
+    <value>&lt;strong&gt;Artificial Intelligence.&lt;/strong&gt; LInC journal is committed to maintaining the highest standards of integrity, transparency, and scientific rigor. In response to the rapid advancement of Artificial Intelligence (AI) and Large Language Models (LLMs), the journal implements a comprehensive policy regulating and restricting non-ethical uses of AI tools in authorship, data generation, and peer review, as follows:
+&lt;ul class="mx-2 my-2"&gt;
+    &lt;li&gt;in alignment with COPE guidelines, AI tools cannot be credited as authors;&lt;/li&gt;
+    &lt;li&gt;human authors are fully responsible and legally accountable for the accuracy, originality, credibility, and integrity of all content in their manuscript, including any parts generated or assisted by AI tools;&lt;/li&gt;
+    &lt;li&gt;the following practices are considered scientific misconduct, i.e. generative data falsification, automated text generation, presenting AI-generated text, literature reviews, or conclusions as the author’s original intellectual work, utilizing AI tools to rephrase or paraphrase existing literature to bypass plagiarism detection software without proper citation of the source.&lt;/li&gt;
+&lt;/ul&gt;
+All submissions undergo rigorous screening, including advanced AI-detection and plagiarism analysis. If un-disclosed or unethical AI assistance is identified, LInC reserves the right to reject the paper immediately, inform the authors’ home institutions, and ban the individuals involved from future submissions.</value>
+  </data>
   <data name="CodexSection_Authors_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
  &lt;li&gt;
-  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the strikeplagiarism panel.
+  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform;
  &lt;/li&gt;
  &lt;li&gt;
   must have formatted their text in accordance with the LinC Guidelines for Authors;
@@ -293,7 +302,7 @@
     <value>THE AUTHOR(S):</value>
   </data>
   <data name="CodexSection_Description" xml:space="preserve">
-    <value>The publisher and the editorial team of Linguistics, Interpretation, Concepts are guided by the norms and internationally established academic publishing standards, as reflected in the documents of the &lt;a href="http://publicationethics.org/" target="_blank"&gt;Committee on Publication Ethics&lt;/a&gt;</value>
+    <value>The publisher and the editorial team of Linguistics, Interpretations, Concepts are guided by the norms and internationally established academic publishing standards, as reflected in the documents of the &lt;a href="http://publicationethics.org/" target="_blank"&gt;Committee on Publication Ethics&lt;/a&gt;</value>
   </data>
   <data name="CodexSection_Editors_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
@@ -316,10 +325,10 @@
 		is guided strictly by scholarly criteria, aims and objectives in the selection of texts and does not allow any form of discrimination on the grounds of race, ethnicity, religion, gender or age;
 	&lt;/li&gt;
 	&lt;li&gt;
-		abides by the journal’s copyright policy which complies with the Copyright and Neighbouring Rights Act of the Republic of Bulgaria and with the best global practices in the relevant field (see &lt;a href="/docs/publication_agreement.doc"&gt;Publication Agreement&lt;/a&gt;);
+		abides by the journal’s copyright policy which complies with the Copyright and Neighbouring Rights Act of the Republic of Bulgaria and with the best global practices in the relevant field (see &lt;a href="/publication-agreement"&gt;Publication Agreement&lt;/a&gt;);
 	&lt;/li&gt;
 	&lt;li&gt;
-		counteracts any malpractice (submissions are vetted for plagiarism; fair co-author relationships are guaranteed by requiring a co-author contribution report indicating each author’s contribution to the specific article/study; potential conflicts of interest are monitored);
+		counteracts any malpractice (submissions are vetted for plagiarism through the &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform; fair co-author relationships are guaranteed by requiring a co-author contribution report indicating each author’s contribution to the specific article/study; potential conflicts of interest are monitored);
 	&lt;/li&gt;
 	&lt;li&gt;
 		ensures the verifiability of the work done in the process of accepting, reviewing and publishing texts;
@@ -346,6 +355,12 @@
   </data>
   <data name="CodexSection_Editors_Title" xml:space="preserve">
     <value>THE EDITORIAL TEAM:</value>
+  </data>
+  <data name="CodexSection_Fees" xml:space="preserve">
+    <value>&lt;strong&gt;Fees.&lt;/strong&gt; LInC is a fully Open Access journal with no financial barriers for authors. The journal does not charge any article processing charges, submission fees, or publication fees. All steps of the publication process, including submission, peer review, editing, and online hosting, are completely free of charge for authors and their institutions.</value>
+  </data>
+  <data name="CodexSection_Journal_Title" xml:space="preserve">
+    <value>THE JOURNAL:</value>
   </data>
   <data name="CodexSection_Reviewers_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
@@ -397,7 +412,7 @@
     <value>You have successfully confirmed your email address.</value>
   </data>
   <data name="ContactSection_Address_Location" xml:space="preserve">
-    <value>Plovdiv 4000, Plovdiv University Publishing House, King Asen St 24</value>
+    <value>Plovdiv 4000, Plovdiv University Press, 24 Tsar Asen St</value>
   </data>
   <data name="ContactSection_Address_Title" xml:space="preserve">
     <value>Publisher's address</value>
@@ -415,7 +430,7 @@
     <value>Submit</value>
   </data>
   <data name="ContactSection_SubmitDescription" xml:space="preserve">
-    <value>&lt;p&gt;Please read the &lt;a href="{0}"&gt;Technical Publication Requirements&lt;/a&gt; before submitting your manuscript. An editor will be in formal communication with you, and as a final step before publishing, we will send you a &lt;a href="{1}"&gt;Declaration of Consent&lt;/a&gt; for your manuscript to be published, which requires you to be a &lt;strong&gt;registered user&lt;/strong&gt; in the system.&lt;/p&gt;
+    <value>&lt;p&gt;Please read the &lt;a href="{0}"&gt;Technical Publication Requirements&lt;/a&gt; before submitting your manuscript. An editor will be in formal communication with you, and as a final step before publishing, we will send you a &lt;a href="{1}"&gt;Publication Agreement&lt;/a&gt; for your manuscript to be published, which requires you to be a &lt;strong&gt;registered user&lt;/strong&gt; in the system.&lt;/p&gt;
 &lt;p&gt;Accepted file formats include .doc, .docx.&lt;/p&gt;</value>
   </data>
   <data name="ContactSection_SubTitle" xml:space="preserve">
@@ -426,9 +441,6 @@
   </data>
   <data name="ContactSection_Title" xml:space="preserve">
     <value>Submit</value>
-  </data>
-  <data name="Copyright_Label" xml:space="preserve">
-    <value>All rights reserved</value>
   </data>
   <data name="CurrentDisplayName_Label" xml:space="preserve">
     <value>Current</value>
@@ -455,19 +467,19 @@
     <value>Submit a publication</value>
   </data>
   <data name="FeaturedSection_Team_Title" xml:space="preserve">
-    <value>Еditorial board</value>
+    <value>Editorial board</value>
   </data>
   <data name="Footer_Admin_Label" xml:space="preserve">
     <value>Administrator</value>
   </data>
   <data name="Footer_EditorsAddress_RowOne" xml:space="preserve">
-    <value>Paisii Hilendarski University of Plovdiv</value>
+    <value>&lt;a href="https://uni-plovdiv.bg/en/" target="_blank"&gt;Paisii Hilendarski University of Plovdiv&lt;/a&gt;</value>
   </data>
   <data name="Footer_EditorsAddress_RowThree" xml:space="preserve">
     <value>e-mail:</value>
   </data>
   <data name="Footer_EditorsAddress_RowTwo" xml:space="preserve">
-    <value>Plovdiv 4000, Tsar Asen 24, floor 3, office 325</value>
+    <value>Plovdiv 4000, 24 Tsar Asen St, floor 3, office 325</value>
   </data>
   <data name="Footer_EditorsAddress_Title" xml:space="preserve">
     <value>&lt;span&gt;Editorial&lt;/span&gt; address</value>
@@ -482,7 +494,7 @@
     <value>Plovdiv University Press</value>
   </data>
   <data name="Footer_PublishersAddress_RowTwo" xml:space="preserve">
-    <value>Plovdiv 4000, Tsar Asen 24</value>
+    <value>Plovdiv 4000, 24 Tsar Asen St</value>
   </data>
   <data name="Footer_PublishersAddress_Title" xml:space="preserve">
     <value>Address of the &lt;span&gt;publisher&lt;/span&gt;</value>
@@ -545,11 +557,14 @@
   <data name="HomeIndex_Title" xml:space="preserve">
     <value>Home</value>
   </data>
+  <data name="HomeIndex_Keywords" xml:space="preserve">
+    <value>Linguistics, Literature, Education, Culture, Academic book reviews</value>
+  </data>
   <data name="HomePrivacy_Title" xml:space="preserve">
     <value>Privacy policy</value>
   </data>
   <data name="HomeSubmit_SubmitButton_Description" xml:space="preserve">
-    <value>Please, send us your publication and a signed declaration of agreement to publish.</value>
+    <value>Please, send us your publication and a signed Publication Agreement.</value>
   </data>
   <data name="HomeSubmit_SubmitButton_Label" xml:space="preserve">
     <value>Send publication</value>
@@ -770,7 +785,7 @@
     <value>Start editing</value>
   </data>
   <data name="NavItem_Home" xml:space="preserve">
-    <value>Home</value>
+    <value>Current issue</value>
   </data>
   <data name="NavItem_Library" xml:space="preserve">
     <value>Library</value>
@@ -797,7 +812,7 @@
     <value>My submissions</value>
   </data>
   <data name="NavItem_Portfolio" xml:space="preserve">
-    <value>Issues</value>
+    <value>Archive</value>
   </data>
   <data name="NavItem_Privacy" xml:space="preserve">
     <value>Privacy</value>
@@ -833,7 +848,7 @@
     <value>Browse previous &lt;span&gt;issues&lt;/span&gt;</value>
   </data>
   <data name="PortfolioSection_Title" xml:space="preserve">
-    <value>Issues</value>
+    <value>Archive</value>
   </data>
   <data name="RegisterConfirmation_InfoMessage" xml:space="preserve">
     <value>We've sent you a confirmation email. Please, follow the link inside it to confirm your account.</value>
@@ -1041,7 +1056,7 @@
     <value>version</value>
   </data>
   <data name="Welcome_Message" xml:space="preserve">
-    <value>Welcome to &lt;span&gt;LInC.uni-plovdiv.bg&lt;/span&gt;</value>
+    <value>Linguistics, Interpretations, Concepts</value>
   </data>
   <data name="ChangePasswordModel_ConfirmPassword" xml:space="preserve">
     <value>Confirm new password</value>
@@ -1113,7 +1128,7 @@
     <value>Your account contains personal data that you have given us. This page allows you to download or delete that data.</value>
   </data>
   <data name="ManagePersonalData_PageDescription" xml:space="preserve">
-    <value>&lt;p&gt;&lt;small&gt;All personal data collected on the Page Magazine site can be downloaded and viewed in &lt;a href="http://www.google.com/search?q=json" target="_blank"&gt;machine readable format (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;
+    <value>&lt;p&gt;&lt;small&gt;All personal data collected on the website of the journal Linguistics, Interpretations, Concepts can be downloaded and viewed in &lt;a href="http://www.google.com/search?q=json" target="_blank"&gt;machine readable format (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;Site does not collect personal information other than what you provide to us. At any time, the information we hold about you can be reviewed and (see below) deleted.&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;Deletion of information required for your authentication in the system will result in &lt;b&gt;deletion of your user from the system&lt;/b&gt;.&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;&lt;b&gt;Caution! If you delete your user from the system, you will not be able to enter the site and any information associated with you will be deleted!&lt;/b&gt;&lt;/small&gt;&lt;/p&gt;</value>
@@ -1239,7 +1254,7 @@
     <value>All</value>
   </data>
   <data name="FeaturedSection_Submit_Description" xml:space="preserve">
-    <value>Send your manuscript to the editorial staff at &lt;a class="nav-link" href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" class="nav-link" href="https://test.linc.uni-plovdiv.bg/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="nav-link scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;.</value>
+    <value>Send your manuscript to the editorial staff at &lt;a href="mailto:review-linc@uni-plovdiv.bg"&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. First, read &lt;a target="_blank" href="/docs/en/technical_requirements.doc"&gt;the technical requirements&lt;/a&gt; for submitting manuscripts and &lt;a class="scrollto" href="#codex"&gt;the Code of Ethics&lt;/a&gt;. AI tools cannot be credited as authors, and authors remain fully accountable for any content generated or assisted by AI.</value>
   </data>
   <data name="NextPage_Label" xml:space="preserve">
     <value>Next</value>
@@ -1287,7 +1302,7 @@
     <value>Last page (PDF)</value>
   </data>
   <data name="Team_EditorialAssistants_SubTitle" xml:space="preserve">
-    <value>Editorial Assistant</value>
+    <value>Technical Assistant</value>
   </data>
   <data name="Team_LanguageAndCulture_SubTitle" xml:space="preserve">
     <value>&lt;span&gt;Language&lt;/span&gt; and Culture</value>
@@ -1296,7 +1311,7 @@
     <value>&lt;span&gt;Literature&lt;/span&gt; and Culture</value>
   </data>
   <data name="Team_V.Georgieva_Member" xml:space="preserve">
-    <value>Аssistant Professor Vanya Georgieva, PhD</value>
+    <value>Assistant Professor Vanya Georgieva, PhD</value>
   </data>
   <data name="BaseEmailModel_FooterProfileLink" xml:space="preserve">
     <value>Your profile</value>
@@ -1305,7 +1320,7 @@
     <value>If you are having troubles with the email visuals &lt;a href="{0}" target="_blank"&gt;view it in a browser&lt;/a&gt;</value>
   </data>
   <data name="BaseEmailModel_FooterText" xml:space="preserve">
-    <value>Linguistics, Interpretation, Concepts magazine is published by Plovdiv University Publishing House</value>
+    <value>The journal Linguistics, Interpretations, Concepts is published by Plovdiv University Press</value>
   </data>
   <data name="Email_ConfirmEmailChange_Subject" xml:space="preserve">
     <value>Confirm changed email</value>
@@ -1335,7 +1350,7 @@
     <value>Attach the source as PDF</value>
   </data>
   <data name="PortfolioSection_Description" xml:space="preserve">
-    <value>Browse issues of the magazine.</value>
+    <value>Browse issues of the journal.</value>
   </data>
   <data name="Create_Label" xml:space="preserve">
     <value>Create</value>
@@ -1575,19 +1590,19 @@
     <value>The journal seeks to create a forum for tolerant and valuable intellectual debate on issues engaging contemporary researchers in the humanities, to popularise the achievements of Bulgarian and foreign scholars, and to accommodate the needs of a readership with specific interests and backgrounds.</value>
   </data>
   <data name="AboutSection_Footer_RowThree" xml:space="preserve">
-    <value>Licence: CC BY-NC-ND 4.0 / Attribution-NonCommercial-NoDerivatives 4.0 International</value>
+    <value>License: &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons Attribution-NonCommercial 4.0 International&lt;/a&gt;</value>
   </data>
   <data name="AboutSection_Footer_RowTwo" xml:space="preserve">
     <value>The journal is funded by Paisii Hilendarski University of Plovdiv, and is published by Plovdiv University Press.</value>
   </data>
   <data name="AboutSection_Goals_Description" xml:space="preserve">
-    <value>LInC publishes articles on topics in the theory, history and sociology of language and literature, culture studies, media studies, comparative studies, studies on dialogues between the arts, studies on educational strategies and practices in the humanities, and academic book reviews.</value>
+    <value>LInC publishes research articles in &lt;strong&gt;Linguistics&lt;/strong&gt; (theory, history and sociology of language), &lt;strong&gt;Literature&lt;/strong&gt; (literary theory and history, comparative studies, dialogues between the arts), &lt;strong&gt;Education&lt;/strong&gt; (strategies and practices in teaching language, literature and the humanities) and &lt;strong&gt;Culture&lt;/strong&gt; (cultural and media studies), as well as &lt;strong&gt;Academic book reviews&lt;/strong&gt; in these fields.</value>
   </data>
   <data name="AboutSection_Mission_Description" xml:space="preserve">
     <value>The journal provides a platform for researchers with different methods and approaches, belonging to different generations and identifying with different cultural traditions and contexts.</value>
   </data>
   <data name="AboutSection_Publish_Description" xml:space="preserve">
-    <value>LInC is an open access journal which means that all content is freely available without charge to its registered users. They are allowed to read, download, copy, distribute, print, search, or link to the full texts of the articles, or use them for any other lawful purpose, without asking prior permission from the publisher or the author. </value>
+    <value>LInC is an open access journal which means that all content is freely available without charge to everyone. Users are allowed to read, download, copy, distribute, print, search, or link to the full texts of the articles, or use them for any other lawful noncommercial purpose, without asking prior permission from the publisher or the author. </value>
   </data>
   <data name="AboutSection_Review_Description" xml:space="preserve">
     <value>Submissions to the journal are subject to double-blind peer review by two independent reviewers who are experts in the respective research areas.</value>
@@ -1602,13 +1617,13 @@
     <value>Please, fill reviewer's last name.</value>
   </data>
   <data name="FeaturedSection_International_Description" xml:space="preserve">
-    <value>The journal accepts publications in Bulgarian and English. They can be of interest to specialists in various branches of the humanities.</value>
+    <value>The journal accepts publications in Bulgarian and English. They can be of interest to specialists in various branches of the humanities. The journal is and will remain &lt;a href="https://www.openaccess.nl/en" target="_blank"&gt;Open Access&lt;/a&gt;: all of its content is freely available to everyone immediately upon publication.</value>
   </data>
   <data name="FeaturedSection_Review_Description" xml:space="preserve">
-    <value>In the event of initial approval editors will delete any personal information and send the manuscript to two anonymous reviewers who are experts in the area of the research.</value>
+    <value>Every manuscript is first checked for plagiarism through the &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform. In the event of initial approval editors will delete any personal information and send the manuscript to two anonymous reviewers who are experts in the area of the research.</value>
   </data>
   <data name="FeaturedSection_Team_Description" xml:space="preserve">
-    <value>The members of the editorial team are  full professors and associate professors from the Faculty of Philology at Paisii Hilendarski University of Plovdiv. The members of the Editorial Board are renowned researchers from  various countries and scientific organisations.</value>
+    <value>The members of the editorial team are full professors and associate professors from the &lt;a href="https://uni-plovdiv.bg/en/pages/index/41" target="_blank"&gt;Faculty of Philology at Paisii Hilendarski University of Plovdiv&lt;/a&gt;. The members of the Editorial Board are renowned researchers from various countries and scientific organisations.</value>
   </data>
   <data name="JournalDossier_ClearedAssignment" xml:space="preserve">
     <value>Editor {0} was removed from dossier.</value>
@@ -1620,13 +1635,13 @@
     <value>Procedure for acceptance, review and publication of a text.</value>
   </data>
   <data name="ContactSection_PublicationAgreement_Description" xml:space="preserve">
-    <value>Prior to publishing we will send you a declaration of consent for the article to be published.</value>
+    <value>Prior to publishing we will send you a Publication Agreement for the article to be published.</value>
   </data>
   <data name="ContactSection_Submit_Guidelines" xml:space="preserve">
     <value>The text proposed for publication is sent as an email attachment to the Editorial team of the journal.
 An editor will then contact you on this email.
-Before publication we will send you a declaration of consent for the paper to be published.
-To accept the declaration you must be a &lt;strong&gt;registered user&lt;/strong&gt; in the system.
+Before publication we will send you a Publication Agreement for the paper to be published.
+To accept the agreement you must be a &lt;strong&gt;registered user&lt;/strong&gt; in the system.
 &lt;br/&gt;
 &lt;br/&gt;
 The manuscript file must have a .doc or .docx extension.</value>
@@ -1656,7 +1671,7 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>The publication agreement was requested by a user with different names and email than those recorded in the dossier.</value>
   </data>
   <data name="Agreement_EmailConfirmationRequired_Warning" xml:space="preserve">
-    <value>You must confirm your email address before signing the agreement. &lt;a href=&quot;/identity/account/resendemailconfirmation&quot;&gt;Resend the confirmation email&lt;/a&gt;.</value>
+    <value>You must confirm your email address before signing the agreement. &lt;a href=&quot;/identity/account/resend-email-confirmation&quot;&gt;Resend the confirmation email&lt;/a&gt;.</value>
   </data>
   <data name="Agreement_AlreadySigned_Warning" xml:space="preserve">
     <value>The publication agreement has already been signed and cannot be replaced.</value>
@@ -1707,7 +1722,7 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>Attach a publication agreement</value>
   </data>
   <data name="DossierEdit_ConfirmDeleteAgreement" xml:space="preserve">
-    <value>Are you sure you want to delete the declaration attach to this author?</value>
+    <value>Are you sure you want to delete the Publication Agreement attached to this author?</value>
   </data>
   <data name="DossierEdit_ConfirmDeleteAgreement_Title" xml:space="preserve">
     <value>Confirm</value>
@@ -1842,7 +1857,7 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>Search for authors</value>
   </data>
   <data name="AuthorRemove_PublicationAgreement" xml:space="preserve">
-    <value>To remove the author, you must first delete the attached publication statement.</value>
+    <value>To remove the author, you must first delete the attached Publication Agreement.</value>
   </data>
   <data name="JournalDossier_DocumentUploadedFor" xml:space="preserve">
     <value>Uploaded document of type '{0}' for {1}.</value>
@@ -1861,5 +1876,77 @@ The manuscript file must have a .doc or .docx extension.</value>
   </data>
   <data name="NavItem_SourceAdmin" xml:space="preserve">
     <value>List of indexes</value>
+  </data>
+  <data name="Welcome_Description" xml:space="preserve">
+    <value>An open access journal with double-blind peer review in linguistics, literature, education and culture. Published twice a year, in January and June, in Bulgarian and English.</value>
+  </data>
+  <data name="FaqSection_Faq1_Question" xml:space="preserve">
+    <value>How many issues come out every year?</value>
+  </data>
+  <data name="FaqSection_Faq1_Answer" xml:space="preserve">
+    <value>The journal is published biannually (January and June), and one of the two issues covers a particular topic.</value>
+  </data>
+  <data name="FaqSection_Faq2_Question" xml:space="preserve">
+    <value>Is access to the publications free?</value>
+  </data>
+  <data name="FaqSection_Faq2_Answer" xml:space="preserve">
+    <value>Access to the online edition is free, as is access to the full texts.</value>
+  </data>
+  <data name="FaqSection_Faq3_Question" xml:space="preserve">
+    <value>Do I need to register if I would like to submit a paper?</value>
+  </data>
+  <data name="FaqSection_Faq3_Answer" xml:space="preserve">
+    <value>No. Manuscripts are sent by email to the Editorial team of the journal. You only need to register to accept the Publication Agreement.</value>
+  </data>
+  <data name="OpenAccess_Title" xml:space="preserve">
+    <value>Open Access</value>
+  </data>
+  <data name="OpenAccess_Lead" xml:space="preserve">
+    <value>&lt;strong&gt;Open Access.&lt;/strong&gt; LInC journal is and will remain &lt;span&gt;Open Access&lt;/span&gt;.</value>
+  </data>
+  <data name="OpenAccess_Description" xml:space="preserve">
+    <value>LInC journal provides immediate open access to its content on the principle that making research freely available to readers supports a greater global exchange of knowledge and fosters collaboration by removing financial barriers to high-quality academic research. By eliminating subscription paywalls, research becomes accessible to academics, institutions, and universities worldwide, thus accelerating innovation, insightful thinking and creativity, as researchers can build upon each other’s work instantly without delays or administrative hurdles. We &lt;strong&gt;L&lt;/strong&gt;ink researchers, we &lt;strong&gt;IN&lt;/strong&gt;spire inquisitive minds, we &lt;strong&gt;C&lt;/strong&gt;onnect language and literature enthusiasts.</value>
+  </data>
+  <data name="OpenAccess_License" xml:space="preserve">
+    <value>&lt;strong&gt;License.&lt;/strong&gt; LInC journal operates under a &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt; license. This allows for immediate free-of-charge access to our content and permits any user to read, download, copy, distribute, print, search, or link to the full texts of articles, crawl them for indexing, pass them as data to software, as well as remix, adapt, transform, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator.</value>
+  </data>
+  <data name="OpenAccess_Copyright" xml:space="preserve">
+    <value>&lt;strong&gt;Copyright.&lt;/strong&gt; Authors retain copyright in their articles without restrictions. By signing the &lt;a href="{0}"&gt;Publication Agreement&lt;/a&gt;, they license the article to the public under CC BY-NC 4.0.</value>
+  </data>
+  <data name="PublicationAgreement_Intro" xml:space="preserve">
+    <value>The text is published for information. The corresponding author signs the agreement in the system after the article has been accepted for publication.</value>
+  </data>
+  <data name="Agreement_NotAccepted_Warning" xml:space="preserve">
+    <value>Please check that you agree with the terms of this agreement!</value>
+  </data>
+  <data name="Agreement_Pdf_CorrespondingAuthor" xml:space="preserve">
+    <value>Corresponding Author</value>
+  </data>
+  <data name="Agreement_Pdf_Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Agreement_Pdf_Signed" xml:space="preserve">
+    <value>Signed</value>
+  </data>
+  <data name="Agreement_Sign_Button" xml:space="preserve">
+    <value>Sign</value>
+  </data>
+  <data name="Agreement_Sign_Checkbox" xml:space="preserve">
+    <value>I HAVE READ AND AGREE FULLY WITH THE TERMS OF THIS AGREEMENT</value>
+  </data>
+  <data name="PublicationAgreement_AuthorPlaceholder" xml:space="preserve">
+    <value>[names of the corresponding author]</value>
+  </data>
+  <data name="PublicationAgreement_TitlePlaceholder" xml:space="preserve">
+    <value>[title of the manuscript]</value>
+  </data>
+  <data name="Hero_CurrentIssue_Title" xml:space="preserve">
+    <value>Current issue</value>
+  </data>
+  <data name="Hero_Eyebrow" xml:space="preserve">
+    <value>Academic journal of the Faculty of Philology at Paisii Hilendarski University of Plovdiv</value>
+  </data>
+  <data name="Hero_CallForPapers" xml:space="preserve">
+    <value>&lt;strong&gt;Call for papers&lt;/strong&gt; for issue 1, year 4: “(WITHOUT) BORDER/S”. Submission deadline: 30 October 2026.</value>
   </data>
 </root>

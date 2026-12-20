@@ -19,7 +19,7 @@ namespace linc.Resources {
     // class via a tool like ResGen or Visual Studio.
     // To add or remove a member, edit your .ResX file then rerun ResGen
     // with the /str option, or rebuild your VS project.
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     public class SharedResource {
@@ -29,7 +29,7 @@ namespace linc.Resources {
         private static global::System.Globalization.CultureInfo resourceCulture;
         
         [global::System.Diagnostics.CodeAnalysis.SuppressMessageAttribute("Microsoft.Performance", "CA1811:AvoidUncalledPrivateCode")]
-        internal SharedResource() {
+        public SharedResource() {
         }
         
         /// <summary>
@@ -106,7 +106,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Лиценз: CC BY-NC-ND 4.0 / Attribution-NonCommercial-NoDerivatives 4.0 International.
+        ///   Looks up a localized string similar to Лиценз: &lt;a href=&quot;https://creativecommons.org/licenses/by-nc/4.0/&quot; target=&quot;_blank&quot; rel=&quot;license noopener&quot;&gt;Creative Commons Attribution-NonCommercial 4.0 International&lt;/a&gt;.
         /// </summary>
         public static string AboutSection_Footer_RowThree {
             get {
@@ -124,7 +124,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to „Лингвистика, интерпретация, концепции“ публикува статии по проблеми на теорията, историята и социологията на езика и литературата, културологични, медийни и компаративистки изследвания, проучвания относно диалозите между изкуствата, трудове върху стратегиите и практиките в хуманитарното образование, рецензии за академични книги..
+        ///   Looks up a localized string similar to „Лингвистика, интерпретация, концепции“ публикува научни статии в областта на &lt;strong&gt;лингвистиката&lt;/strong&gt; (теория, история и социология на езика), &lt;strong&gt;литературата&lt;/strong&gt; (теория и история на литературата, компаративистика, диалози между изкуствата), &lt;strong&gt;образованието&lt;/strong&gt; (стратегии и практики в обучението по език, литература и хуманитарни дисциплини) и &lt;strong&gt;културата&lt;/strong&gt; (културологични и медийни изследвания), както и &lt;strong&gt;рецензии за академични книги&lt;/strong&gt; в тези области..
         /// </summary>
         public static string AboutSection_Goals_Description {
             get {
@@ -160,7 +160,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to ЛИнК е научно списание със свободен достъп, което означава, че цялото му съдържание е напълно достъпно безплатно за неговите потребители. Те имат право да четат, свалят, копират, разпространяват, принтират или създават линкове към пълните текстове на статиите, както и да ги използват с други законни цели без изрично позволение на авторите или издателя..
+        ///   Looks up a localized string similar to ЛИнК е научно списание с отворен достъп, което означава, че цялото му съдържание е напълно достъпно безплатно за всички. Потребителите имат право да четат, свалят, копират, разпространяват, принтират или създават линкове към пълните текстове на статиите, както и да ги използват с други законни некомерсиални цели без изрично позволение на авторите или издателя..
         /// </summary>
         public static string AboutSection_Publish_Description {
             get {
@@ -250,11 +250,83 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Споразумението за публикуване е поискано от потребител с имена и email, различни от записаните в досието..
+        ///   Looks up a localized string similar to Договорът за публикуване вече е подписан и не може да бъде заменен..
+        /// </summary>
+        public static string Agreement_AlreadySigned_Warning {
+            get {
+                return ResourceManager.GetString("Agreement_AlreadySigned_Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Договорът за публикуване е поискан от потребител с имена и email, различни от записаните в досието..
         /// </summary>
         public static string Agreement_DifferentUser_Warning {
             get {
                 return ResourceManager.GetString("Agreement_DifferentUser_Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Преди да подпишете договора, трябва да потвърдите своя имейл адрес. &lt;a href=&quot;/identity/account/resend-email-confirmation&quot;&gt;Изпратете ново писмо за потвърждение&lt;/a&gt;..
+        /// </summary>
+        public static string Agreement_EmailConfirmationRequired_Warning {
+            get {
+                return ResourceManager.GetString("Agreement_EmailConfirmationRequired_Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Моля, отбележете, че сте съгласни с условията на договора!.
+        /// </summary>
+        public static string Agreement_NotAccepted_Warning {
+            get {
+                return ResourceManager.GetString("Agreement_NotAccepted_Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Автор за кореспонденция.
+        /// </summary>
+        public static string Agreement_Pdf_CorrespondingAuthor {
+            get {
+                return ResourceManager.GetString("Agreement_Pdf_CorrespondingAuthor", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Дата.
+        /// </summary>
+        public static string Agreement_Pdf_Date {
+            get {
+                return ResourceManager.GetString("Agreement_Pdf_Date", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Подпис.
+        /// </summary>
+        public static string Agreement_Pdf_Signed {
+            get {
+                return ResourceManager.GetString("Agreement_Pdf_Signed", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Подпиши.
+        /// </summary>
+        public static string Agreement_Sign_Button {
+            get {
+                return ResourceManager.GetString("Agreement_Sign_Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to ПРОЧЕТОХ И СЕ СЪГЛАСЯВАМ НАПЪЛНО С УСЛОВИЯТА НА НАСТОЯЩИЯ ДОГОВОР.
+        /// </summary>
+        public static string Agreement_Sign_Checkbox {
+            get {
+                return ResourceManager.GetString("Agreement_Sign_Checkbox", resourceCulture);
             }
         }
         
@@ -430,7 +502,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to За да премахнете автора, първо трябва да изтриете прикачената декларация за публикуване..
+        ///   Looks up a localized string similar to За да премахнете автора, първо трябва да изтриете прикачения договор за публикуване..
         /// </summary>
         public static string AuthorRemove_PublicationAgreement {
             get {
@@ -871,15 +943,16 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;
-        /// &lt;li&gt;
-        ///  може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; Ръкописите се проверяват за плагиатство посредством платформата strikeplagiarism.
-        /// &lt;/li&gt;
-        /// &lt;li&gt;
-        ///  трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;
-        /// &lt;/li&gt;
-        /// &lt;li&gt;
-        ///  носи отговорност за достоверността на първичните данни, които функционализира в изследването си, и за о [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to &lt;strong&gt;Изкуствен интелект.&lt;/strong&gt; Списанието ЛИнК се ангажира да поддържа най-високите стандарти за почтеност, прозрачност и научна строгост. В отговор на бързото развитие на изкуствения интелект (ИИ) и големите езикови модели (LLM), списанието въвежда всеобхватна политика, която регулира и ограничава неетичното използване на ИИ инструменти при авторството, генерирането на данни и рецензирането, както следва: &lt;ul class=&quot;mx-2 my-2&quot;&gt;     &lt;li&gt;в съответствие с насоките на COPE, ИИ инструментите не могат да б [rest of string was truncated].
+        /// </summary>
+        public static string CodexSection_AI_Content {
+            get {
+                return ResourceManager.GetString("CodexSection_AI_Content", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;  &lt;li&gt;   може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; ръкописите се проверяват за плагиатство чрез платформата &lt;a href=&quot;https://strikeplagiarism.com/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;;  &lt;/li&gt;  &lt;li&gt;   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;  &lt;/li&gt;  &lt;li&gt;   носи отговорност за достоверността на първичните данни, ко [rest of string was truncated].
         /// </summary>
         public static string CodexSection_Authors_Content {
             get {
@@ -906,14 +979,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;
-        ///    &lt;li&gt;
-        ///        съобразява работата си с насоките на &lt;a href=&quot;https://publicationethics.org/files/Code_of_conduct_for_journal_editors_Mar11.pdf&quot; target=&quot;_blank&quot;&gt;Code of Conduct and Best Practice Guidelines for Journal Editors&lt;/a&gt;;
-        ///    &lt;/li&gt;
-        ///    &lt;li&gt;
-        ///        отговаря за цялостната научна стратегия на изданието, стреми се да привлича като автори изявени в своята област български и чужди учени, както и перспективни млади изследователи от различни страни и институции;
-        ///    &lt;/li&gt;
-        ///    &lt;li [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;     &lt;li&gt;         съобразява работата си с насоките на &lt;a href=&quot;https://publicationethics.org/files/Code_of_conduct_for_journal_editors_Mar11.pdf&quot; target=&quot;_blank&quot;&gt;Code of Conduct and Best Practice Guidelines for Journal Editors&lt;/a&gt;;     &lt;/li&gt;     &lt;li&gt;         отговаря за цялостната научна стратегия на изданието, стреми се да привлича като автори изявени в своята област български и чужди учени, както и перспективни млади изследователи от различни страни и институции;     &lt;/li&gt;     &lt;li&gt;       [rest of string was truncated].
         /// </summary>
         public static string CodexSection_Editors_Content {
             get {
@@ -931,12 +997,25 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;
-        ///    &lt;li&gt;
-        ///        съобразява работата си с насоките на &lt;a href=&quot;https://publicationethics.org/resources/guidelines/cope-ethical-guidelines-peer-reviewers&quot; target=&quot;_blank&quot;&gt;Ethical Guidelines for Peer Reviewers&lt;/a&gt;;
-        ///    &lt;/li&gt;
-        ///    &lt;li&gt;
-        ///        ако предложеният за оценяване текст съдържа и тип информация, която не кореспондира с компетентностния профил на поканения за рецензент, той трябва да откаже ангажимента. Същото трябва да направи и ако прецени, че не би могъл да спази срока за преда [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to &lt;strong&gt;Такси.&lt;/strong&gt; ЛИнК е списание с изцяло отворен достъп, без финансови бариери за авторите. Списанието не налага такси за обработка на статии, такси за подаване на статии или такси за публикуване. Всички етапи от процеса на публикуване, включително подаването, рецензирането, редактирането и онлайн хостинга, са напълно безплатни за авторите и техните институции..
+        /// </summary>
+        public static string CodexSection_Fees {
+            get {
+                return ResourceManager.GetString("CodexSection_Fees", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to СПИСАНИЕТО:.
+        /// </summary>
+        public static string CodexSection_Journal_Title {
+            get {
+                return ResourceManager.GetString("CodexSection_Journal_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;     &lt;li&gt;         съобразява работата си с насоките на &lt;a href=&quot;https://publicationethics.org/resources/guidelines/cope-ethical-guidelines-peer-reviewers&quot; target=&quot;_blank&quot;&gt;Ethical Guidelines for Peer Reviewers&lt;/a&gt;;     &lt;/li&gt;     &lt;li&gt;         ако предложеният за оценяване текст съдържа и тип информация, която не кореспондира с компетентностния профил на поканения за рецензент, той трябва да откаже ангажимента. Същото трябва да направи и ако прецени, че не би могъл да спази срока за предаване  [rest of string was truncated].
         /// </summary>
         public static string CodexSection_Reviewers_Content {
             get {
@@ -1062,7 +1141,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Преди публикуване ще Ви изпратим декларация за съгласие статията да бъде издадена..
+        ///   Looks up a localized string similar to Преди издаването на статията ще Ви изпратим договор за публикуване..
         /// </summary>
         public static string ContactSection_PublicationAgreement_Description {
             get {
@@ -1071,7 +1150,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Декларация за съгласие.
+        ///   Looks up a localized string similar to Договор за публикуване.
         /// </summary>
         public static string ContactSection_PublicationAgreement_Title {
             get {
@@ -1089,13 +1168,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Предложеният за публикуване текст се изпраща като прикачен файл към email до Редакцията на списанието.
-        ///С Вас на този email ще влезе в комуникация редактор на списанието.
-        ///Преди публикуване ще Ви изпратим декларация за съгласие статията/студията да бъде издадена.
-        ///За да приемете декларацията, трябда да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.
-        ///&lt;br/&gt;
-        ///&lt;br/&gt;
-        ///Файлът с ръкописа трябва да е с разширение .doc или .docx..
+        ///   Looks up a localized string similar to Предложеният за публикуване текст се изпраща като прикачен файл към email до Редакцията на списанието. С Вас на този email ще влезе в комуникация редактор на списанието. Преди издаването на статията/студията ще Ви изпратим договор за публикуване. За да приемете договора, трябва да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата. &lt;br/&gt; &lt;br/&gt; Файлът с ръкописа трябва да е с разширение .doc или .docx..
         /// </summary>
         public static string ContactSection_Submit_Guidelines {
             get {
@@ -1104,8 +1177,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;Запознайте се с &lt;a href=&quot;{0}&quot;&gt;Техническите изисквания за публикуване&lt;/a&gt;, преди да изпратите ръкописа си. В официална комуникация с Вас ще влезе редактор; като последна стъпка преди публикуване ще Ви изпратим &lt;a href=&quot;{1}&quot;&gt;Декларация за съгласие&lt;/a&gt; статията/студията Ви да бъде издадена; за да я получите, се изисква да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.&lt;/p&gt;
-        ///&lt;p&gt;Приеманите от редакцията файлове са с разширение .doc, .docx.&lt;/p&gt;.
+        ///   Looks up a localized string similar to &lt;p&gt;Запознайте се с &lt;a href=&quot;{0}&quot;&gt;Техническите изисквания за публикуване&lt;/a&gt;, преди да изпратите ръкописа си. В официална комуникация с Вас ще влезе редактор; като последна стъпка преди публикуване ще Ви изпратим &lt;a href=&quot;{1}&quot;&gt;Договор за публикуване&lt;/a&gt; на статията/студията Ви; за да го получите, се изисква да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.&lt;/p&gt; &lt;p&gt;Приеманите от редакцията файлове са с разширение .doc, .docx.&lt;/p&gt;.
         /// </summary>
         public static string ContactSection_SubmitDescription {
             get {
@@ -1146,15 +1218,6 @@ namespace linc.Resources {
         public static string ContactSection_Title {
             get {
                 return ResourceManager.GetString("ContactSection_Title", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Всички права запазени.
-        /// </summary>
-        public static string Copyright_Label {
-            get {
-                return ResourceManager.GetString("Copyright_Label", resourceCulture);
             }
         }
         
@@ -1204,7 +1267,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Декларация.
+        ///   Looks up a localized string similar to Договор.
         /// </summary>
         public static string DocumentType_Agreement {
             get {
@@ -1537,7 +1600,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Декларация.
+        ///   Looks up a localized string similar to Договор.
         /// </summary>
         public static string Dossier_ListHeader_HasAgreement {
             get {
@@ -1681,7 +1744,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Прикачете декларация за публикуване.
+        ///   Looks up a localized string similar to Прикачете договор за публикуване.
         /// </summary>
         public static string DossierEdit_Agreement {
             get {
@@ -1708,7 +1771,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Сигурни ли сте, че искате да изтриете декларацията свързана към този автор?.
+        ///   Looks up a localized string similar to Сигурни ли сте, че искате да изтриете договора, свързан с този автор?.
         /// </summary>
         public static string DossierEdit_ConfirmDeleteAgreement {
             get {
@@ -1942,7 +2005,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Декларация за публикуване.
+        ///   Looks up a localized string similar to Договор за публикуване.
         /// </summary>
         public static string Email_Agreement_Subject {
             get {
@@ -1951,7 +2014,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Получена декларация за публикуване.
+        ///   Looks up a localized string similar to Получен договор за публикуване.
         /// </summary>
         public static string Email_AgreementReceived_Subject {
             get {
@@ -2032,6 +2095,60 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Два броя (януарски и юнски), единият от които е тематичен..
+        /// </summary>
+        public static string FaqSection_Faq1_Answer {
+            get {
+                return ResourceManager.GetString("FaqSection_Faq1_Answer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Колко броя на списанието се издават годишно?.
+        /// </summary>
+        public static string FaqSection_Faq1_Question {
+            get {
+                return ResourceManager.GetString("FaqSection_Faq1_Question", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Достъпът до онлайн формата на изданието е свободен, безплатен и до целия текстови обем..
+        /// </summary>
+        public static string FaqSection_Faq2_Answer {
+            get {
+                return ResourceManager.GetString("FaqSection_Faq2_Answer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Мога ли да използвам свободно текстовете от списанието?.
+        /// </summary>
+        public static string FaqSection_Faq2_Question {
+            get {
+                return ResourceManager.GetString("FaqSection_Faq2_Question", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Не. Ръкописът се изпраща по email до Редакцията на списанието. Регистрация е нужна само за да приемете договора за публикуване..
+        /// </summary>
+        public static string FaqSection_Faq3_Answer {
+            get {
+                return ResourceManager.GetString("FaqSection_Faq3_Answer", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Нужна ли е регистрация, за да изпратя ръкопис?.
+        /// </summary>
+        public static string FaqSection_Faq3_Question {
+            get {
+                return ResourceManager.GetString("FaqSection_Faq3_Question", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Често Задавани &lt;span&gt;Въпроси&lt;/span&gt;.
         /// </summary>
         public static string FaqSection_SubTitle {
@@ -2050,7 +2167,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката..
+        ///   Looks up a localized string similar to Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката. Списанието е и ще остане в &lt;a href=&quot;https://www.openaccess.nl/en&quot; target=&quot;_blank&quot;&gt;отворен достъп&lt;/a&gt;: цялото му съдържание е свободно достъпно за всички веднага след публикуването..
         /// </summary>
         public static string FeaturedSection_International_Description {
             get {
@@ -2068,7 +2185,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област..
+        ///   Looks up a localized string similar to Всеки ръкопис първо се проверява за плагиатство чрез платформата &lt;a href=&quot;https://strikeplagiarism.com/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;. След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област..
         /// </summary>
         public static string FeaturedSection_Review_Description {
             get {
@@ -2086,8 +2203,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Изпратете ръкописа си на редакционния email адрес &lt;a class=&quot;nav-link&quot; href=&quot;mailto:review-linc@uni-plovdiv.bg&quot;&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;.
-        ///Преди това се запознайте с &lt;a target=&quot;_blank&quot; class=&quot;nav-link&quot; href=&quot;https://test.linc.uni-plovdiv.bg/docs/bg/technical_requirements.doc&quot;&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class=&quot;nav-link scrollto&quot; href=&quot;#codex&quot;&gt;Етичния кодекс на списанието&lt;/a&gt;..
+        ///   Looks up a localized string similar to Изпратете ръкописа си на редакционния email адрес &lt;a href=&quot;mailto:review-linc@uni-plovdiv.bg&quot;&gt;review-linc@uni-plovdiv.bg&lt;/a&gt;. Преди това се запознайте с &lt;a target=&quot;_blank&quot; href=&quot;/docs/bg/technical_requirements.doc&quot;&gt;техническите изисквания&lt;/a&gt; към предлаганите за публикуване текстове и с &lt;a class=&quot;scrollto&quot; href=&quot;#codex&quot;&gt;Етичния кодекс на списанието&lt;/a&gt;. В съответствие с насоките на COPE инструментите с изкуствен интелект не могат да бъдат посочвани като автори, а авторите носят пълна отговорност за всяко съ [rest of string was truncated].
         /// </summary>
         public static string FeaturedSection_Submit_Description {
             get {
@@ -2105,7 +2221,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to В редакторския екип на изданието участват хабилитирани преподаватели от Филологическия факултет на Пловдивския университет „Паисий Хилендарски“. Членове на Редакционния борд са изявени изследователи от различни страни и научни организации..
+        ///   Looks up a localized string similar to В редакторския екип на изданието участват хабилитирани преподаватели от &lt;a href=&quot;https://uni-plovdiv.bg/pages/index/41&quot; target=&quot;_blank&quot;&gt;Филологическия факултет на Пловдивския университет „Паисий Хилендарски“&lt;/a&gt;. Членове на Редакционния борд са изявени изследователи от различни страни и научни организации..
         /// </summary>
         public static string FeaturedSection_Team_Description {
             get {
@@ -2132,7 +2248,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Пловдивски университет „Паисий Хилендарски“.
+        ///   Looks up a localized string similar to &lt;a href=&quot;https://uni-plovdiv.bg/&quot; target=&quot;_blank&quot;&gt;Пловдивски университет „Паисий Хилендарски“&lt;/a&gt;.
         /// </summary>
         public static string Footer_EditorsAddress_RowOne {
             get {
@@ -2312,8 +2428,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Ще Ви изпратим линк за възстановяване на email адреса, който въведете.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Последвайте връзката в писмото и въведете нова парола.&lt;/small&gt;&lt;/p&gt;.
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Ще Ви изпратим линк за възстановяване на email адреса, който въведете.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Последвайте връзката в писмото и въведете нова парола.&lt;/small&gt;&lt;/p&gt;.
         /// </summary>
         public static string ForgotPasswordPage_Procedure {
             get {
@@ -2367,11 +2482,47 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Покана за публикуване&lt;/strong&gt; в брой 1, година 4 на тема „(БЕЗ)ГРАНИЦА/И“. Срок за изпращане на ръкописи: 30.10.2026 г..
+        /// </summary>
+        public static string Hero_CallForPapers {
+            get {
+                return ResourceManager.GetString("Hero_CallForPapers", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Текущ брой.
+        /// </summary>
+        public static string Hero_CurrentIssue_Title {
+            get {
+                return ResourceManager.GetString("Hero_CurrentIssue_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Научно списание на Филологическия факултет на Пловдивския университет „Паисий Хилендарски“.
+        /// </summary>
+        public static string Hero_Eyebrow {
+            get {
+                return ResourceManager.GetString("Hero_Eyebrow", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Използване на бисквитки.
         /// </summary>
         public static string HomeCookies_Title {
             get {
                 return ResourceManager.GetString("HomeCookies_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to лингвистика, литература, образование, култура, рецензии за академични книги.
+        /// </summary>
+        public static string HomeIndex_Keywords {
+            get {
+                return ResourceManager.GetString("HomeIndex_Keywords", resourceCulture);
             }
         }
         
@@ -2394,7 +2545,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Моля, изпратете ни прикачен ръкопис и декларация със съгласие за публикуването му..
+        ///   Looks up a localized string similar to Моля, изпратете ни прикачен ръкопис и договор за публикуването му..
         /// </summary>
         public static string HomeSubmit_SubmitButton_Description {
             get {
@@ -2462,6 +2613,15 @@ namespace linc.Resources {
         public static string Index_Title {
             get {
                 return ResourceManager.GetString("Index_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Датата на издаване в системата показва само месец. Броевете излизат януари и юни. &lt;br/&gt; &lt;br/&gt; За допълнителна информация обикновено се копира втората страница от pdf-а без ISSN. &lt;br/&gt; &lt;br/&gt; Страниците на pdf-а могат да се конвертират до изображения с някой безплатен online инструмент като например: &lt;br/&gt; https://pdftoimage.com/ &lt;br/&gt; https://www.ilovepdf.com/.
+        /// </summary>
+        public static string Issue_CreatePage_Notes {
+            get {
+                return ResourceManager.GetString("Issue_CreatePage_Notes", resourceCulture);
             }
         }
         
@@ -3096,8 +3256,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Ако решите да промените email адреса си, &lt;span class=&quot;text-decoration-underline&quot;&gt;ще трябва да го потвърдите чрез верификационен email отново&lt;/span&gt;, преди да можете да влезете в сайта.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Сайтът на списание LInC &lt;span class=&quot;text-decoration-underline&quot;&gt;не използва email адреса Ви за маркетингови цели и промоции&lt;/span&gt;. Ще Ви изпратим уведомление за нов брой на списанието единствено, ако сте го &lt;a href=&quot;/identity/account/manage/information&quot;&gt;указали във Вашите преференции&lt;/a&gt;.&lt;/sm [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Ако решите да промените email адреса си, &lt;span class=&quot;text-decoration-underline&quot;&gt;ще трябва да го потвърдите чрез верификационен email отново&lt;/span&gt;, преди да можете да влезете в сайта.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Сайтът на списание LInC &lt;span class=&quot;text-decoration-underline&quot;&gt;не използва email адреса Ви за маркетингови цели и промоции&lt;/span&gt;. Ще Ви изпратим уведомление за нов брой на списанието единствено, ако сте го &lt;a href=&quot;/identity/account/manage/information&quot;&gt;указали във Вашите преференции&lt;/a&gt;.&lt;/sma [rest of string was truncated].
         /// </summary>
         public static string ManageEmail_Description {
             get {
@@ -3151,10 +3310,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Информацията в тази форма е нужна, за да може сайтът на списание ЛИнК да удостовери самоличността Ви.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Псевдонимът Ви ще се показва публично на други потребители, ако не желаете да се показва Вашето име.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Можете да управлявате това от &lt;a class=&quot;text-decoration-underline&quot; href=&quot;/identity/account/manage/information&quot;&gt;допълнителните настройки тук&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p &gt;&lt;small&gt;Ако решите да въведете телефоннен номер, имайте предвид, че списание ЛИнК &lt;b&gt;не разп [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Информацията в тази форма е нужна, за да може сайтът на списание ЛИнК да удостовери самоличността Ви.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Псевдонимът Ви ще се показва публично на други потребители, ако не желаете да се показва Вашето име.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Можете да управлявате това от &lt;a class=&quot;text-decoration-underline&quot; href=&quot;/identity/account/manage/information&quot;&gt;допълнителните настройки тук&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt; &lt;p &gt;&lt;small&gt;Ако решите да въведете телефоннен номер, имайте предвид, че списание ЛИнК &lt;b&gt;не разпрос [rest of string was truncated].
         /// </summary>
         public static string ManageIndex_Description {
             get {
@@ -3334,17 +3490,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;За да осигурим максимална сигурност на достъпът Ви до сайта изискваме от Вашата парола да съдържа:&lt;/small&gt;&lt;/p&gt;
-        ///
-        ///&lt;ul&gt;
-        ///	&lt;li&gt;&lt;small&gt;символи &lt;span class=&quot;text-decoration-underline&quot;&gt;единствено на латиница&lt;/span&gt;&lt;/small&gt;&lt;/li&gt;
-        ///	&lt;li&gt;&lt;small&gt;поне шест символа&lt;/small&gt;&lt;/li&gt;
-        ///	&lt;li&gt;&lt;small&gt;поне четири &lt;span class=&quot;text-decoration-underline&quot;&gt;различни&lt;/span&gt; символа&lt;/small&gt;&lt;/li&gt;
-        ///	&lt;li&gt;&lt;small&gt;поне една главна буква&lt;/small&gt;&lt;/li&gt;
-        ///	&lt;li&gt;&lt;small&gt;поне една цифра&lt;/small&gt;&lt;/li&gt;
-        ///&lt;/ul&gt;
-        ///
-        ///&lt;p&gt;&lt;small&gt;Моля, не използвайте п [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;За да осигурим максимална сигурност на достъпът Ви до сайта изискваме от Вашата парола да съдържа:&lt;/small&gt;&lt;/p&gt;  &lt;ul&gt; 	&lt;li&gt;&lt;small&gt;символи &lt;span class=&quot;text-decoration-underline&quot;&gt;единствено на латиница&lt;/span&gt;&lt;/small&gt;&lt;/li&gt; 	&lt;li&gt;&lt;small&gt;поне шест символа&lt;/small&gt;&lt;/li&gt; 	&lt;li&gt;&lt;small&gt;поне четири &lt;span class=&quot;text-decoration-underline&quot;&gt;различни&lt;/span&gt; символа&lt;/small&gt;&lt;/li&gt; 	&lt;li&gt;&lt;small&gt;поне една главна буква&lt;/small&gt;&lt;/li&gt; 	&lt;li&gt;&lt;small&gt;поне една цифра&lt;/small&gt;&lt;/li&gt; &lt;/ul&gt;  &lt;p&gt;&lt;small&gt;Моля, не използвайте пароли, кои [rest of string was truncated].
         /// </summary>
         public static string ManagePassword_Description {
             get {
@@ -3389,9 +3535,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Всички лични данни събирани в сайтът на Списание Страница могат да бъдат изтеглени и прегледани в &lt;a href=&quot;http://www.google.com/search?q=json&quot; target=&quot;_blank&quot;&gt;машинно четим формат (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Страница не събира лична информация, различна от тази, която ни предоставяте. Във всеки един момент информацията, която пазим за Вас може да бъде прегледана и (виж по-долу) изтрита.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Изтриването на информация, задължителна за Вашата автентикация в системата ще дов [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Всички лични данни, събирани в сайта на списание „Лингвистика, интерпретация, концепции“, могат да бъдат изтеглени и прегледани в &lt;a href=&quot;http://www.google.com/search?q=json&quot; target=&quot;_blank&quot;&gt;машинно четим формат (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Сайтът не събира лична информация, различна от тази, която ни предоставяте. Във всеки един момент информацията, която пазим за Вас може да бъде прегледана и (виж по-долу) изтрита.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Изтриването на информация, задължителна за Вашата авт [rest of string was truncated].
         /// </summary>
         public static string ManagePersonalData_PageDescription {
             get {
@@ -3436,9 +3580,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;ЛИнК не събира лична информация, различна от тази, която ни предоставяте. Всички данни, които се съхраняват за Вас, можете да &lt;a class=&quot;text-decoration-underline&quot; href=&quot;/identity/account/manage/personal-data&quot;&gt;изтеглите от тук&lt;/a&gt; в машинно четим вид.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Всички данни от тази форма са &lt;span class=&quot;text-decoration-underline&quot;&gt;незадължителни за функционирането на сайтът&lt;/span&gt; на списание ЛИнК.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;При избор как да се показватe на сайта, винаги имате възможност за [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;ЛИнК не събира лична информация, различна от тази, която ни предоставяте. Всички данни, които се съхраняват за Вас, можете да &lt;a class=&quot;text-decoration-underline&quot; href=&quot;/identity/account/manage/personal-data&quot;&gt;изтеглите от тук&lt;/a&gt; в машинно четим вид.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Всички данни от тази форма са &lt;span class=&quot;text-decoration-underline&quot;&gt;незадължителни за функционирането на сайтът&lt;/span&gt; на списание ЛИнК.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;При избор как да се показватe на сайта, винаги имате възможност за В [rest of string was truncated].
         /// </summary>
         public static string ManagePreferences_PageDescription {
             get {
@@ -3600,7 +3742,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Начало.
+        ///   Looks up a localized string similar to Текущ брой.
         /// </summary>
         public static string NavItem_Home {
             get {
@@ -3690,7 +3832,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Броеве.
+        ///   Looks up a localized string similar to Архив.
         /// </summary>
         public static string NavItem_Portfolio {
             get {
@@ -3798,6 +3940,51 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Авторски права.&lt;/strong&gt; Авторите запазват авторските права върху статиите си без ограничения. С подписването на &lt;a href=&quot;{0}&quot;&gt;Договора за публикуване&lt;/a&gt; те предоставят статията на обществото под лиценз CC BY-NC 4.0..
+        /// </summary>
+        public static string OpenAccess_Copyright {
+            get {
+                return ResourceManager.GetString("OpenAccess_Copyright", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to ЛИнК предоставя непосредствен отворен достъп с идеята, че отвореният достъп до научни изследвания допринася за по-широк глобален обмен на знания и чрез премахване на финансови бариери, насърчава взаимодействието за постигане на висококачествени научни изследвания. Чрез премахването на платените достъпи по абонамент научните изследвания стават достъпни за учени, институции и университети по целия свят, като по този начин се ускоряват иновациите, задълбоченото мислене и творчеството, тъй като изследователите  [rest of string was truncated].
+        /// </summary>
+        public static string OpenAccess_Description {
+            get {
+                return ResourceManager.GetString("OpenAccess_Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Отворен достъп.&lt;/strong&gt; Списанието ЛИнК е и винаги ще бъде с &lt;span&gt;отворен достъп&lt;/span&gt;..
+        /// </summary>
+        public static string OpenAccess_Lead {
+            get {
+                return ResourceManager.GetString("OpenAccess_Lead", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Лиценз.&lt;/strong&gt; Списанието ЛИнК се публикува съгласно лиценз „&lt;a href=&quot;https://creativecommons.org/licenses/by-nc/4.0/&quot; target=&quot;_blank&quot; rel=&quot;license noopener&quot;&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt;“. Това осигурява незабавен безплатен достъп до нашето съдържание и позволява на всеки потребител да чете, изтегля, копира, разпространява, отпечатва, търси или създава връзки към пълните текстове на статиите, да ги индексира, да ги предава като данни на софтуер, както и да ремиксира, адаптира, преобразува и и [rest of string was truncated].
+        /// </summary>
+        public static string OpenAccess_License {
+            get {
+                return ResourceManager.GetString("OpenAccess_License", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Отворен достъп.
+        /// </summary>
+        public static string OpenAccess_Title {
+            get {
+                return ResourceManager.GetString("OpenAccess_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Прегледайте броевете на списанието..
         /// </summary>
         public static string PortfolioSection_Description {
@@ -3825,7 +4012,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Броеве.
+        ///   Looks up a localized string similar to Архив.
         /// </summary>
         public static string PortfolioSection_Title {
             get {
@@ -3843,11 +4030,38 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Споразумението за публикуване беше успешно прикачено към Вашия ръкопис! Благодарим Ви за съдействието..
+        ///   Looks up a localized string similar to [имена на автора за кореспонденция].
+        /// </summary>
+        public static string PublicationAgreement_AuthorPlaceholder {
+            get {
+                return ResourceManager.GetString("PublicationAgreement_AuthorPlaceholder", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Текстът е публикуван за запознаване. Авторът за кореспонденция подписва договора в системата, след като статията бъде приета за публикуване..
+        /// </summary>
+        public static string PublicationAgreement_Intro {
+            get {
+                return ResourceManager.GetString("PublicationAgreement_Intro", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Договорът за публикуване беше успешно прикачен към Вашия ръкопис! Благодарим Ви за съдействието..
         /// </summary>
         public static string PublicationAgreement_SuccessMessage {
             get {
                 return ResourceManager.GetString("PublicationAgreement_SuccessMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to [заглавие на ръкописа].
+        /// </summary>
+        public static string PublicationAgreement_TitlePlaceholder {
+            get {
+                return ResourceManager.GetString("PublicationAgreement_TitlePlaceholder", resourceCulture);
             }
         }
         
@@ -3978,14 +4192,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Да потвърдите email адресът, който сте Въвели. Ще Ви изпратим писмо за потвърждение.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Вашата парола трябва да съдържа:&lt;/small&gt;&lt;/p&gt;
-        ///&lt;ul&gt;
-        ///    &lt;li&gt;&lt;small&gt;символи &lt;span class=&quot;text-decoration-underline&quot;&gt;единствено на латиница&lt;/span&gt;&lt;/small&gt;&lt;/li&gt;
-        ///    &lt;li&gt;&lt;small&gt;поне шест символа&lt;/small&gt;&lt;/li&gt;
-        ///    &lt;li&gt;&lt;small&gt;поне четири &lt;span class=&quot;text-decoration-underline&quot;&gt;различни&lt;/span&gt; символа&lt;/small&gt;&lt;/li&gt;
-        ///    &lt;li&gt;&lt;small&gt;поне една главна буква&lt;/small&gt;&lt;/li&gt;
-        ///    &lt;li&gt;&lt;small&gt;поне една цифра&lt; [rest of string was truncated]&quot;;.
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Да потвърдите email адресът, който сте Въвели. Ще Ви изпратим писмо за потвърждение.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Вашата парола трябва да съдържа:&lt;/small&gt;&lt;/p&gt; &lt;ul&gt;     &lt;li&gt;&lt;small&gt;символи &lt;span class=&quot;text-decoration-underline&quot;&gt;единствено на латиница&lt;/span&gt;&lt;/small&gt;&lt;/li&gt;     &lt;li&gt;&lt;small&gt;поне шест символа&lt;/small&gt;&lt;/li&gt;     &lt;li&gt;&lt;small&gt;поне четири &lt;span class=&quot;text-decoration-underline&quot;&gt;различни&lt;/span&gt; символа&lt;/small&gt;&lt;/li&gt;     &lt;li&gt;&lt;small&gt;поне една главна буква&lt;/small&gt;&lt;/li&gt;     &lt;li&gt;&lt;small&gt;поне една цифра&lt;/small&gt; [rest of string was truncated].
         /// </summary>
         public static string RegisterPage_Requirements {
             get {
@@ -4075,8 +4282,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Ще Ви изпратим ново писмо за потвърждение на email адреса, с който сте се регистрирали.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Моля, проверете спам папката и кошчето си за писмото.&lt;/small&gt;&lt;/p&gt;.
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Ще Ви изпратим ново писмо за потвърждение на email адреса, с който сте се регистрирали.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Моля, проверете спам папката и кошчето си за писмото.&lt;/small&gt;&lt;/p&gt;.
         /// </summary>
         public static string ResendEmailConfirmationPage_Procedure {
             get {
@@ -4139,9 +4345,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Моля, въведете email адреса, с който сте се регистрирали.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Въведете новата си парола и я потвърдете.&lt;/small&gt;&lt;/p&gt;
-        ///&lt;p&gt;&lt;small&gt;Ще бъдете помолен/а да се впишете отново след процеса.&lt;/small&gt;&lt;/p&gt;.
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Моля, въведете email адреса, с който сте се регистрирали.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Въведете новата си парола и я потвърдете.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Ще бъдете помолен/а да се впишете отново след процеса.&lt;/small&gt;&lt;/p&gt;.
         /// </summary>
         public static string ResetPasswordPage_Procedure {
             get {
@@ -4173,6 +4377,15 @@ namespace linc.Resources {
         public static string Reviewer_Label {
             get {
                 return ResourceManager.GetString("Reviewer_Label", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to * процент на постъпилите ръкописи в редакцията спрямо одобрените/публикувани ръкописи в списанието.
+        /// </summary>
+        public static string Reviews_Message {
+            get {
+                return ResourceManager.GetString("Reviews_Message", resourceCulture);
             }
         }
         
@@ -4897,7 +5110,16 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Добре дошли на &lt;span&gt;ЛИнК.uni-plovdiv.bg&lt;/span&gt;.
+        ///   Looks up a localized string similar to Научно списание в отворен достъп с двойно анонимно рецензиране в областта на лингвистиката, литературата, образованието и културата. Излиза два пъти годишно – през януари и юни, на български и английски език..
+        /// </summary>
+        public static string Welcome_Description {
+            get {
+                return ResourceManager.GetString("Welcome_Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Лингвистика, интерпретация, концепции.
         /// </summary>
         public static string Welcome_Message {
             get {
