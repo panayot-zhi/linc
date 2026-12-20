@@ -316,7 +316,7 @@
         води се от чисто научни критерии, цели и задачи при подбора на текстове; не допуска каквато и да форма на дискриминация по расови, етнически, религиозни, полови или възрастови белези;
     &lt;/li&gt;
     &lt;li&gt;
-        съблюдва политиката на списанието по отношение на авторските права, съобразена със Закона за авторското право и сродните му права на Република България и с добрите световни практики в съответната сфера (виж &lt;a href="/docs/publication_agreement.doc"&gt;Publication Agreement&lt;/a&gt;);
+        съблюдва политиката на списанието по отношение на авторските права, съобразена със Закона за авторското право и сродните му права на Република България и с добрите световни практики в съответната сфера (виж &lt;a href="/publication-agreement"&gt;Договор за публикуване&lt;/a&gt;);
     &lt;/li&gt;
     &lt;li&gt;
         противодейства спрямо неприемливите практики (постъпилите за разглеждане текстове се проверяват за плагиатство; гарантира се коректността в отношенията между съавтори чрез изискване на разделителен протокол, посочващ дяловете участие на всеки от авторите при изготвянето на конкретната статия/студия; следи се за възникване на евентуален конфликт на интереси);
@@ -406,7 +406,7 @@
     <value>Етичен кодекс</value>
   </data>
   <data name="ContactSection_PublicationAgreement_Title" xml:space="preserve">
-    <value>Декларация за съгласие</value>
+    <value>Договор за публикуване</value>
   </data>
   <data name="ContactSection_Review_Email" xml:space="preserve">
     <value>Email за ръкописи</value>
@@ -415,7 +415,7 @@
     <value>Изпрати ръкопис</value>
   </data>
   <data name="ContactSection_SubmitDescription" xml:space="preserve">
-    <value>&lt;p&gt;Запознайте се с &lt;a href="{0}"&gt;Техническите изисквания за публикуване&lt;/a&gt;, преди да изпратите ръкописа си. В официална комуникация с Вас ще влезе редактор; като последна стъпка преди публикуване ще Ви изпратим &lt;a href="{1}"&gt;Декларация за съгласие&lt;/a&gt; статията/студията Ви да бъде издадена; за да я получите, се изисква да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.&lt;/p&gt;
+    <value>&lt;p&gt;Запознайте се с &lt;a href="{0}"&gt;Техническите изисквания за публикуване&lt;/a&gt;, преди да изпратите ръкописа си. В официална комуникация с Вас ще влезе редактор; като последна стъпка преди публикуване ще Ви изпратим &lt;a href="{1}"&gt;Договор за публикуване&lt;/a&gt; на статията/студията Ви; за да го получите, се изисква да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.&lt;/p&gt;
 &lt;p&gt;Приеманите от редакцията файлове са с разширение .doc, .docx.&lt;/p&gt;</value>
   </data>
   <data name="ContactSection_SubTitle" xml:space="preserve">
@@ -552,7 +552,7 @@
     <value>Политика за поверителност</value>
   </data>
   <data name="HomeSubmit_SubmitButton_Description" xml:space="preserve">
-    <value>Моля, изпратете ни прикачен ръкопис и декларация със съгласие за публикуването му.</value>
+    <value>Моля, изпратете ни прикачен ръкопис и договор за публикуването му.</value>
   </data>
   <data name="HomeSubmit_SubmitButton_Label" xml:space="preserve">
     <value>Изпрати ръкопис</value>
@@ -1384,7 +1384,7 @@
     <value>Преглед</value>
   </data>
   <data name="DocumentType_Agreement" xml:space="preserve">
-    <value>Декларация</value>
+    <value>Договор</value>
   </data>
   <data name="DocumentType_Anonymized" xml:space="preserve">
     <value>Анонимизиран</value>
@@ -1624,13 +1624,13 @@
     <value>Процедура по приемане, рецензиране и публикуване на текст.</value>
   </data>
   <data name="ContactSection_PublicationAgreement_Description" xml:space="preserve">
-    <value>Преди публикуване ще Ви изпратим декларация за съгласие статията да бъде издадена.</value>
+    <value>Преди издаването на статията ще Ви изпратим договор за публикуване.</value>
   </data>
   <data name="ContactSection_Submit_Guidelines" xml:space="preserve">
     <value>Предложеният за публикуване текст се изпраща като прикачен файл към email до Редакцията на списанието.
 С Вас на този email ще влезе в комуникация редактор на списанието.
-Преди публикуване ще Ви изпратим декларация за съгласие статията/студията да бъде издадена.
-За да приемете декларацията, трябва да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.
+Преди издаването на статията/студията ще Ви изпратим договор за публикуване.
+За да приемете договора, трябва да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.
 &lt;br/&gt;
 &lt;br/&gt;
 Файлът с ръкописа трябва да е с разширение .doc или .docx.</value>
@@ -1654,16 +1654,16 @@
     <value>&lt;a href="{0}"&gt;брой {1}&lt;/a&gt; стр. &lt;a target="_blank" href="{2}"&gt;{3}&lt;/a&gt;</value>
   </data>
   <data name="PublicationAgreement_SuccessMessage" xml:space="preserve">
-    <value>Споразумението за публикуване беше успешно прикачено към Вашия ръкопис! Благодарим Ви за съдействието.</value>
+    <value>Договорът за публикуване беше успешно прикачен към Вашия ръкопис! Благодарим Ви за съдействието.</value>
   </data>
   <data name="Agreement_DifferentUser_Warning" xml:space="preserve">
-    <value>Споразумението за публикуване е поискано от потребител с имена и email, различни от записаните в досието.</value>
+    <value>Договорът за публикуване е поискан от потребител с имена и email, различни от записаните в досието.</value>
   </data>
   <data name="Email_AgreementReceived_Subject" xml:space="preserve">
-    <value>Получена декларация за публикуване</value>
+    <value>Получен договор за публикуване</value>
   </data>
   <data name="Email_Agreement_Subject" xml:space="preserve">
-    <value>Декларация за публикуване</value>
+    <value>Договор за публикуване</value>
   </data>
   <data name="Issue_DetailsPage_IssueOnlineISSN" xml:space="preserve">
     <value>Online</value>
@@ -1690,7 +1690,7 @@
     <value>Редакция на източник</value>
   </data>
   <data name="Dossier_ListHeader_HasAgreement" xml:space="preserve">
-    <value>Декларация</value>
+    <value>Договор</value>
   </data>
   <data name="Source_StartingIndexPage" xml:space="preserve">
     <value>Начална страница (по съдържание)</value>
@@ -1702,10 +1702,10 @@
     <value>Посл. промяна</value>
   </data>
   <data name="DossierEdit_Agreement" xml:space="preserve">
-    <value>Прикачете декларация за публикуване</value>
+    <value>Прикачете договор за публикуване</value>
   </data>
   <data name="DossierEdit_ConfirmDeleteAgreement" xml:space="preserve">
-    <value>Сигурни ли сте, че искате да изтриете декларацията свързана към този автор?</value>
+    <value>Сигурни ли сте, че искате да изтриете договора, свързан с този автор?</value>
   </data>
   <data name="DossierEdit_ConfirmDeleteAgreement_Title" xml:space="preserve">
     <value>Потвърждение</value>
@@ -1840,7 +1840,7 @@
     <value>Търси автори</value>
   </data>
   <data name="AuthorRemove_PublicationAgreement" xml:space="preserve">
-    <value>За да премахнете автора, първо трябва да изтриете прикачената декларация за публикуване.</value>
+    <value>За да премахнете автора, първо трябва да изтриете прикачения договор за публикуване.</value>
   </data>
   <data name="JournalDossier_DocumentUploadedFor" xml:space="preserve">
     <value>Прикачен документ от тип '{0}' за {1}.</value>
@@ -1908,6 +1908,30 @@ https://www.ilovepdf.com/</value>
   </data>
   <data name="OpenAccess_License" xml:space="preserve">
     <value>Списание ЛИнК се разпространява под лиценз &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt;. Той осигурява незабавен и безплатен достъп до съдържанието ни и позволява на всеки потребител да чете, сваля, копира, разпространява, отпечатва, търси или създава връзки към пълните текстове на статиите, да ги обхожда за индексиране, да ги използва като данни в софтуер, както и да ги преработва, адаптира, трансформира и надгражда във всякакъв носител или формат, само за некомерсиални цели и само при посочване на автора.</value>
+  </data>
+  <data name="OpenAccess_Copyright" xml:space="preserve">
+    <value>&lt;strong&gt;Авторски права.&lt;/strong&gt; Авторите запазват авторските права върху статиите си без ограничения. С подписването на &lt;a href="{0}"&gt;Договора за публикуване&lt;/a&gt; те предоставят статията на обществото под лиценз CC BY-NC 4.0.</value>
+  </data>
+  <data name="PublicationAgreement_Intro" xml:space="preserve">
+    <value>Текстът е публикуван за запознаване. Авторът за кореспонденция подписва договора на английски език в системата, след като статията бъде приета за публикуване.</value>
+  </data>
+  <data name="Agreement_NotAccepted_Warning" xml:space="preserve">
+    <value>Моля, отбележете, че сте съгласни с условията на договора!</value>
+  </data>
+  <data name="Agreement_Sign_Button" xml:space="preserve">
+    <value>Подпиши</value>
+  </data>
+  <data name="Agreement_Sign_Checkbox" xml:space="preserve">
+    <value>ПРОЧЕТОХ И СЕ СЪГЛАСЯВАМ НАПЪЛНО С УСЛОВИЯТА НА НАСТОЯЩИЯ ДОГОВОР</value>
+  </data>
+  <data name="Agreement_Sign_Note" xml:space="preserve">
+    <value>Подписаният екземпляр се съхранява като PDF на английски език. Можете да прочетете и &lt;a href="{0}"&gt;английския текст&lt;/a&gt;.</value>
+  </data>
+  <data name="PublicationAgreement_AuthorPlaceholder" xml:space="preserve">
+    <value>[имена на автора за кореспонденция]</value>
+  </data>
+  <data name="PublicationAgreement_TitlePlaceholder" xml:space="preserve">
+    <value>[заглавие на ръкописа]</value>
   </data>
   <data name="Hero_CurrentIssue_Title" xml:space="preserve">
     <value>Текущ брой</value>

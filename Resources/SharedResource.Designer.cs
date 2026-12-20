@@ -250,11 +250,47 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Споразумението за публикуване е поискано от потребител с имена и email, различни от записаните в досието..
+        ///   Looks up a localized string similar to Договорът за публикуване е поискан от потребител с имена и email, различни от записаните в досието..
         /// </summary>
         public static string Agreement_DifferentUser_Warning {
             get {
                 return ResourceManager.GetString("Agreement_DifferentUser_Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Моля, отбележете, че сте съгласни с условията на договора!.
+        /// </summary>
+        public static string Agreement_NotAccepted_Warning {
+            get {
+                return ResourceManager.GetString("Agreement_NotAccepted_Warning", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Подпиши.
+        /// </summary>
+        public static string Agreement_Sign_Button {
+            get {
+                return ResourceManager.GetString("Agreement_Sign_Button", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to ПРОЧЕТОХ И СЕ СЪГЛАСЯВАМ НАПЪЛНО С УСЛОВИЯТА НА НАСТОЯЩИЯ ДОГОВОР.
+        /// </summary>
+        public static string Agreement_Sign_Checkbox {
+            get {
+                return ResourceManager.GetString("Agreement_Sign_Checkbox", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Подписаният екземпляр се съхранява като PDF на английски език. Можете да прочетете и &lt;a href=&quot;{0}&quot;&gt;английския текст&lt;/a&gt;..
+        /// </summary>
+        public static string Agreement_Sign_Note {
+            get {
+                return ResourceManager.GetString("Agreement_Sign_Note", resourceCulture);
             }
         }
         
@@ -430,7 +466,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to За да премахнете автора, първо трябва да изтриете прикачената декларация за публикуване..
+        ///   Looks up a localized string similar to За да премахнете автора, първо трябва да изтриете прикачения договор за публикуване..
         /// </summary>
         public static string AuthorRemove_PublicationAgreement {
             get {
@@ -1042,7 +1078,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Преди публикуване ще Ви изпратим декларация за съгласие статията да бъде издадена..
+        ///   Looks up a localized string similar to Преди издаването на статията ще Ви изпратим договор за публикуване..
         /// </summary>
         public static string ContactSection_PublicationAgreement_Description {
             get {
@@ -1051,7 +1087,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Декларация за съгласие.
+        ///   Looks up a localized string similar to Договор за публикуване.
         /// </summary>
         public static string ContactSection_PublicationAgreement_Title {
             get {
@@ -1069,7 +1105,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Предложеният за публикуване текст се изпраща като прикачен файл към email до Редакцията на списанието. С Вас на този email ще влезе в комуникация редактор на списанието. Преди публикуване ще Ви изпратим декларация за съгласие статията/студията да бъде издадена. За да приемете декларацията, трябва да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата. &lt;br/&gt; &lt;br/&gt; Файлът с ръкописа трябва да е с разширение .doc или .docx..
+        ///   Looks up a localized string similar to Предложеният за публикуване текст се изпраща като прикачен файл към email до Редакцията на списанието. С Вас на този email ще влезе в комуникация редактор на списанието. Преди издаването на статията/студията ще Ви изпратим договор за публикуване. За да приемете договора, трябва да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата. &lt;br/&gt; &lt;br/&gt; Файлът с ръкописа трябва да е с разширение .doc или .docx..
         /// </summary>
         public static string ContactSection_Submit_Guidelines {
             get {
@@ -1078,7 +1114,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;Запознайте се с &lt;a href=&quot;{0}&quot;&gt;Техническите изисквания за публикуване&lt;/a&gt;, преди да изпратите ръкописа си. В официална комуникация с Вас ще влезе редактор; като последна стъпка преди публикуване ще Ви изпратим &lt;a href=&quot;{1}&quot;&gt;Декларация за съгласие&lt;/a&gt; статията/студията Ви да бъде издадена; за да я получите, се изисква да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.&lt;/p&gt; &lt;p&gt;Приеманите от редакцията файлове са с разширение .doc, .docx.&lt;/p&gt;.
+        ///   Looks up a localized string similar to &lt;p&gt;Запознайте се с &lt;a href=&quot;{0}&quot;&gt;Техническите изисквания за публикуване&lt;/a&gt;, преди да изпратите ръкописа си. В официална комуникация с Вас ще влезе редактор; като последна стъпка преди публикуване ще Ви изпратим &lt;a href=&quot;{1}&quot;&gt;Договор за публикуване&lt;/a&gt; на статията/студията Ви; за да го получите, се изисква да сте &lt;strong&gt;регистриран потребител&lt;/strong&gt; в системата.&lt;/p&gt; &lt;p&gt;Приеманите от редакцията файлове са с разширение .doc, .docx.&lt;/p&gt;.
         /// </summary>
         public static string ContactSection_SubmitDescription {
             get {
@@ -1177,7 +1213,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Декларация.
+        ///   Looks up a localized string similar to Договор.
         /// </summary>
         public static string DocumentType_Agreement {
             get {
@@ -1510,7 +1546,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Декларация.
+        ///   Looks up a localized string similar to Договор.
         /// </summary>
         public static string Dossier_ListHeader_HasAgreement {
             get {
@@ -1654,7 +1690,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Прикачете декларация за публикуване.
+        ///   Looks up a localized string similar to Прикачете договор за публикуване.
         /// </summary>
         public static string DossierEdit_Agreement {
             get {
@@ -1681,7 +1717,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Сигурни ли сте, че искате да изтриете декларацията свързана към този автор?.
+        ///   Looks up a localized string similar to Сигурни ли сте, че искате да изтриете договора, свързан с този автор?.
         /// </summary>
         public static string DossierEdit_ConfirmDeleteAgreement {
             get {
@@ -1915,7 +1951,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Декларация за публикуване.
+        ///   Looks up a localized string similar to Договор за публикуване.
         /// </summary>
         public static string Email_Agreement_Subject {
             get {
@@ -1924,7 +1960,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Получена декларация за публикуване.
+        ///   Looks up a localized string similar to Получен договор за публикуване.
         /// </summary>
         public static string Email_AgreementReceived_Subject {
             get {
@@ -2455,7 +2491,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Моля, изпратете ни прикачен ръкопис и декларация със съгласие за публикуването му..
+        ///   Looks up a localized string similar to Моля, изпратете ни прикачен ръкопис и договор за публикуването му..
         /// </summary>
         public static string HomeSubmit_SubmitButton_Description {
             get {
@@ -3850,6 +3886,15 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to &lt;strong&gt;Авторски права.&lt;/strong&gt; Авторите запазват авторските права върху статиите си без ограничения. С подписването на &lt;a href=&quot;{0}&quot;&gt;Договора за публикуване&lt;/a&gt; те предоставят статията на обществото под лиценз CC BY-NC 4.0..
+        /// </summary>
+        public static string OpenAccess_Copyright {
+            get {
+                return ResourceManager.GetString("OpenAccess_Copyright", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Списание ЛИнК предоставя незабавен отворен достъп до съдържанието си, водейки се от принципа, че свободно достъпните научни изследвания насърчават по-широкия глобален обмен на знания и сътрудничеството, като премахват финансовите бариери пред висококачествените академични изследвания. Без абонаментни такси изследванията стават достъпни за учени, институции и университети по целия свят, което ускорява иновациите, задълбоченото мислене и творчеството, тъй като изследователите могат веднага да надграждат работ [rest of string was truncated].
         /// </summary>
         public static string OpenAccess_Description {
@@ -3931,11 +3976,38 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Споразумението за публикуване беше успешно прикачено към Вашия ръкопис! Благодарим Ви за съдействието..
+        ///   Looks up a localized string similar to [имена на автора за кореспонденция].
+        /// </summary>
+        public static string PublicationAgreement_AuthorPlaceholder {
+            get {
+                return ResourceManager.GetString("PublicationAgreement_AuthorPlaceholder", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Текстът е публикуван за запознаване. Авторът за кореспонденция подписва договора на английски език в системата, след като статията бъде приета за публикуване..
+        /// </summary>
+        public static string PublicationAgreement_Intro {
+            get {
+                return ResourceManager.GetString("PublicationAgreement_Intro", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Договорът за публикуване беше успешно прикачен към Вашия ръкопис! Благодарим Ви за съдействието..
         /// </summary>
         public static string PublicationAgreement_SuccessMessage {
             get {
                 return ResourceManager.GetString("PublicationAgreement_SuccessMessage", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to [заглавие на ръкописа].
+        /// </summary>
+        public static string PublicationAgreement_TitlePlaceholder {
+            get {
+                return ResourceManager.GetString("PublicationAgreement_TitlePlaceholder", resourceCulture);
             }
         }
         

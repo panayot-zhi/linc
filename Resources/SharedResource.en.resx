@@ -316,7 +316,7 @@
 		is guided strictly by scholarly criteria, aims and objectives in the selection of texts and does not allow any form of discrimination on the grounds of race, ethnicity, religion, gender or age;
 	&lt;/li&gt;
 	&lt;li&gt;
-		abides by the journal’s copyright policy which complies with the Copyright and Neighbouring Rights Act of the Republic of Bulgaria and with the best global practices in the relevant field (see &lt;a href="/docs/publication_agreement.doc"&gt;Publication Agreement&lt;/a&gt;);
+		abides by the journal’s copyright policy which complies with the Copyright and Neighbouring Rights Act of the Republic of Bulgaria and with the best global practices in the relevant field (see &lt;a href="/publication-agreement"&gt;Publication Agreement&lt;/a&gt;);
 	&lt;/li&gt;
 	&lt;li&gt;
 		counteracts any malpractice (submissions are vetted for plagiarism; fair co-author relationships are guaranteed by requiring a co-author contribution report indicating each author’s contribution to the specific article/study; potential conflicts of interest are monitored);
@@ -415,7 +415,7 @@
     <value>Submit</value>
   </data>
   <data name="ContactSection_SubmitDescription" xml:space="preserve">
-    <value>&lt;p&gt;Please read the &lt;a href="{0}"&gt;Technical Publication Requirements&lt;/a&gt; before submitting your manuscript. An editor will be in formal communication with you, and as a final step before publishing, we will send you a &lt;a href="{1}"&gt;Declaration of Consent&lt;/a&gt; for your manuscript to be published, which requires you to be a &lt;strong&gt;registered user&lt;/strong&gt; in the system.&lt;/p&gt;
+    <value>&lt;p&gt;Please read the &lt;a href="{0}"&gt;Technical Publication Requirements&lt;/a&gt; before submitting your manuscript. An editor will be in formal communication with you, and as a final step before publishing, we will send you a &lt;a href="{1}"&gt;Publication Agreement&lt;/a&gt; for your manuscript to be published, which requires you to be a &lt;strong&gt;registered user&lt;/strong&gt; in the system.&lt;/p&gt;
 &lt;p&gt;Accepted file formats include .doc, .docx.&lt;/p&gt;</value>
   </data>
   <data name="ContactSection_SubTitle" xml:space="preserve">
@@ -1891,6 +1891,30 @@ The manuscript file must have a .doc or .docx extension.</value>
   </data>
   <data name="OpenAccess_License" xml:space="preserve">
     <value>LInC journal operates under a &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt; license. This allows for immediate free-of-charge access to our content and permits any user to read, download, copy, distribute, print, search, or link to the full texts of articles, crawl them for indexing, pass them as data to software, as well as remix, adapt, transform, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator.</value>
+  </data>
+  <data name="OpenAccess_Copyright" xml:space="preserve">
+    <value>&lt;strong&gt;Copyright.&lt;/strong&gt; Authors retain copyright in their articles without restrictions. By signing the &lt;a href="{0}"&gt;Publication Agreement&lt;/a&gt;, they license the article to the public under CC BY-NC 4.0.</value>
+  </data>
+  <data name="PublicationAgreement_Intro" xml:space="preserve">
+    <value>The text is published for information. The corresponding author signs the agreement in the system after the article has been accepted for publication.</value>
+  </data>
+  <data name="Agreement_NotAccepted_Warning" xml:space="preserve">
+    <value>Please check that you agree with the terms of this agreement!</value>
+  </data>
+  <data name="Agreement_Sign_Button" xml:space="preserve">
+    <value>Sign</value>
+  </data>
+  <data name="Agreement_Sign_Checkbox" xml:space="preserve">
+    <value>I HAVE READ AND AGREE FULLY WITH THE TERMS OF THIS AGREEMENT</value>
+  </data>
+  <data name="Agreement_Sign_Note" xml:space="preserve">
+    <value>The signed copy is stored as a PDF in English.</value>
+  </data>
+  <data name="PublicationAgreement_AuthorPlaceholder" xml:space="preserve">
+    <value>[names of the corresponding author]</value>
+  </data>
+  <data name="PublicationAgreement_TitlePlaceholder" xml:space="preserve">
+    <value>[title of the manuscript]</value>
   </data>
   <data name="Hero_CurrentIssue_Title" xml:space="preserve">
     <value>Current issue</value>
