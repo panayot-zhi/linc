@@ -267,13 +267,17 @@ public class PublicationAgreementAcceptance : TestBase
         await Assertions.Expect(agreementLink)
             .ToHaveCountAsync(1);
         var originalHref = await agreementLink.GetAttributeAsync("href");
+        var agreementUrl = new Uri(BaseUri, originalHref!).ToString();
+        var originalDownload = await headEditor.APIRequest.GetAsync(agreementUrl);
+        Assert.That(originalDownload.Status, Is.EqualTo(200));
+        var originalPdf = await originalDownload.BodyAsync();
 
         await PostAgreementAsync(page, _authorIds[_fullMatchAuthor.Names], token);
         Assert.That(await GetSwalIconAsync(page), Is.EqualTo("warning"));
 
-        await headEditor.GotoAsync(_dossiers.DetailsUrl(_dossierId));
-        Assert.That(await DossierPages.SignedAgreementLink(headEditor, _authorIds[_fullMatchAuthor.Names])
-            .GetAttributeAsync("href"), Is.EqualTo(originalHref));
+        var currentDownload = await headEditor.APIRequest.GetAsync(agreementUrl);
+        Assert.That(currentDownload.Status, Is.EqualTo(200));
+        Assert.That(await currentDownload.BodyAsync(), Is.EqualTo(originalPdf));
 
         // signing sends the signed agreement back to the author
         using var emailVerifier = new EmailVerifier(Config);
