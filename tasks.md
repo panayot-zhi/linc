@@ -20,7 +20,7 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 - [x] Add the Open Access logo (PNG from the editors): wwwroot/img/partners/Open_Access_logo.png, shown with the partner logos in _Partners.cshtml.
 
 ### Copyright
-- [ ] Delete the unused Copyright_Label resource (both .resx files and SharedResource.Designer.cs). The footer © line is already gone (630a234).
+- [x] Delete the unused Copyright_Label resource (both .resx files and SharedResource.Designer.cs). The footer © line is already gone (630a234).
 - [ ] Terms.bg.cshtml and Terms.en.cshtml, sections 9.3 and 9.5: add an exception saying published articles stay the authors' property under CC BY-NC 4.0.
 
 ### Publication Agreement
@@ -63,9 +63,15 @@ See issue #187 (application to Web of Science, 2027).
 - [x] FeaturedSection_Submit_Description (bg and en) links to the technical requirements on test.linc.uni-plovdiv.bg; use a relative /docs/... link.
 
 ### Needed from the editors
-- [ ] License icon, Open Access logo, StrikePlagiarism logo (optional).
-- [ ] Bulgarian translations: Open Access statement, no-fees text, AI policy, Publication Agreement.
+- [x] License icon, Open Access logo, StrikePlagiarism logo (optional).
+- [x] Bulgarian translations: Open Access statement, no-fees text, AI policy, Publication Agreement.
 - [x] Each team member's institution and link.
+- [ ] Terms 9.3 and 9.5 (exception for the articles), and 9.7 in bg ("електронния магазин" instead of "електронното списание").
+- [ ] Legal review of the agreement, the license texts and the terms; which language version of the agreement prevails.
+- [ ] Confirm the four corrections in the bg AI policy.
+- [ ] Confirm the place of the scope text and the topics in brackets (media studies, dialogues between the arts).
+- [ ] Svetla Cherpokova or Cherpokova-Zaharieva (as printed in issue 6).
+- [ ] Article pages: the editors ask for them from the next issue, issue #187 plans them for 2027.
 
 ## Not covered by tests
 - [ ] Changing profile names does not update linked authors: the profile page never calls the author sync, so the feature does not exist yet.

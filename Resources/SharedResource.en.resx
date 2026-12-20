@@ -442,9 +442,6 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
   <data name="ContactSection_Title" xml:space="preserve">
     <value>Submit</value>
   </data>
-  <data name="Copyright_Label" xml:space="preserve">
-    <value>All rights reserved</value>
-  </data>
   <data name="CurrentDisplayName_Label" xml:space="preserve">
     <value>Current</value>
   </data>
@@ -1893,7 +1890,7 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>Do I need to register if I would like to submit a paper?</value>
   </data>
   <data name="FaqSection_Faq3_Answer" xml:space="preserve">
-    <value>To submit a manuscript you MUST be a registered user.</value>
+    <value>No. Manuscripts are sent by email to the Editorial team of the journal. You only need to register to accept the Publication Agreement.</value>
   </data>
   <data name="OpenAccess_Title" xml:space="preserve">
     <value>Open Access</value>

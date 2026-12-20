@@ -442,9 +442,6 @@
   <data name="ContactSection_Title" xml:space="preserve">
     <value>Изпращане</value>
   </data>
-  <data name="Copyright_Label" xml:space="preserve">
-    <value>Всички права запазени</value>
-  </data>
   <data name="CurrentDisplayName_Label" xml:space="preserve">
     <value>Текущо</value>
   </data>
@@ -1891,10 +1888,10 @@
     <value>Достъпът до онлайн формата на изданието е свободен, безплатен и до целия текстови обем.</value>
   </data>
   <data name="FaqSection_Faq3_Question" xml:space="preserve">
-    <value>Нужна ли е регистрация за да публикувам ръкопис?</value>
+    <value>Нужна ли е регистрация, за да изпратя ръкопис?</value>
   </data>
   <data name="FaqSection_Faq3_Answer" xml:space="preserve">
-    <value>За да публикувате в списанието трябва да сте регистриран потребител в системата.</value>
+    <value>Не. Ръкописът се изпраща по email до Редакцията на списанието. Регистрация е нужна само за да приемете договора за публикуване.</value>
   </data>
   <data name="Reviews_Message" xml:space="preserve">
     <value>* процент на постъпилите ръкописи в редакцията спрямо одобрените/публикувани ръкописи в списанието</value>

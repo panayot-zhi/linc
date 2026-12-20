@@ -1204,15 +1204,6 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Всички права запазени.
-        /// </summary>
-        public static string Copyright_Label {
-            get {
-                return ResourceManager.GetString("Copyright_Label", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Създаване.
         /// </summary>
         public static string Create_Label {
@@ -2122,7 +2113,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to За да публикувате в списанието трябва да сте регистриран потребител в системата..
+        ///   Looks up a localized string similar to Не. Ръкописът се изпраща по email до Редакцията на списанието. Регистрация е нужна само за да приемете договора за публикуване..
         /// </summary>
         public static string FaqSection_Faq3_Answer {
             get {
@@ -2131,7 +2122,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Нужна ли е регистрация за да публикувам ръкопис?.
+        ///   Looks up a localized string similar to Нужна ли е регистрация, за да изпратя ръкопис?.
         /// </summary>
         public static string FaqSection_Faq3_Question {
             get {
