@@ -302,7 +302,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
     <value>THE AUTHOR(S):</value>
   </data>
   <data name="CodexSection_Description" xml:space="preserve">
-    <value>The publisher and the editorial team of Linguistics, Interpretation, Concepts are guided by the norms and internationally established academic publishing standards, as reflected in the documents of the &lt;a href="http://publicationethics.org/" target="_blank"&gt;Committee on Publication Ethics&lt;/a&gt;</value>
+    <value>The publisher and the editorial team of Linguistics, Interpretations, Concepts are guided by the norms and internationally established academic publishing standards, as reflected in the documents of the &lt;a href="http://publicationethics.org/" target="_blank"&gt;Committee on Publication Ethics&lt;/a&gt;</value>
   </data>
   <data name="CodexSection_Editors_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
@@ -412,7 +412,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
     <value>You have successfully confirmed your email address.</value>
   </data>
   <data name="ContactSection_Address_Location" xml:space="preserve">
-    <value>Plovdiv 4000, Plovdiv University Publishing House, King Asen St 24</value>
+    <value>Plovdiv 4000, Plovdiv University Press, 24 Tsar Asen St</value>
   </data>
   <data name="ContactSection_Address_Title" xml:space="preserve">
     <value>Publisher's address</value>
@@ -482,7 +482,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
     <value>e-mail:</value>
   </data>
   <data name="Footer_EditorsAddress_RowTwo" xml:space="preserve">
-    <value>Plovdiv 4000, Tsar Asen 24, floor 3, office 325</value>
+    <value>Plovdiv 4000, 24 Tsar Asen St, floor 3, office 325</value>
   </data>
   <data name="Footer_EditorsAddress_Title" xml:space="preserve">
     <value>&lt;span&gt;Editorial&lt;/span&gt; address</value>
@@ -497,7 +497,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
     <value>Plovdiv University Press</value>
   </data>
   <data name="Footer_PublishersAddress_RowTwo" xml:space="preserve">
-    <value>Plovdiv 4000, Tsar Asen 24</value>
+    <value>Plovdiv 4000, 24 Tsar Asen St</value>
   </data>
   <data name="Footer_PublishersAddress_Title" xml:space="preserve">
     <value>Address of the &lt;span&gt;publisher&lt;/span&gt;</value>
@@ -1131,7 +1131,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
     <value>Your account contains personal data that you have given us. This page allows you to download or delete that data.</value>
   </data>
   <data name="ManagePersonalData_PageDescription" xml:space="preserve">
-    <value>&lt;p&gt;&lt;small&gt;All personal data collected on the Page Magazine site can be downloaded and viewed in &lt;a href="http://www.google.com/search?q=json" target="_blank"&gt;machine readable format (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;
+    <value>&lt;p&gt;&lt;small&gt;All personal data collected on the website of the journal Linguistics, Interpretations, Concepts can be downloaded and viewed in &lt;a href="http://www.google.com/search?q=json" target="_blank"&gt;machine readable format (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;Site does not collect personal information other than what you provide to us. At any time, the information we hold about you can be reviewed and (see below) deleted.&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;Deletion of information required for your authentication in the system will result in &lt;b&gt;deletion of your user from the system&lt;/b&gt;.&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;&lt;b&gt;Caution! If you delete your user from the system, you will not be able to enter the site and any information associated with you will be deleted!&lt;/b&gt;&lt;/small&gt;&lt;/p&gt;</value>
@@ -1323,7 +1323,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
     <value>If you are having troubles with the email visuals &lt;a href="{0}" target="_blank"&gt;view it in a browser&lt;/a&gt;</value>
   </data>
   <data name="BaseEmailModel_FooterText" xml:space="preserve">
-    <value>Linguistics, Interpretation, Concepts magazine is published by Plovdiv University Publishing House</value>
+    <value>The journal Linguistics, Interpretations, Concepts is published by Plovdiv University Press</value>
   </data>
   <data name="Email_ConfirmEmailChange_Subject" xml:space="preserve">
     <value>Confirm changed email</value>
@@ -1353,7 +1353,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
     <value>Attach the source as PDF</value>
   </data>
   <data name="PortfolioSection_Description" xml:space="preserve">
-    <value>Browse issues of the magazine.</value>
+    <value>Browse issues of the journal.</value>
   </data>
   <data name="Create_Label" xml:space="preserve">
     <value>Create</value>

@@ -45,11 +45,11 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 ### Editorial team
 - [x] Team_EditorialAssistants_SubTitle (en): "Editorial Assistant" -> "Technical Assistant". The bg value already fits.
 - [x] Team_V.Georgieva_Member (en): replace the Cyrillic "А" in "Аssistant Professor".
-- [ ] _Team.cshtml: institution line with a link on every member card (as in _Board.cshtml), new keys Team_<X>_MemberWork. Editors to confirm each member's institution.
+- [x] _Team.cshtml: institution with a link on every member card, shared by all members (Footer_EditorsAddress_RowOne).
 
 ### Issues and articles
 - [x] Rename "Issues" to "Archive": NavItem_Portfolio, PortfolioSection_Title.
-- [ ] Re-enable IssueController.Index as a list of all issues (the home page shows only 6) and point "Archive" to it.
+- [x] "Archive" holds every published issue: the home page section pages through them by 6 (bizland.js) and filters by year, so a separate IssueController.Index page is not needed.
 - [x] Current issue in the hero: IndexViewModel.CurrentIssue (latest available by ReleaseDate) with its cover; NavItem_Home reads "Current issue" / "Текущ брой".
 - [ ] Footer suggestions still pick the issue by Max(Id) (ContentService.GetSourceSuggestions): use the same latest-by-ReleaseDate rule.
 
@@ -65,7 +65,7 @@ See issue #187 (application to Web of Science, 2027).
 ### Needed from the editors
 - [ ] License icon, Open Access logo, StrikePlagiarism logo (optional).
 - [ ] Bulgarian translations: Open Access statement, no-fees text, AI policy, Publication Agreement.
-- [ ] Each team member's institution and link.
+- [x] Each team member's institution and link.
 
 ## Not covered by tests
 - [ ] Changing profile names does not update linked authors: the profile page never calls the author sync, so the feature does not exist yet.

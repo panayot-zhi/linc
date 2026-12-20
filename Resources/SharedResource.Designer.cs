@@ -3526,7 +3526,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Всички лични данни събирани в сайтът на Списание Страница могат да бъдат изтеглени и прегледани в &lt;a href=&quot;http://www.google.com/search?q=json&quot; target=&quot;_blank&quot;&gt;машинно четим формат (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Страница не събира лична информация, различна от тази, която ни предоставяте. Във всеки един момент информацията, която пазим за Вас може да бъде прегледана и (виж по-долу) изтрита.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Изтриването на информация, задължителна за Вашата автентикация в системата ще довед [rest of string was truncated].
+        ///   Looks up a localized string similar to &lt;p&gt;&lt;small&gt;Всички лични данни, събирани в сайта на списание „Лингвистика, интерпретация, концепции“, могат да бъдат изтеглени и прегледани в &lt;a href=&quot;http://www.google.com/search?q=json&quot; target=&quot;_blank&quot;&gt;машинно четим формат (JSON)&lt;/a&gt;.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Сайтът не събира лична информация, различна от тази, която ни предоставяте. Във всеки един момент информацията, която пазим за Вас може да бъде прегледана и (виж по-долу) изтрита.&lt;/small&gt;&lt;/p&gt; &lt;p&gt;&lt;small&gt;Изтриването на информация, задължителна за Вашата авт [rest of string was truncated].
         /// </summary>
         public static string ManagePersonalData_PageDescription {
             get {
