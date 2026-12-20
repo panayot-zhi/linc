@@ -3724,6 +3724,15 @@ namespace linc.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Текущ брой.
+        /// </summary>
+        public static string NavItem_CurrentIssue {
+            get {
+                return ResourceManager.GetString("NavItem_CurrentIssue", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Прекрати редакция.
         /// </summary>
         public static string NavItem_EditModeDisable {
@@ -3742,7 +3751,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Текущ брой.
+        ///   Looks up a localized string similar to Начало.
         /// </summary>
         public static string NavItem_Home {
             get {

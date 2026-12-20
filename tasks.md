@@ -50,7 +50,7 @@ The .resx wins; the StringResources table is only a fallback for keys missing th
 ### Issues and articles
 - [x] Rename "Issues" to "Archive": NavItem_Portfolio, PortfolioSection_Title.
 - [x] "Archive" holds every published issue: the home page section pages through them by 6 (bizland.js) and filters by year, so a separate IssueController.Index page is not needed.
-- [x] Current issue in the hero: IndexViewModel.CurrentIssue (latest available by ReleaseDate) with its cover; NavItem_Home reads "Current issue" / "Текущ брой".
+- [x] Current issue in the hero: IndexViewModel.CurrentIssue (latest available by ReleaseDate) with its cover; the first menu item is NavItem_CurrentIssue ("Current issue" / "Текущ брой"), NavItem_Home stays "Home" / "Начало" for the breadcrumbs.
 - [ ] Footer suggestions still pick the issue by Max(Id) (ContentService.GetSourceSuggestions): use the same latest-by-ReleaseDate rule.
 
 ### Article page (future change, not part of the DOAJ changes)
