@@ -42,7 +42,6 @@ Terms (Terms.bg.cshtml and Terms.en.cshtml):
 - [ ] 10.2 (en): "is bears" -> "bears". The bg text already matches.
 
 Publication Agreement:
-- [ ] Use the updated English version from the editors on the page, in the PDF and in the .doc. It says "You retain ownership of all rights under copyright in all versions of the article.", without "and all rights not expressly granted in this agreement".
 - [ ] bg text, on the page and in the .doc: "договор" everywhere instead of "споразумение"; the broken sentence in section 7 ("правоприемници. във Ваш интерес"); "заявеявате, че положили"; "INTERPRETATTIONS"; the name is "Интерпретация", as on the rest of the site; the comma at the end of the site link.
 
 StrikePlagiarism:
