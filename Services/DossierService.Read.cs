@@ -165,7 +165,6 @@ namespace linc.Services
                     dossier.AssignedTo.Names :
                     string.Empty,
                 Editors = GetEditors(dossier.AssignedToId),
-                Reviewers = GetReviewers(),
 
                 Authors = dossier.Authors.Select(a => new DossierAuthorViewModel
                 {

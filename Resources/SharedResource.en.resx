@@ -264,7 +264,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
   <data name="CodexSection_Authors_Content" xml:space="preserve">
     <value>&lt;ul class="mx-2"&gt;
  &lt;li&gt;
-  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform;
+  may submit to the journal &lt;strong&gt;only their own work&lt;/strong&gt; that has not been either published in or submitted to another journal; article submissions are routinely screened for plagiarism through the &lt;a href="https://e-portal.uni-plovdiv.bg/profile/dashboard" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform;
  &lt;/li&gt;
  &lt;li&gt;
   must have formatted their text in accordance with the LinC Guidelines for Authors;
@@ -328,7 +328,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
 		abides by the journal’s copyright policy which complies with the Copyright and Neighbouring Rights Act of the Republic of Bulgaria and with the best global practices in the relevant field (see &lt;a href="/publication-agreement"&gt;Publication Agreement&lt;/a&gt;);
 	&lt;/li&gt;
 	&lt;li&gt;
-		counteracts any malpractice (submissions are vetted for plagiarism through the &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform; fair co-author relationships are guaranteed by requiring a co-author contribution report indicating each author’s contribution to the specific article/study; potential conflicts of interest are monitored);
+		counteracts any malpractice (submissions are vetted for plagiarism through the &lt;a href="https://e-portal.uni-plovdiv.bg/profile/dashboard" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform; fair co-author relationships are guaranteed by requiring a co-author contribution report indicating each author’s contribution to the specific article/study; potential conflicts of interest are monitored);
 	&lt;/li&gt;
 	&lt;li&gt;
 		ensures the verifiability of the work done in the process of accepting, reviewing and publishing texts;
@@ -1448,9 +1448,6 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
   <data name="DossierEdit_AssignEditor_Prompt" xml:space="preserve">
     <value>Choose assignee for this dossier</value>
   </data>
-  <data name="DossierEdit_Reviewer_Prompt" xml:space="preserve">
-    <value>Choose reviewer</value>
-  </data>
   <data name="DossierStatus_Accepted" xml:space="preserve">
     <value>Accepted for print</value>
   </data>
@@ -1532,9 +1529,6 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
   <data name="DossierEdit_ReviewerLastName" xml:space="preserve">
     <value>Reviewer - last name</value>
   </data>
-  <data name="DossierEdit_Reviewers" xml:space="preserve">
-    <value>Reviewers</value>
-  </data>
   <data name="Dossier_BackToDetails_Label" xml:space="preserve">
     <value>Back to details</value>
   </data>
@@ -1599,7 +1593,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
     <value>The journal is funded by Paisii Hilendarski University of Plovdiv, and is published by Plovdiv University Press.</value>
   </data>
   <data name="AboutSection_Goals_Description" xml:space="preserve">
-    <value>LInC publishes research articles in &lt;strong&gt;Linguistics&lt;/strong&gt; (theory, history and sociology of language), &lt;strong&gt;Literature&lt;/strong&gt; (literary theory and history, comparative studies, dialogues between the arts), &lt;strong&gt;Education&lt;/strong&gt; (strategies and practices in teaching language, literature and the humanities) and &lt;strong&gt;Culture&lt;/strong&gt; (cultural and media studies), as well as &lt;strong&gt;Academic book reviews&lt;/strong&gt; in these fields.</value>
+    <value>LInC publishes research articles in &lt;strong&gt;Linguistics&lt;/strong&gt;, &lt;strong&gt;Literature&lt;/strong&gt;, &lt;strong&gt;Education&lt;/strong&gt; and &lt;strong&gt;Culture&lt;/strong&gt;, as well as &lt;strong&gt;Academic book reviews&lt;/strong&gt;.</value>
   </data>
   <data name="AboutSection_Mission_Description" xml:space="preserve">
     <value>The journal provides a platform for researchers with different methods and approaches, belonging to different generations and identifying with different cultural traditions and contexts.</value>
@@ -1623,7 +1617,7 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
     <value>The journal accepts publications in Bulgarian and English. They can be of interest to specialists in various branches of the humanities. The journal is and will remain &lt;a href="https://www.openaccess.nl/en" target="_blank"&gt;Open Access&lt;/a&gt;: all of its content is freely available to everyone immediately upon publication.</value>
   </data>
   <data name="FeaturedSection_Review_Description" xml:space="preserve">
-    <value>Every manuscript is first checked for plagiarism through the &lt;a href="https://strikeplagiarism.com/" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform. In the event of initial approval editors will delete any personal information and send the manuscript to two anonymous reviewers who are experts in the area of the research.</value>
+    <value>Every manuscript is first checked for plagiarism through the &lt;a href="https://e-portal.uni-plovdiv.bg/profile/dashboard" target="_blank"&gt;StrikePlagiarism&lt;/a&gt; platform. In the event of initial approval editors will delete any personal information and send the manuscript to two anonymous reviewers who are experts in the area of the research.</value>
   </data>
   <data name="FeaturedSection_Team_Description" xml:space="preserve">
     <value>The members of the editorial team are full professors and associate professors from the &lt;a href="https://uni-plovdiv.bg/en/pages/index/41" target="_blank"&gt;Faculty of Philology at Paisii Hilendarski University of Plovdiv&lt;/a&gt;. The members of the Editorial Board are renowned researchers from various countries and scientific organisations.</value>
@@ -1881,7 +1875,7 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>List of indexes</value>
   </data>
   <data name="Welcome_Description" xml:space="preserve">
-    <value>An open access journal with double-blind peer review in linguistics, literature, education and culture. Published twice a year, in January and June, in Bulgarian and English.</value>
+    <value>An open access, double-blind peer review journal in linguistics, literature, education and culture, published in Bulgarian and English twice a year – in January and June.</value>
   </data>
   <data name="FaqSection_Faq1_Question" xml:space="preserve">
     <value>How many issues come out every year?</value>
@@ -1908,7 +1902,7 @@ The manuscript file must have a .doc or .docx extension.</value>
     <value>&lt;strong&gt;Open Access.&lt;/strong&gt; LInC journal is and will remain &lt;span&gt;Open Access&lt;/span&gt;.</value>
   </data>
   <data name="OpenAccess_Description" xml:space="preserve">
-    <value>LInC journal provides immediate open access to its content on the principle that making research freely available to readers supports a greater global exchange of knowledge and fosters collaboration by removing financial barriers to high-quality academic research. By eliminating subscription paywalls, research becomes accessible to academics, institutions, and universities worldwide, thus accelerating innovation, insightful thinking and creativity, as researchers can build upon each other’s work instantly without delays or administrative hurdles. We &lt;strong&gt;L&lt;/strong&gt;ink researchers, we &lt;strong&gt;IN&lt;/strong&gt;spire inquisitive minds, we &lt;strong&gt;C&lt;/strong&gt;onnect language and literature enthusiasts.</value>
+    <value>LInC journal provides immediate open access to its content on the principle that making research freely available to readers supports a greater global exchange of knowledge and, by removing financial barriers, fosters collaboration in high-quality academic research. By eliminating subscription paywalls, research becomes accessible to academics, institutions, and universities worldwide, thus accelerating innovation, insightful thinking and creativity, as researchers can build upon each other’s work instantly without delays or administrative hurdles. We &lt;strong&gt;L&lt;/strong&gt;ink researchers, we &lt;strong&gt;IN&lt;/strong&gt;spire inquisitive minds, we &lt;strong&gt;C&lt;/strong&gt;onnect language and literature enthusiasts.</value>
   </data>
   <data name="OpenAccess_License" xml:space="preserve">
     <value>&lt;strong&gt;License.&lt;/strong&gt; LInC journal operates under a &lt;a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener"&gt;Creative Commons CC BY-NC 4.0&lt;/a&gt; license. This allows for immediate free-of-charge access to our content and permits any user to read, download, copy, distribute, print, search, or link to the full texts of articles, crawl them for indexing, pass them as data to software, as well as remix, adapt, transform, and build upon the material in any medium or format for noncommercial purposes only, and only so long as attribution is given to the creator.</value>

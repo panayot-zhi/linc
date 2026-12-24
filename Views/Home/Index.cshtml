@@ -17,42 +17,37 @@
     <!-- ======= Hero Section ======= -->
     <section id="hero" class="d-flex align-items-center hero-@currentCulture">
 
-        @* top strip of the hero: call for papers on the left (hidden when Hero_CallForPapers is empty), Open Access and license badges on the right *@
-        <div class="hero-badges">
-            <div class="container">
-                @if (!string.IsNullOrWhiteSpace(HtmlLocalizer["Hero_CallForPapers"].Value))
-                {
-                    <p class="hero-call-for-papers">
-                        <i class="bx bxs-megaphone"></i>
-                        <span>@HtmlLocalizer["Hero_CallForPapers"]</span>
-                    </p>
-                }
-                <partial name="_AccessBadges" />
-            </div>
-        </div>
-
         <div class="container" data-aos="zoom-out" data-aos-delay="100">
 
             @* TODO: можем ли да регистрираме линк.uni-plovdiv.bg *@
 
             <div class="row align-items-center">
 
-                @if (currentIssue != null)
-                {
-                    var issueLabel = IIssueService.DisplayIssueLabelInformation(currentIssue.IssueNumber, currentIssue.ReleaseYear);
+                @* the latest published issue; the license and Open Access badges are above the left edge of its cover;
+                   the cover is hidden on small screens, where the button leads to it *@
+                <div class="@(currentIssue != null ? "col-lg-5" : "col-12") hero-current-issue">
+                    <div class="hero-current-issue-cover">
+                        <div class="hero-current-issue-header">
+                            <partial name="_AccessBadges" />
+                            @if (currentIssue != null)
+                            {
+                                <span class="hero-current-issue-label d-none d-lg-block">@HtmlLocalizer["Hero_CurrentIssue_Title"]</span>
+                            }
+                        </div>
+                        @if (currentIssue != null)
+                        {
+                            var issueLabel = IIssueService.DisplayIssueLabelInformation(currentIssue.IssueNumber, currentIssue.ReleaseYear);
 
-                    @* the latest published issue; the cover is hidden on small screens, where the button leads to it *@
-                    <div class="col-lg-5 d-none d-lg-flex hero-current-issue">
-                        <span class="hero-current-issue-label">@HtmlLocalizer["Hero_CurrentIssue_Title"]</span>
-                        <a asp-controller="Issue" asp-action="Details" asp-route-id="@currentIssue.Id">
-                            <img src="@Url.Action("LoadIssueDocument", "Document", new { issueId = currentIssue.Id, documentId = currentIssue.CoverPageId })"
-                                 class="img-fluid" alt="@HtmlLocalizer["Issue_Zoom_Label", issueLabel]">
-                        </a>
-                        <span class="hero-current-issue-caption">
-                            @HtmlLocalizer["Issue_Number_Label"] @currentIssue.IssueNumber · @currentIssue.ReleaseDate.ToString("MMMM yyyy")
-                        </span>
+                            <a class="d-none d-lg-block" asp-controller="Issue" asp-action="Details" asp-route-id="@currentIssue.Id">
+                                <img src="@Url.Action("LoadIssueDocument", "Document", new { issueId = currentIssue.Id, documentId = currentIssue.CoverPageId })"
+                                     class="img-fluid" alt="@HtmlLocalizer["Issue_Zoom_Label", issueLabel]">
+                            </a>
+                            <span class="hero-current-issue-caption d-none d-lg-block">
+                                @HtmlLocalizer["Issue_Number_Label"] @currentIssue.IssueNumber · @currentIssue.ReleaseDate.ToString("MMMM yyyy")
+                            </span>
+                        }
                     </div>
-                }
+                </div>
 
                 <div class="@(currentIssue != null ? "col-lg-7 ps-lg-5" : "col-12") hero-welcome">
                     <p class="hero-eyebrow">@HtmlLocalizer["Hero_Eyebrow"]</p>
@@ -72,6 +67,17 @@
                         @* <a href="https://www.youtube.com/watch?v=ouH107WFcQk" class="glightbox btn-watch-video"><i class="bi bi-play-circle"></i><span>@HtmlLocalizer["WatchVideo_Message"]</span></a> *@
                     </div>
                 </div>
+
+                @* below both the cover and the buttons; hidden when Hero_CallForPapers is empty *@
+                @if (!string.IsNullOrWhiteSpace(HtmlLocalizer["Hero_CallForPapers"].Value))
+                {
+                    <div class="col-12">
+                        <p class="hero-call-for-papers">
+                            <i class="bx bxs-megaphone"></i>
+                            <span>@HtmlLocalizer["Hero_CallForPapers"]</span>
+                        </p>
+                    </div>
+                }
             </div>
         </div>
     </section><!-- End Hero -->

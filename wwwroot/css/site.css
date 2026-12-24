@@ -419,33 +419,7 @@ section#testimonials {
     background-repeat: repeat-y;
 }
 
-/* top strip of the hero: call for papers on the left, Open Access and license badges on the right */
-#hero .hero-badges {
-    position: absolute;
-    top: 24px;
-    left: 0;
-    right: 0;
-    z-index: 2;
-}
-
-#hero .hero-badges .container {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 24px;
-}
-
-#hero .access-badges {
-    margin-left: auto;
-    flex-shrink: 0;
-}
-
-#hero .hero-badges img {
-    height: 40px;
-    width: auto;
-}
-
-/* small screens: the strip joins the normal flow above the welcome text, call for papers on top, badges right below it */
+/* small screens: the badges come above the welcome text */
 @media (max-width: 991.98px) {
     #hero {
         flex-direction: column;
@@ -455,34 +429,12 @@ section#testimonials {
         padding: 24px 0 40px 0;
     }
 
-    #hero .hero-badges {
-        position: relative;
-        top: auto;
-        width: 100%;
+    #hero .hero-current-issue {
         margin-bottom: 32px;
-    }
-
-    #hero .hero-badges .container {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 16px;
-    }
-
-    #hero .hero-call-for-papers {
-        margin: 0;
-        width: 100%;
-    }
-
-    #hero .access-badges {
-        align-self: flex-end;
-    }
-
-    #hero .hero-badges img {
-        height: 32px;
     }
 }
 
-/* welcome text: eyebrow line, journal name, short description, call for papers */
+/* welcome text: eyebrow line, journal name, short description, buttons; the call for papers is below it and the cover */
 #hero .hero-eyebrow {
     font-size: 14px;
     font-weight: 700;
@@ -500,7 +452,7 @@ section#testimonials {
     display: flex;
     align-items: center;
     gap: 10px;
-    margin: 0 auto 0 0;
+    margin: 32px 0 0 0;
     padding: 8px 16px;
     text-align: left;
     background: rgba(255, 255, 255, 0.75);
@@ -514,11 +466,58 @@ section#testimonials {
     line-height: 1.2;
 }
 
-/* cover of the latest published issue, left of the welcome text; display comes from d-none d-lg-flex */
+/* left of the welcome text: the latest published issue, the badges above the left edge of its cover */
 #hero .hero-current-issue {
+    display: flex;
+    justify-content: center;
+}
+
+/* as wide as the cover, so the header above lines up with its edges */
+#hero .hero-current-issue-cover {
+    display: flex;
     flex-direction: column;
     align-items: center;
     gap: 12px;
+    max-width: 100%;
+}
+
+#hero .hero-current-issue-header {
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+@media (min-width: 992px) {
+    /* grows with its content on low screens */
+    #hero {
+        height: auto;
+        min-height: 75vh;
+        padding: 32px 0;
+    }
+
+    /* the cover starts at the left edge of the call for papers below it, also while it grows on hover */
+    #hero .hero-current-issue {
+        justify-content: flex-start;
+    }
+
+    #hero .hero-current-issue-cover > a {
+        align-self: flex-start;
+    }
+
+    #hero .hero-current-issue-cover > a img {
+        transform-origin: left center;
+    }
+
+    #hero .access-badges {
+        gap: 10px;
+    }
+
+    #hero .access-badges img {
+        width: 72px;
+        height: auto;
+    }
 }
 
 #hero .hero-current-issue-label {
@@ -526,18 +525,19 @@ section#testimonials {
     font-weight: 700;
     letter-spacing: 1px;
     text-transform: uppercase;
-    padding: 6px 18px;
+    padding: 6px 12px;
+    white-space: nowrap;
     background: #e7f1fd;
     color: #106eea;
 }
 
-#hero .hero-current-issue img {
+#hero .hero-current-issue-cover > a img {
     max-height: 50vh;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
     transition: transform 0.3s;
 }
 
-#hero .hero-current-issue a:hover img {
+#hero .hero-current-issue-cover > a:hover img {
     transform: scale(1.03);
 }
 

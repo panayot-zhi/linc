@@ -60,9 +60,6 @@ namespace linc.Models.ViewModels.Dossier
         [Display(Name = "DossierEdit_Editors", ResourceType = typeof(Resources.SharedResource))]
         public List<SelectListItem> Editors { get; set; }
 
-        [Display(Name = "DossierEdit_Reviewers", ResourceType = typeof(Resources.SharedResource))]
-        public List<SelectListItem> Reviewers { get; set; }
-
 
         public ApplicationDocument Original =>
             _documents.FirstOrDefault(x => x.DocumentType == ApplicationDocumentType.Original);
