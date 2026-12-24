@@ -6,72 +6,52 @@ Text changes go into both Resources/SharedResource.resx (bg) and Resources/Share
 Keys shown with contenteditable-for (Welcome_Description, FAQ, contact guidelines) are also in the .resx files.
 The .resx wins; the StringResources table is only a fallback for keys missing there, and edit mode is disabled.
 
-### License (CC BY-NC-ND 4.0 -> CC BY-NC 4.0)
-- [x] Add the license icon (PNG from the editors): wwwroot/img/CC_BY-NC.png, and CC_BY-NC-ND.png for the older issues.
-- [x] Partial Views/Shared/_License.cshtml (linked badge, SiteConstant.LicenseUrl) is rendered in the footer of _Layout and in _About; Views/Shared/_AccessBadges.cshtml (Open Access + license) in the hero and under the details box in Issue/Details. Still to add on the article page once it exists.
-- [x] AboutSection_Footer_RowThree: BY-NC-ND -> BY-NC, linked to the license page.
-- [x] Views/Shared/Pdfs/Agreement.cshtml: license name and both URLs by-nc-nd -> by-nc.
-- [x] wwwroot/docs/en/publication_agreement.doc names BY-NC; wwwroot/docs/bg/publication_agreement.doc has the same text as Views/Shared/Agreement/_Text.bg.cshtml.
-- [x] Issues 1-6 keep BY-NC-ND, as printed in them; later issues are BY-NC (SiteConstant.PreviousLicenseLastIssueNumber, used by _License.cshtml in Issue/Details). No License field in the database.
-
-### Open Access
-- [x] Partial _OpenAccess.cshtml in the first panel of the Code of Ethics, "The journal" (_Codex.cshtml), closed by default; /#codex-linc opens it (also #codex-team, #codex-author, #codex-reviewer), linked from the footer and the Open Access logo, keys OpenAccess_Title, OpenAccess_Lead, OpenAccess_Description, OpenAccess_License (text from point 2 of issue #182). The bg text is the one from the editors, with "отворен" instead of "свободен" as on the rest of the site. In OpenAccess_Description (en) the sentence about financial barriers is the earlier version from the issue: the newer one is not grammatical.
-- [x] AboutSection_Publish_Description: content is free for everyone (not only registered users) and may be used for other lawful noncommercial purposes (as the license says).
-- [x] Add the Open Access logo (PNG from the editors): wwwroot/img/partners/Open_Access_logo.png, shown with the partner logos in _Partners.cshtml.
-
-### Copyright
-- [x] Delete the unused Copyright_Label resource (both .resx files and SharedResource.Designer.cs). The footer © line is already gone (630a234).
-- [ ] Terms.bg.cshtml and Terms.en.cshtml, sections 9.3 and 9.5: add an exception saying published articles stay the authors' property under CC BY-NC 4.0.
-
 ### Publication Agreement
-- [x] Public page HomeController.PublicationAgreement at /publication-agreement, in the user's language. The text is in Views/Shared/Agreement/_Text.bg.cshtml and _Text.en.cshtml. The old address /docs/publication_agreement.doc redirects to it.
-- [x] The signing page sent by email (dossier/{id}/agreement, Views/Dossier/Agreement.cshtml) uses the same text in the user's language.
-- [x] The agreement invitation is sent in the author's language: the preferred language of their account, or the dossier language (DossierService.SendAgreementInvitationAsync).
 - [ ] When an editor uploads a signed agreement, the confirmation to the author is still in the editor's language (see the todo in DossierService.SaveAgreementAsync).
-- [x] The signed PDF is in the language of the page the author signs. The pages and the PDF render the same text (Views/Shared/Agreement); the .doc files must be kept the same by hand.
-- [x] Copyright statement with a link to the page in _OpenAccess.cshtml (OpenAccess_Copyright). Links from _Contact.cshtml, Newsletter/_Submit.cshtml, CodexSection_Editors_Content and the footer's "Guidelines & Policies".
-- [x] The bg name is "Договор за публикуване" everywhere (site, dossier screens, emails).
-
-### Code of Ethics
-- [x] No-fees (APC) statement: CodexSection_Fees in the same panel of _Codex.cshtml, after the Open Access statement (text from point 6 of issue #182, bg text from the editors).
-- [x] AI policy: CodexSection_AI_Content, the last item of "The journal" panel (text from point 8 of issue #182; the bg text is from the editors with four corrections).
-
-### StrikePlagiarism
-- [x] CodexSection_Authors_Content and the plagiarism point in CodexSection_Editors_Content name the platform, linked to https://strikeplagiarism.com/ (the panel address from issue #182 is only a sign-in form).
-- [x] Also in FeaturedSection_Review_Description and Procedure.bg.cshtml / Procedure.en.cshtml.
-- [x] The AI policy names "plagiarism analysis" without the platform: the text of the editors is kept as it is.
-- [x] StrikePlagiarism logo in _Partners.cshtml.
-
-### Editorial team
-- [x] Team_EditorialAssistants_SubTitle (en): "Editorial Assistant" -> "Technical Assistant". The bg value already fits.
-- [x] Team_V.Georgieva_Member (en): replace the Cyrillic "А" in "Аssistant Professor".
-- [x] _Team.cshtml: institution with a link on every member card, shared by all members (Footer_EditorsAddress_RowOne).
 
 ### Issues and articles
-- [x] Rename "Issues" to "Archive": NavItem_Portfolio, PortfolioSection_Title.
-- [x] "Archive" holds every published issue: the home page section pages through them by 6 (bizland.js) and filters by year, so a separate IssueController.Index page is not needed.
-- [x] Current issue in the hero: IndexViewModel.CurrentIssue (latest available by ReleaseDate) with its cover; the first menu item is NavItem_CurrentIssue ("Current issue" / "Текущ брой"), NavItem_Home stays "Home" / "Начало" for the breadcrumbs.
 - [ ] Footer suggestions still pick the issue by Max(Id) (ContentService.GetSourceSuggestions): use the same latest-by-ReleaseDate rule.
 
 ### Article page (future change, not part of the DOAJ changes)
 See issue #187 (application to Web of Science, 2027).
 
-### Scope
-- [x] Linguistics, Literature, Education, Culture, Academic book reviews: AboutSection_Goals_Description regrouped under the five areas (editors to confirm keeping media studies and dialogues between the arts); home page meta keywords from HomeIndex_Keywords. Welcome_Description has no scope text.
+### Changes after the editors' answers (24.12.2026)
 
-### Other
-- [x] FeaturedSection_Submit_Description (bg and en) links to the technical requirements on test.linc.uni-plovdiv.bg; use a relative /docs/... link.
+Home page, current issue:
+- [ ] Move the Open Access and license icons to the left of the cover.
+- [ ] Move "Покана за публикуване" / "Call for papers" under the cover.
+- [ ] Number of editors: 2 editors-in-chief, 4 editors.
+- [ ] Welcome_Description, new text:
+  - bg: Научно списание в областта на лингвистиката, литературата, образованието и културата със свободен достъп. Излиза два пъти годишно – през януари и юни, на български и английски език. Ръкописите подлежат на двойно анонимно рецензиране.
+  - en: An open access, double-blind peer review journal in linguistics, literature, education and culture, published in Bulgarian and English twice a year – in January and June.
 
-### Needed from the editors
-- [x] License icon, Open Access logo, StrikePlagiarism logo (optional).
-- [x] Bulgarian translations: Open Access statement, no-fees text, AI policy, Publication Agreement.
-- [x] Each team member's institution and link.
-- [ ] Terms 9.3 and 9.5 (exception for the articles), and 9.7 in bg ("електронния магазин" instead of "електронното списание").
-- [ ] Legal review of the agreement, the license texts and the terms; which language version of the agreement prevails.
-- [ ] Confirm the four corrections in the bg AI policy.
-- [ ] Confirm the place of the scope text and the topics in brackets (media studies, dialogues between the arts).
-- [ ] Svetla Cherpokova or Cherpokova-Zaharieva (as printed in issue 6).
-- [ ] Article pages: the editors ask for them from the next issue, issue #187 plans them for 2027.
+Open Access:
+- [ ] bg: "отворен достъп" -> "свободен достъп" wherever it means access to the journal, also "отвореният достъп": CodexSection_Fees, AboutSection_Publish_Description, FeaturedSection_International_Description, Welcome_Description, OpenAccess_Title, OpenAccess_Lead, OpenAccess_Description, Views/Shared/Agreement/_Footnote.bg.cshtml and the bg .doc. English stays "open access".
+- [ ] OpenAccess_Description (en), the first sentence: LInC journal provides immediate open access to its content on the principle that making research freely available to readers supports a greater global exchange of knowledge and, by removing financial barriers, fosters collaboration in high-quality academic research.
+- [ ] OpenAccess_License: check that it says "any user" / "всеки потребител".
+
+Terms (Terms.bg.cshtml and Terms.en.cshtml):
+- [ ] Delete 9.3 and renumber 9.4-9.8 to 9.3-9.7. No other section refers to them.
+- [ ] Old 9.7, new 9.6 (bg): "електронния магазин" -> "електронното списание".
+- [ ] 2.2, new text:
+  - bg: 2.2. Част от Услугите на интернет страницата LINC.UNI-PLOVDIV.BG се предоставят на всички ПОТРЕБИТЕЛИ, без да е необходима предварителна регистрация. Такива са, без да се ограничават до: достъп до и използване, при спазване правилата на настоящите Общи условия, на разнообразни информационни ресурси, достъпни посредством интернет страницата LINC.UNI-PLOVDIV.BG в секции „Текущ брой“, „За списанието“, „Автори“, „Етичен кодекс“, „Архив“, „Екип“, достъп до съдържанието на отделните статии, публикувани в различни броеве на списанието, условията, процедурите и техническите изисквания за приемане, рецензиране и публикуване на текст в списанието, както и други услуги, предоставяни на нерегистрирани ПОТРЕБИТЕЛИ чрез интернет страницата LINC.UNI-PLOVDIV.BG.
+  - en: 2.2. Some of the services on the webpage LINC.UNI-PLOVDIV.BG are available to all USERS without the need for prior registration. These include but are not limited to: accessing and using, adhering to these General Terms and Conditions, various information resources accessible through the LINC.UNI-PLOVDIV.BG webpage, in the “Current Issue”, “About”, “Authors”, “Code of Ethics”, “Archive”, “Editorial Team” sections, accessing the content of individual articles published in various issues of the journal, the terms and conditions, procedures, and technical requirements for submission, review, and publication of texts in the journal, as well as other services available to unregistered USERS through the LINC.UNI-PLOVDIV.BG webpage.
+- [ ] Old 9.5, new 9.4, new text:
+  - bg: 9.4. Правата на интелектуална собственост върху обектите на интелектуална собственост, включително текстовете на интернет страницата, мултимедийното и визуалното съдържание, графичния дизайн и оформлението, търговските марки и брандирането, базите данни и компилациите, софтуера и техническата инфраструктура, разположени на интернет страницата LINC.UNI-PLOVDIV.BG, са обект на закрила съгласно Закона за авторското право и сродните му права и/или Закона за марките и географските означения, принадлежат на Пловдивския университет или на съответно указаното лице, преотстъпило правото на ползване на Пловдивския университет, и не могат да бъдат използвани в нарушение на действащото законодателство.
+  - en: 9.4. The intellectual property rights over objects of intellectual property, including the Website Copy, Multimedia and Visuals, Graphic Design and Layout, Trademarks and Branding, Databases and Compilations, Software and Technical Infrastructure, located on the webpage LINC.UNI-PLOVDIV.BG, are subject to protection under the Copyright and Related Rights Act and/or the Trademarks and Geographical Indications Act, belong to Plovdiv University or the respective indicated person who has transferred the right of use to Plovdiv University, and may not be used in violation of the applicable legislation.
+- [ ] 10.2 (en): "is bears" -> "bears". The bg text already matches.
+
+Publication Agreement:
+- [ ] Use the updated English version from the editors on the page, in the PDF and in the .doc. It says "You retain ownership of all rights under copyright in all versions of the article.", without "and all rights not expressly granted in this agreement".
+- [ ] bg text, on the page and in the .doc: "договор" everywhere instead of "споразумение"; the broken sentence in section 7 ("правоприемници. във Ваш интерес"); "заявеявате, че положили"; "INTERPRETATTIONS"; the name is "Интерпретация", as on the rest of the site; the comma at the end of the site link.
+
+StrikePlagiarism:
+- [ ] Replace https://strikeplagiarism.com/ with https://e-portal.uni-plovdiv.bg/profile/dashboard in both .resx files, Procedure.bg.cshtml, Procedure.en.cshtml and _Partners.cshtml. It is there to show reviewers of the site what the journal checks with, not for readers.
+
+Scope:
+- [ ] AboutSection_Goals_Description, without the topics in brackets:
+  - bg: ЛИнК публикува научни статии в областта на **лингвистиката**, **литературата**, **образованието** и **културата**, както и **рецензии на академични книги**.
+  - en: LInC publishes research articles in **Linguistics**, **Literature**, **Education** and **Culture**, as well as **Academic book reviews**.
 
 ## Not covered by tests
 - [ ] Changing profile names does not update linked authors: the profile page never calls the author sync, so the feature does not exist yet.
