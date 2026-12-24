@@ -66,7 +66,7 @@ namespace linc.Areas.Identity.Pages.Account.Manage
                 WriteIndented = true
             };
 
-            Response.Headers.Add("Content-Disposition", "attachment; filename=PersonalData.json");
+            Response.Headers.ContentDisposition = "attachment; filename=PersonalData.json";
             return new FileContentResult(JsonSerializer.SerializeToUtf8Bytes(personalData, jsonSerializerSettings), 
                 "application/json");
         }

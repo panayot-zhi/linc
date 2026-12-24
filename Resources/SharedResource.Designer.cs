@@ -1816,15 +1816,6 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Изберете рецензент.
-        /// </summary>
-        public static string DossierEdit_Reviewer_Prompt {
-            get {
-                return ResourceManager.GetString("DossierEdit_Reviewer_Prompt", resourceCulture);
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Рецензент - email.
         /// </summary>
         public static string DossierEdit_ReviewerEmail {
@@ -1875,15 +1866,6 @@ namespace linc.Resources {
         public static string DossierEdit_ReviewerLastName_Required {
             get {
                 return ResourceManager.GetString("DossierEdit_ReviewerLastName_Required", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Рецензенти.
-        /// </summary>
-        public static string DossierEdit_Reviewers {
-            get {
-                return ResourceManager.GetString("DossierEdit_Reviewers", resourceCulture);
             }
         }
         

@@ -88,23 +88,6 @@ namespace linc.Services
             return GetCurrentUser()?.GetUserId();
         }
 
-        private List<SelectListItem> GetReviewers()
-        {
-            var selectList = new List<SelectListItem>()
-            {
-                new(_localizationService["DossierEdit_Reviewer_Prompt"].Value, string.Empty)
-            };
-
-            var reviewers = _context.Users
-                .Where(x => x.IsReviewer)
-                .Select(x => new SelectListItem(x.Names, x.Id))
-                .ToList();
-
-            selectList.AddRange(reviewers);
-
-            return selectList;
-        }
-
         private List<SelectListItem> GetEditors(string assigneeId)
         {
             var editors = _context.GetAllByRole(HelperFunctions.ToScreamingSnakeCase(SiteRole.Editor.ToString()));
@@ -129,18 +112,8 @@ namespace linc.Services
                 user = await _applicationUserStore.FindUserByNamesAsync(inputFirstName, inputLastName);
             }
 
-            if (user is null)
-            {
-                return null;
-            }
-
-            _context.Users.Attach(user);
-
-            user.IsReviewer = true;
-
-            await _context.SaveChangesAsync();
-
-            return user.Id;
+            // the review itself links the user as a reviewer (ApplicationDossierReview.ReviewerId)
+            return user?.Id;
         }
     }
 }

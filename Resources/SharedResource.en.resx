@@ -1448,9 +1448,6 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
   <data name="DossierEdit_AssignEditor_Prompt" xml:space="preserve">
     <value>Choose assignee for this dossier</value>
   </data>
-  <data name="DossierEdit_Reviewer_Prompt" xml:space="preserve">
-    <value>Choose reviewer</value>
-  </data>
   <data name="DossierStatus_Accepted" xml:space="preserve">
     <value>Accepted for print</value>
   </data>
@@ -1531,9 +1528,6 @@ All submissions undergo rigorous screening, including advanced AI-detection and 
   </data>
   <data name="DossierEdit_ReviewerLastName" xml:space="preserve">
     <value>Reviewer - last name</value>
-  </data>
-  <data name="DossierEdit_Reviewers" xml:space="preserve">
-    <value>Reviewers</value>
   </data>
   <data name="Dossier_BackToDetails_Label" xml:space="preserve">
     <value>Back to details</value>

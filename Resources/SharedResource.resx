@@ -1449,9 +1449,6 @@
   <data name="DossierEdit_AssignEditor_Prompt" xml:space="preserve">
     <value>Изберете редактор за досието</value>
   </data>
-  <data name="DossierEdit_Reviewer_Prompt" xml:space="preserve">
-    <value>Изберете рецензент</value>
-  </data>
   <data name="DossierStatus_Accepted" xml:space="preserve">
     <value>Приет за печат</value>
   </data>
@@ -1532,9 +1529,6 @@
   </data>
   <data name="DossierEdit_ReviewerLastName" xml:space="preserve">
     <value>Рецензент - фамилия</value>
-  </data>
-  <data name="DossierEdit_Reviewers" xml:space="preserve">
-    <value>Рецензенти</value>
   </data>
   <data name="Dossier_BackToDetails_Label" xml:space="preserve">
     <value>Назад към преглед</value>
