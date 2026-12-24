@@ -124,7 +124,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to „Лингвистика, интерпретация, концепции“ публикува научни статии в областта на &lt;strong&gt;лингвистиката&lt;/strong&gt; (теория, история и социология на езика), &lt;strong&gt;литературата&lt;/strong&gt; (теория и история на литературата, компаративистика, диалози между изкуствата), &lt;strong&gt;образованието&lt;/strong&gt; (стратегии и практики в обучението по език, литература и хуманитарни дисциплини) и &lt;strong&gt;културата&lt;/strong&gt; (културологични и медийни изследвания), както и &lt;strong&gt;рецензии за академични книги&lt;/strong&gt; в тези области..
+        ///   Looks up a localized string similar to ЛИнК публикува научни статии в областта на &lt;strong&gt;лингвистиката&lt;/strong&gt;, &lt;strong&gt;литературата&lt;/strong&gt;, &lt;strong&gt;образованието&lt;/strong&gt; и &lt;strong&gt;културата&lt;/strong&gt;, както и &lt;strong&gt;рецензии на академични книги&lt;/strong&gt;..
         /// </summary>
         public static string AboutSection_Goals_Description {
             get {
@@ -160,7 +160,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to ЛИнК е научно списание с отворен достъп, което означава, че цялото му съдържание е напълно достъпно безплатно за всички. Потребителите имат право да четат, свалят, копират, разпространяват, принтират или създават линкове към пълните текстове на статиите, както и да ги използват с други законни некомерсиални цели без изрично позволение на авторите или издателя..
+        ///   Looks up a localized string similar to ЛИнК е научно списание със свободен достъп, което означава, че цялото му съдържание е напълно достъпно безплатно за всички. Потребителите имат право да четат, свалят, копират, разпространяват, принтират или създават линкове към пълните текстове на статиите, както и да ги използват с други законни некомерсиални цели без изрично позволение на авторите или издателя..
         /// </summary>
         public static string AboutSection_Publish_Description {
             get {
@@ -952,7 +952,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;  &lt;li&gt;   може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; ръкописите се проверяват за плагиатство чрез платформата &lt;a href=&quot;https://strikeplagiarism.com/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;;  &lt;/li&gt;  &lt;li&gt;   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;  &lt;/li&gt;  &lt;li&gt;   носи отговорност за достоверността на първичните данни, ко [rest of string was truncated].
+        ///   Looks up a localized string similar to &lt;ul class=&quot;mx-2&quot;&gt;  &lt;li&gt;   може да предложи на списанието &lt;strong&gt;само своя собствена разработка&lt;/strong&gt;, която не е публикувана и не е депозирана в друго издание; ръкописите се проверяват за плагиатство чрез платформата &lt;a href=&quot;https://e-portal.uni-plovdiv.bg/profile/dashboard&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;;  &lt;/li&gt;  &lt;li&gt;   трябва да е изготвил текста си съобразно техническите изисквания към публикациите в „Лингвистика, интерпретация, концепции“;  &lt;/li&gt;  &lt;li&gt;   носи отговорност за достоверността на първичните данни, ко [rest of string was truncated].
         /// </summary>
         public static string CodexSection_Authors_Content {
             get {
@@ -997,7 +997,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;strong&gt;Такси.&lt;/strong&gt; ЛИнК е списание с изцяло отворен достъп, без финансови бариери за авторите. Списанието не налага такси за обработка на статии, такси за подаване на статии или такси за публикуване. Всички етапи от процеса на публикуване, включително подаването, рецензирането, редактирането и онлайн хостинга, са напълно безплатни за авторите и техните институции..
+        ///   Looks up a localized string similar to &lt;strong&gt;Такси.&lt;/strong&gt; ЛИнК е списание с изцяло свободен достъп, без финансови бариери за авторите. Списанието не налага такси за обработка на статии, такси за подаване на статии или такси за публикуване. Всички етапи от процеса на публикуване, включително подаването, рецензирането, редактирането и онлайн хостинга, са напълно безплатни за авторите и техните институции..
         /// </summary>
         public static string CodexSection_Fees {
             get {
@@ -2149,7 +2149,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката. Списанието е и ще остане в &lt;a href=&quot;https://www.openaccess.nl/en&quot; target=&quot;_blank&quot;&gt;отворен достъп&lt;/a&gt;: цялото му съдържание е свободно достъпно за всички веднага след публикуването..
+        ///   Looks up a localized string similar to Публикациите в „Лингвистика, интерпретация, концепции“ са на български или на английски език и могат да бъдат полезни на специалисти от различни сфери на хуманитаристиката. Списанието е и ще остане в &lt;a href=&quot;https://www.openaccess.nl/en&quot; target=&quot;_blank&quot;&gt;свободен достъп&lt;/a&gt;: цялото му съдържание е свободно достъпно за всички веднага след публикуването..
         /// </summary>
         public static string FeaturedSection_International_Description {
             get {
@@ -2167,7 +2167,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Всеки ръкопис първо се проверява за плагиатство чрез платформата &lt;a href=&quot;https://strikeplagiarism.com/&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;. След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област..
+        ///   Looks up a localized string similar to Всеки ръкопис първо се проверява за плагиатство чрез платформата &lt;a href=&quot;https://e-portal.uni-plovdiv.bg/profile/dashboard&quot; target=&quot;_blank&quot;&gt;StrikePlagiarism&lt;/a&gt;. След първоначално одобрение редакторите анонимизират ръкописа и го изпращат на двама рецензенти – експерти в съответната научна област..
         /// </summary>
         public static string FeaturedSection_Review_Description {
             get {
@@ -2500,7 +2500,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to лингвистика, литература, образование, култура, рецензии за академични книги.
+        ///   Looks up a localized string similar to лингвистика, литература, образование, култура, рецензии на академични книги.
         /// </summary>
         public static string HomeIndex_Keywords {
             get {
@@ -3940,7 +3940,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to ЛИнК предоставя непосредствен отворен достъп с идеята, че отвореният достъп до научни изследвания допринася за по-широк глобален обмен на знания и чрез премахване на финансови бариери, насърчава взаимодействието за постигане на висококачествени научни изследвания. Чрез премахването на платените достъпи по абонамент научните изследвания стават достъпни за учени, институции и университети по целия свят, като по този начин се ускоряват иновациите, задълбоченото мислене и творчеството, тъй като изследователите  [rest of string was truncated].
+        ///   Looks up a localized string similar to ЛИнК предоставя непосредствен свободен достъп с идеята, че свободният достъп до научни изследвания допринася за по-широк глобален обмен на знания и чрез премахване на финансови бариери, насърчава взаимодействието за постигане на висококачествени научни изследвания. Чрез премахването на платените достъпи по абонамент научните изследвания стават достъпни за учени, институции и университети по целия свят, като по този начин се ускоряват иновациите, задълбоченото мислене и творчеството, тъй като изследователите  [rest of string was truncated].
         /// </summary>
         public static string OpenAccess_Description {
             get {
@@ -3949,7 +3949,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to &lt;strong&gt;Отворен достъп.&lt;/strong&gt; Списанието ЛИнК е и винаги ще бъде с &lt;span&gt;отворен достъп&lt;/span&gt;..
+        ///   Looks up a localized string similar to &lt;strong&gt;Свободен достъп.&lt;/strong&gt; Списанието ЛИнК е и винаги ще бъде със &lt;span&gt;свободен достъп&lt;/span&gt;..
         /// </summary>
         public static string OpenAccess_Lead {
             get {
@@ -3967,7 +3967,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Отворен достъп.
+        ///   Looks up a localized string similar to Свободен достъп.
         /// </summary>
         public static string OpenAccess_Title {
             get {
@@ -5101,7 +5101,7 @@ namespace linc.Resources {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Научно списание в отворен достъп с двойно анонимно рецензиране в областта на лингвистиката, литературата, образованието и културата. Излиза два пъти годишно – през януари и юни, на български и английски език..
+        ///   Looks up a localized string similar to Научно списание в областта на лингвистиката, литературата, образованието и културата със свободен достъп. Излиза два пъти годишно – през януари и юни, на български и английски език. Ръкописите подлежат на двойно анонимно рецензиране..
         /// </summary>
         public static string Welcome_Description {
             get {
